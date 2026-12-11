@@ -1,0 +1,3 @@
+Institute logos in public/logos are trademarks of their institutions, used to identify the speaker's affiliations.
+sjtu.svg, uw.svg: copied from the AI@LHC 2026 deck (EveNet-Presentation/AI_LHC_2026/public); sjtu.svg cropped to the seal.
+columbia.svg: Wikimedia Commons, File:Columbia University 1754 updated.svg. paris-cite.svg: Wikipedia, File:Université Paris Cité logo.svg. Retrieved 2026-12-11.

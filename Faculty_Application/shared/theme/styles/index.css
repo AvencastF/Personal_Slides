@@ -1,0 +1,49 @@
+@import '../tokens.css';
+
+.slidev-layout.faculty {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  padding: 45px var(--page-inset) 38px;
+  overflow: hidden;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--paper);
+}
+.faculty h1, .faculty h2, .faculty p, .faculty figure { margin: 0; }
+.faculty h1 { font-size: 39px; line-height: 1.12; font-weight: 550; letter-spacing: -.045em; }
+.faculty .eyebrow { font-size: 13px; line-height: 1.4; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
+.faculty-cover, .faculty-chapter { --accent: var(--burgundy); }
+.slidev-layout.faculty-cover, .slidev-layout.faculty-chapter { background: var(--cover-bg); color: var(--cover-fg); }
+.faculty-cover .eyebrow, .faculty-chapter .eyebrow { color: var(--accent); }
+.faculty-cover .art { position: absolute; inset: 0 0 0 53%; pointer-events: none; overflow: hidden; }
+.faculty-cover .cover-copy { position: relative; height: 100%; display: flex; flex-direction: column; align-items: flex-start; }
+.faculty-cover h1 { max-width: 580px; margin: 59px 0 18px; font-size: 61px; line-height: 1.01; letter-spacing: -.055em; font-weight: 520; }
+.faculty-cover .subtitle { max-width: 495px; color: var(--cover-muted); font-size: 21px; line-height: 1.38; }
+.faculty-cover .byline { margin-top: auto; display: grid; gap: 5px; }
+.faculty-cover .byline strong { font-weight: 600; font-size: 22px; }
+.faculty-cover .byline span, .faculty-cover time { font-size: 16px; color: var(--cover-muted); }
+.faculty-cover time { display: block; margin-top: 19px; }
+.faculty-chapter { display: flex; flex-direction: column; justify-content: center; }
+.faculty-chapter .eyebrow { display: flex; align-items: center; gap: 16px; margin-bottom: 30px; }
+.faculty-chapter .eyebrow::before { content: ''; width: 44px; height: 2px; background: var(--brass); }
+.faculty-chapter h1 { max-width: 840px; font-size: 54px; line-height: 1.1; font-weight: 500; }
+.faculty-chapter .context { margin-top: 28px; max-width: 690px; font-size: 21px; line-height: 1.45; color: var(--cover-muted); }
+.faculty-result .eyebrow { color: var(--blue); margin-bottom: 15px; }
+.faculty-result .result-grid { display: grid; grid-template-columns: minmax(0,1.85fr) minmax(0,1fr); gap: 37px; align-items: center; margin-top: 24px; }
+.faculty-result .interpretation { border-top: 1px solid var(--hairline); padding-top: 17px; }
+.faculty-result .interpretation h2 { color: var(--burgundy); font-weight: 600; font-size: 23px; line-height: 1.22; letter-spacing: -.025em; margin-bottom: 10px; }
+.faculty-result .interpretation p { font-size: 19px; line-height: 1.45; }
+.faculty-result footer { position: absolute; bottom: 24px; left: var(--page-inset); right: var(--page-inset); display: flex; justify-content: space-between; align-items: center; gap: 20px; border-top: 1px solid var(--hairline); padding-top: 9px; font-size: 13px; color: var(--muted); }
+
+/* Only paint properties vary between the palette studies. */
+.faculty-cover, .faculty-chapter { --accent: var(--cover-detail, var(--burgundy)); }
+.faculty-cover .art { background-color: var(--plate, transparent); }
+.slidev-layout.faculty-chapter { background-color: var(--chapter-ground, var(--cover-bg)); }
+.faculty-result h1 { color: var(--result-title, var(--ink)); }
+.faculty-result .interpretation h2 { color: var(--signal, var(--burgundy)); }
+
+.faculty-result footer { right: calc(var(--page-inset) + 32px); border: 0; padding: 0; }
+.faculty-result footer a { color: inherit; text-decoration: none; }
+.faculty-result footer a:hover { text-decoration: underline; }
+.faculty-result .page-number { position: absolute; bottom: 24px; right: var(--page-inset); font-size: 13px; color: var(--muted); }

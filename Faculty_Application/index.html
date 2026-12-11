@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seminars and talks · Yulei Zhang</title>
+<link rel="stylesheet" href="./tokens.css">
+<script type="module">
+import { applyPalette } from './apply-palette.js'
+applyPalette()
+</script>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--paper); }
+header { background: var(--cover-bg); color: var(--cover-fg); }
+header div, main { max-width: 1000px; margin: auto; padding: clamp(32px,7vw,80px); }
+header p { color: var(--cover-detail, var(--burgundy)); margin: 0; }
+h1 { font-size: clamp(42px,7vw,76px); font-weight: 500; letter-spacing: -.05em; margin: 40px 0 0; }
+.talk { border-top: 1px solid var(--hairline); padding: 24px 0; }
+small { color: var(--burgundy); font-size: 15px; }
+h2 { font-size: clamp(24px,3vw,34px); font-weight: 550; letter-spacing: -.035em; margin: 8px 0 0; }
+a { text-decoration: none; color: inherit; }
+a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
+nav { margin-top: 28px; }
+.palette + .palette { margin-top: 24px; }
+.palette h3 { font-size: 18px; margin: 0 0 9px; font-weight: 550; }
+.slides { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.slides img { display: block; width: 100%; height: auto; border: 1px solid var(--hairline); }
+.slides span { color: var(--muted); font-size: 13px; }
+@media (max-width: 600px) { main { padding: 28px 16px; } .slides { gap: 5px; } }
+</style>
+</head>
+<body>
+<header><div><p>Yulei Zhang</p><h1>Seminars and talks</h1></div></header>
+<main><!-- talks --></main>
+</body>
+</html>

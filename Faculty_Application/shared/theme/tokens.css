@@ -1,0 +1,98 @@
+@font-face {
+  font-family: 'DM Sans';
+  src: url('./fonts/DM-Sans-variable.ttf') format('truetype');
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+/* Project-wide default: original | ink-led | burgundy-led | gold-led */
+:root {
+  --default-palette: original;
+
+  /* Warm Porcelain and Ink supplies the base colors for all four presets. */
+  --font: 'DM Sans', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --page-inset: 54px;
+  --cover-bg: #f5f2ec;
+  --paper: #fcfaf6;
+  --cover-fg: #263f5d;
+  --ink: #273b50;
+  --blue: #496d91;
+  --burgundy: #894456;
+  --cover-muted: #536374;
+  --muted: #536273;
+  --brass: #b3925f;
+  --hairline: #dad6ce;
+  --curve-wash: color-mix(in srgb, var(--burgundy) 7%, transparent);
+  --engraving-title: color-mix(in srgb, var(--cover-fg) 56%, #07101e);
+  --engraving-name: color-mix(in srgb, var(--burgundy) 66%, #230d1a);
+  --engraving-caption: color-mix(in srgb, var(--ink) 80%, #101824);
+}
+
+/* Color studies share the same geometry. Keep all shade mixtures in this file. */
+[data-palette="ink-led"] {
+  --cover-bg: #263f5d;
+  --engraving-title: var(--paper);
+  --engraving-name: color-mix(in srgb, var(--paper) 84%, var(--brass));
+  --engraving-caption: var(--paper);
+  --cover-fg: var(--paper);
+  --cover-muted: color-mix(in srgb, var(--paper) 80%, var(--blue));
+  --cover-detail: color-mix(in srgb, var(--paper) 25%, var(--brass));
+  --track-color: var(--cover-muted);
+  --signal: var(--ink);
+  --comparison: var(--burgundy);
+  --curve-wash: color-mix(in srgb, var(--ink) 10%, transparent);
+}
+
+[data-palette="burgundy-led"] {
+  --cover-fg: color-mix(in srgb, var(--burgundy) 78%, var(--ink));
+  --plate: color-mix(in srgb, var(--burgundy) 10%, var(--cover-bg));
+  --chapter-ground: color-mix(in srgb, var(--burgundy) 5%, var(--cover-bg));
+  --result-title: var(--cover-fg);
+  --detector-fill: var(--burgundy);
+  --curve-wash: color-mix(in srgb, var(--burgundy) 15%, transparent);
+}
+
+[data-palette="gold-led"] {
+  --cover-bg: color-mix(in srgb, var(--brass) 16%, #f5f2ec);
+  --plate: color-mix(in srgb, var(--brass) 36%, var(--paper));
+  --paper: #faf6ec;
+  --gold-ink: color-mix(in srgb, var(--brass) 54%, var(--ink));
+  --cover-detail: var(--gold-ink);
+  --signal: var(--gold-ink);
+  --comparison: var(--burgundy);
+  --hairline: color-mix(in srgb, var(--brass) 54%, var(--paper));
+  --curve-wash: color-mix(in srgb, var(--brass) 22%, transparent);
+}
+
+/* Model section (EveNet pages). Every colour used there is one of these tokens,
+   so a different ground only needs a new block here. Preview with ?model=dark.
+   Grounds: paper (the deck's own ground) | dark */
+:root {
+  --default-model: paper;
+  --model-bg: var(--paper);
+  --model-fg: var(--ink);
+  --model-muted: var(--muted);
+  --model-line: var(--hairline);
+  --model-panel: color-mix(in srgb, var(--ink) 4%, var(--paper));
+  --model-spark: var(--paper);
+  --model-accent: var(--burgundy);
+  --eve-blue: rgb(58,107,172);
+  --eve-orange: rgb(218,146,58);
+  /* task colours: one base each, lifted towards white on dark grounds */
+  --task-lift: 0%;
+  --task-cls: color-mix(in srgb, white var(--task-lift), var(--eve-blue));
+  --task-asg: color-mix(in srgb, white var(--task-lift), color-mix(in srgb, var(--brass) 80%, var(--ink)));
+  --task-seg: color-mix(in srgb, white var(--task-lift), #7659ad);
+  --task-ssl: color-mix(in srgb, white var(--task-lift), #25856b);
+  --task-sup: color-mix(in srgb, white var(--task-lift), var(--burgundy));
+}
+[data-model="dark"] {
+  --model-bg: color-mix(in srgb, var(--ink) 86%, #04070c);
+  --model-fg: var(--paper);
+  --model-muted: color-mix(in srgb, var(--paper) 62%, var(--blue));
+  --model-line: color-mix(in srgb, var(--paper) 20%, transparent);
+  --model-panel: color-mix(in srgb, #04070c 42%, transparent);
+  --model-spark: white;
+  --model-accent: color-mix(in srgb, var(--paper) 35%, var(--brass));
+  --task-lift: 42%;
+}

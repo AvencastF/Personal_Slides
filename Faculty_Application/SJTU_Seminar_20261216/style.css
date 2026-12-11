@@ -1,0 +1,27 @@
+.faculty-result .interpretation p + p { margin-top: 13px; }
+.faculty-result .interpretation p { font-size: 17.5px; line-height: 1.4; }
+.faculty-result .interpretation strong { font-weight: 650; }
+.faculty-result .result-grid { min-height: 302px; }
+.faculty-result h1 { font-size: 36px; }
+.hh-figure { width: 100%; height: auto; display: block; color: var(--ink); font-family: var(--font); }
+.hh-figure text { fill: currentColor; }
+.hh-figure .emphasis { fill: var(--burgundy); }
+.hh-figure .muted { fill: var(--muted); }
+
+/* Slidev keeps the jump menu mounted while its search input is disabled. */
+#slidev-goto-dialog:has(#slidev-goto-input:disabled) { visibility: hidden; }
+
+
+.faculty-cover:has(.inference-scene) .art { inset:0; background:var(--cover-bg); }
+.faculty-cover:has(.inference-scene) h1 {
+  font-family: Baskerville, "Times New Roman", serif;
+  font-weight:400; font-size:75px; letter-spacing:-.04em; line-height:1.02;
+  color:var(--engraving-title); margin:72px 0 13px;
+}
+.faculty-cover:has(.inference-scene) .eyebrow { color:var(--engraving-name); font-size:11.5px; letter-spacing:.115em; }
+.faculty-cover:has(.inference-scene) .seminar-title { color:var(--engraving-title); font-size:26px; font-weight:500; line-height:1.3; letter-spacing:-.025em; }
+.seminar-title .title-accent { color:var(--engraving-name); }
+.faculty-cover:has(.inference-scene) .byline { margin-top:42px; gap:1px; }
+.faculty-cover:has(.inference-scene) .byline strong { color:var(--engraving-name); font-size:23px; font-weight:700; }
+.faculty-cover:has(.inference-scene) .byline span { color:var(--engraving-caption); font-size:15px; }
+.faculty-cover:has(.inference-scene) time { color:var(--engraving-caption); font-size:14px; margin-top:15px; }
