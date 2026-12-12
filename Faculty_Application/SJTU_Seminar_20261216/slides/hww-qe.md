@@ -9,17 +9,17 @@ variant: spin
 
 ::subtitle::
 
-ATLAS Non-resonant Multileptons subgroup (NRML) · convener, 2024–2026
+From *how often* to *in which state* · the spins of a particle pair
 
 ::left::
 
-- **NRML subgroup convener**
-  - coordinated *7–8 analyses* and *100+ physicists*
 - **A broader question**: *in which quantum state?*
   - the **spin density matrix** is the full spin state of a particle pair
   - it tells us whether the pair is entangled, or Bell-nonlocal
 - **An under-constrained inverse problem**
   - <LaTeX formula="H\to WW^*" />: 6 unknown momentum components, 4 constraints
+- <strong class="mywork">Convener of the ATLAS NRML subgroup, 2024–2026</strong>
+  - <span class="mywork">7–8 analyses, 100+ physicists · the <LaTeX formula="H\to WW^*" /> study runs here</span>
 
 ::right::
 
@@ -28,7 +28,7 @@ ATLAS Non-resonant Multileptons subgroup (NRML) · convener, 2024–2026
 ::wide::
 
 <table>
-<thead><tr><th>Pair</th><th>What the spins tell us</th><th>Escaping</th><th>My work</th></tr></thead>
+<thead><tr><th>Pair</th><th>What the spins tell us</th><th>Escaping</th><th class="mywork">My work</th></tr></thead>
 <tbody>
 <tr><td><LaTeX formula="\boldsymbol{H\to WW^*}" /></td><td>scalar decay: entangled <LaTeX formula="W" /> spins</td><td><LaTeX formula="2\,\nu" /></td><td>ATLAS study in the subgroup, <em>ongoing</em></td></tr>
 <tr><td><LaTeX formula="\boldsymbol{t\bar t}" /></td><td>spin correlations of the heaviest quark</td><td><LaTeX formula="2\,\nu" /></td><td>EveNet benchmark, <a class="ref" href="https://doi.org/10.1038/s42256-026-01322-9" target="_blank" rel="noopener noreferrer">Nat. Mach. Intell. (2026)</a></td></tr>
@@ -37,9 +37,9 @@ ATLAS Non-resonant Multileptons subgroup (NRML) · convener, 2024–2026
 </table>
 
 <!--
-After the Run 2 analysis I became convener of the ATLAS Non-resonant Multileptons subgroup: seven to eight analyses, and over a hundred physicists.
+In a search, the question is how often something happens. A different question is: when a heavy particle decays to a pair, in which quantum state is that pair produced? The complete answer is the spin density matrix. It tells us whether the two spins are entangled, and whether the state is of the kind called Bell-nonlocal, at energies far above any table-top experiment.
 
-That role broadened my questions. In a search, the question is how often something happens. A different question is: when a heavy particle decays to a pair, in which quantum state is that pair produced? The complete answer is the spin density matrix. It tells us whether the two spins are entangled, and whether the state is of the kind called Bell-nonlocal, at energies far above any table-top experiment.
+I could take up this question because, after the Run 2 analysis, I became convener of the ATLAS Non-resonant Multileptons subgroup: seven to eight analyses and over a hundred physicists, and the Higgs to WW study runs there.
 
 The table shows three systems. Higgs to WW is under way in ATLAS, and I am not showing a result today. Top-quark pairs and Z to tau pairs will both come back in this talk.
 

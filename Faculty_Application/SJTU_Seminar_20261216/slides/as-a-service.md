@@ -20,8 +20,8 @@ How a foundation model can reach everyone who wants to run it
 - **Today**: tested in ATLAS on track finding
   - one shared GPU: 2 to 4× the throughput
   - cost of the service: about 40 ms per event
-- **My role**: bringing it into ATLAS
-  - I coordinate the Washington team
+- <strong class="mywork">My role: bringing it into ATLAS</strong>
+  - <span class="mywork">I coordinate the Washington team</span>
 - **The goal**: foundation models as a service
   - deployed once, run by anyone
 

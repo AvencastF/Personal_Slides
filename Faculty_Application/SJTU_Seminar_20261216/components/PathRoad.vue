@@ -72,8 +72,8 @@ const here = computed(() => at([0, .5, .7, .86, 1][Math.min(props.step, 4)]))
       <line class="tick" :x1="lep[0]" :y1="lep[1] - 8" :x2="lep[0]" :y2="lep[1] - 44" />
       <text class="t" :x="lep[0] - 8" :y="lep[1] - 84" text-anchor="end">What it has done: a measurement</text>
       <text class="d" :x="lep[0] - 8" :y="lep[1] - 66" text-anchor="end">entangled τ pairs in archived LEP data</text>
-      <text class="d" :x="lep[0] - 8" :y="lep[1] - 50" text-anchor="end">2.4× the precision of the PDG average</text>
-      <g class="pp" :transform="`translate(${lep[0] - 8},${lep[1] - 33})`"><rect :x="-pw(`JHEP 04 (2026) 190 · EPJ Plus (2025)`)" y="-13" :width="pw(`JHEP 04 (2026) 190 · EPJ Plus (2025)`)" height="18" rx="5" /><text :x="-8" text-anchor="end">JHEP 04 (2026) 190 · EPJ Plus (2025)</text></g>
+      <text class="d" :x="lep[0] - 8" :y="lep[1] - 50" text-anchor="end">2.4× the PDG precision · preliminary</text>
+      <g class="pp" :transform="`translate(${lep[0] - 8},${lep[1] - 33})`"><rect :x="-pw(`proposed in JHEP 04 (2026) 190`)" y="-13" :width="pw(`proposed in JHEP 04 (2026) 190`)" height="18" rx="5" /><text :x="-8" text-anchor="end">proposed in JHEP 04 (2026) 190</text></g>
     </g>
 
     <g class="grp sign" :class="{ on: step >= 3 }">
@@ -82,13 +82,14 @@ const here = computed(() => at([0, .5, .7, .86, 1][Math.min(props.step, 4)]))
       <text class="d" :x="s1[0] + 36" :y="s1[1] + 66">anyone can ask</text>
       <g class="pp" :transform="`translate(${s1[0] + 36},${s1[1] + 82})`"><rect :x="0" y="-13" :width="pw(`arXiv:2612.XXXXX`)" height="18" rx="5" /><text :x="8">arXiv:2612.XXXXX</text></g>
       <g class="also">
-        <rect x="20" y="86" width="238" height="102" rx="7" />
+        <rect x="20" y="86" width="238" height="117" rx="7" />
         <text class="over ao" x="32" y="103">Also on the way</text>
         <text class="d" x="32" y="120">uncertainty-aware AI, FAIR Universe</text>
         <text class="ap" x="32" y="135">NeurIPS 2025 · arXiv:2604.14451</text>
         <text class="d" x="32" y="152">new experiments, dark sector</text>
         <text class="ap" x="32" y="167">Front. Phys. (2026) · arXiv:2604.10257</text>
         <text class="ap" x="32" y="181">Sci. China PMA (2023)</text>
+        <text class="ap" x="32" y="196">EPJ Plus (2025) · white paper</text>
       </g>
       <line class="tick" :x1="s2[0] + 8" :y1="s2[1] + 6" :x2="s2[0] + 92" :y2="s2[1] + 30" />
       <text class="st" :x="s2[0] + 98" :y="s2[1] + 38">Inference as a service</text>

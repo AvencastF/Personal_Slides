@@ -16,8 +16,8 @@ Every experiment sees part of an event and must infer the rest. Is what the mode
 <div class="proto" :style="{ opacity: $clicks >= 4 ? 1 : .1 }">
 <p class="lead">First evidence that it can work</p>
 <p class="ev"><em>Collider → cosmology</em> <a href="https://doi.org/10.1103/85gr-9vw6">PRX Intelligence (2026)</a> <span>·</span> <em>collider → neutrino interactions</em> <a href="https://arxiv.org/abs/2604.12364">arXiv:2604.12364</a> <span>·</span> <em>collider → molecules</em> <a href="https://arxiv.org/abs/2601.10791">arXiv:2601.10791</a></p>
-<p class="mine"><strong>My work on uncertainty-aware AI</strong> · FAIR Universe: Higgs <MyPaper inline j="NeurIPS 2025" /> weak lensing <MyPaper inline j="arXiv:2604.14451" href="https://arxiv.org/abs/2604.14451" /></p>
-<p class="ours"><strong>What I want to add</strong>: an event-level model that <em>infers what is hidden</em>, tested against the same model trained from scratch, as the new training sample shrinks</p>
+<p class="mine"><strong class="mywork">My work on uncertainty-aware AI</strong> · co-organiser · Higgs <MyPaper inline j="NeurIPS 2025" /> · weak lensing <MyPaper inline j="arXiv:2604.14451" href="https://arxiv.org/abs/2604.14451" /></p>
+<p class="ours"><strong class="mywork">What I want to add</strong>: an event-level model that <em>infers what is hidden</em>, tested against the same model trained from scratch, as the new training sample shrinks</p>
 </div>
 
 <style>
@@ -39,7 +39,7 @@ At a collider we observe particles in a detector, and what is hidden is the neut
 
 [click] Take a neutrino experiment, for example TRIDENT, the neutrino telescope planned from here, or JUNO. Both record light on large arrays of sensors, in space and time. What is hidden is the energy and the direction of the neutrino: again something to infer that was never seen.
 
-[click] A rare-event search has a large, quiet detector and a handful of small signals. Very few examples to train on: exactly where pretraining helped most.
+[click] A rare-event search, for example PandaX, the dark-matter experiment led from here, has a large, quiet detector and a handful of small signals. Very few examples to train on: exactly where pretraining helped most.
 
 [click] A sky survey is the largest step. The observations are shapes and positions of galaxies; what is hidden is the matter in between, and the parameters of the Universe. This is a field I already work with: I co-organised the weak-lensing uncertainty challenge at NeurIPS 2025.
 

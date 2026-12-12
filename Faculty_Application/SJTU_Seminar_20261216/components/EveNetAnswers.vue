@@ -40,7 +40,7 @@ const refs = [
     </div>
     <footer>
       <p class="rule"><em>Public datasets, published benchmarks:</em> each gain is measured against the same network without pretraining.</p>
-      <p class="atlas">Now in use in the ATLAS Higgs pair analysis I coordinate · results not yet public</p>
+      <p class="atlas mywork"><strong>Now in use in the ATLAS Higgs pair analysis I coordinate</strong> · results not yet public</p>
       <p class="refs">Compared with <template v-for="([n, u], i) in refs" :key="n"><a :href="u" target="_blank">{{ n }}</a><span v-if="i < refs.length - 1"> · </span></template></p>
     </footer>
   </div>
@@ -65,7 +65,7 @@ footer { margin-top:auto; padding:14px 0 6px; border-top:1px solid var(--model-l
 footer p { margin:0; }
 .rule { font-size:15px; color:var(--model-fg); }
 .answers .rule em { font-style:normal; font-weight:700; color:var(--model-accent); }
-.atlas { margin-top:4px !important; font-size:13px; color:var(--model-muted); }
+.atlas { margin-top:5px !important; font-size:16.5px; }
 .refs { margin-top:5px !important; font-size:11px; color:var(--model-muted); }
 .answers .refs a { font-size:11px; font-style:italic; color:var(--blue); text-decoration:none; border:none; }
 </style>

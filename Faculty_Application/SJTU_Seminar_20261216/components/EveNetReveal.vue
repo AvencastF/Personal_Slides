@@ -62,6 +62,7 @@ const logo = `${import.meta.env.BASE_URL}evenet-logo-color.svg`
       <b>EveNet</b>
       <span>an event-level foundation model for collider physics</span>
       <small><a href="https://doi.org/10.1038/s42256-026-01322-9" target="_blank">Nat. Mach. Intell. 8 (2026) 1682</a> · presented at ICHEP 2026, EPS-HEP 2025, AI@LHC 2026, ML4Jets 2025, IML 2026</small>
+      <em class="lead mywork">I initiated and led the project · corresponding author</em>
     </div>
   </div>
 </template>
@@ -98,7 +99,7 @@ section + section { padding-left:34px; border-left:1px solid var(--hairline); }
 .dot.l { fill:var(--eb); } .dot.r { fill:var(--eo); }
 .answered .dot { visibility:visible; transition:visibility 0s 1.9s; }
 
-.answer { position:absolute; left:0; right:0; top:168px; display:flex; flex-direction:column; align-items:center; pointer-events:none; }
+.answer { position:absolute; left:0; right:0; top:158px; display:flex; flex-direction:column; align-items:center; pointer-events:none; }
 .mark { position:relative; width:116px; height:116px; flex:none; }
 .glow { position:absolute; inset:-34px; border-radius:50%; background:radial-gradient(closest-side, color-mix(in srgb, var(--eb) 20%, transparent), color-mix(in srgb, var(--eo) 13%, transparent) 55%, transparent); opacity:0; transition:opacity 1s 1.5s; }
 .answered .glow { opacity:1; animation:breathe 4s 2.5s ease-in-out infinite alternate; }
@@ -111,10 +112,12 @@ section + section { padding-left:34px; border-left:1px solid var(--hairline); }
 .answered .mark::after { animation:lock 1.1s 1.85s ease-out both; }
 @keyframes lock { 0% { opacity:.8; transform:scale(.86); } 100% { opacity:0; transform:scale(1.4); } }
 
-.answer b, .answer span, .answer small { opacity:0; transform:translateY(10px); transition:opacity .7s, transform .7s; }
+.answer b, .answer span, .answer small, .answer em { opacity:0; transform:translateY(10px); transition:opacity .7s, transform .7s; }
 .answered .answer b { transition-delay:1.9s; } .answered .answer span { transition-delay:2.15s; } .answered .answer small { transition-delay:2.35s; }
-.answered .answer b, .answered .answer span, .answered .answer small { opacity:1; transform:none; }
-.answer b { margin-top:8px; font-size:58px; line-height:1.05; font-weight:700; letter-spacing:-.04em; color:var(--ink); }
+.answered .answer b, .answered .answer span, .answered .answer small, .answered .answer em { opacity:1; transform:none; }
+.answered .answer em { transition-delay:2.55s; }
+.answer em { margin-top:3px; font-style:normal; font-size:15.5px; font-weight:700; }
+.answer b { margin-top:4px; font-size:48px; line-height:1.05; font-weight:700; letter-spacing:-.04em; color:var(--ink); }
 .answer span { margin-top:3px; font-size:20px; line-height:1.2; font-weight:600; color:var(--burgundy); }
 .answer small { margin-top:4px; font-size:14px; line-height:1.25; color:var(--muted); }
 .answer a { font-style:italic; color:var(--blue); text-decoration:none; border-bottom:1px solid color-mix(in srgb, var(--blue) 45%, transparent); }

@@ -19,7 +19,7 @@ clicks: 5
 
 <div class="band">
 <div class="adds" :class="{ on: $clicks >= 4 }">
-<p class="lead"><EveNetMark /> <span>makes it possible</span><small>same events, with and without the neutrinos sampled by the model · expected, statistical only</small></p>
+<p class="lead"><EveNetMark /> <span>adds</span><small>same events, with and without the neutrinos sampled by the model · expected, statistical only</small></p>
 <p class="num"><small><LaTeX formula="C_{TT}" /> uncertainty</small><span>0.071</span><i>→</i><b>0.047</b></p>
 <p class="num"><small>expected CHSH significance</small><span>3.1σ</span><i>→</i><b>4.9σ</b></p>
 </div>
@@ -28,9 +28,9 @@ clicks: 5
 <p class="head">What is <span>new</span><small>to our knowledge</small></p>
 <div class="grid">
 <div><b>1st</b><p><strong>Full spin density matrix of a lepton pair</strong><span>all 15 coefficients, in one fit</span></p></div>
-<div><b>1st</b><p><strong>Entanglement in leptons, and from the weak neutral current</strong><span>far above 5σ · seen before in top-quark pairs</span></p></div>
+<div><b>1st</b><p><strong>Entanglement in leptons, and from the weak neutral current</strong><span>far above 5σ · seen before in top quarks and hadrons</span></p></div>
 <div><b>1st</b><p><strong>Quantum steering above 5σ at a collider</strong><span>8.3σ</span></p></div>
-<div><b>1st</b><p><strong>Bell-nonlocal state from a measured spin density matrix at a collider</strong><span>optimal CHSH value 2.64 ± 0.11 · 5.2σ above 2</span></p></div>
+<div><b>1st</b><p><strong>Bell nonlocality from an unconstrained spin density matrix</strong><span>all 15 coefficients free in the fit · optimal CHSH value 2.64 ± 0.11, 5.2σ above 2</span></p></div>
 </div>
 <p class="also">and the spin correlations of the pair, <strong>2.4×</strong> more precise than the PDG average, from the same data</p>
 </div>
@@ -64,7 +64,7 @@ clicks: 5
 .firsts .head small { margin-left:12px; font-size:13px; font-weight:400; color:var(--model-muted); }
 .firsts .grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px 34px; }
 .firsts .grid > div { display:grid; grid-template-columns:auto minmax(0,1fr); gap:16px; align-items:center; padding-top:14px; border-top:1px solid color-mix(in srgb, var(--model-accent) 35%, transparent); }
-.firsts .grid b { font-size:58px; line-height:1; font-weight:800; letter-spacing:-.04em; color:var(--model-accent); }
+.firsts .grid b { font-size:40px; line-height:1; font-weight:800; letter-spacing:-.04em; color:var(--model-accent); }
 .firsts .grid strong { display:block; font-size:19px; line-height:1.25; font-weight:650; color:var(--model-fg) !important; }
 .firsts .grid span { display:block; margin-top:4px; font-size:14px; color:var(--model-muted); }
 .firsts .also { padding-top:12px; border-top:1px solid color-mix(in srgb, var(--model-accent) 35%, transparent); font-size:15px; color:var(--model-muted); text-align:center; }
@@ -89,7 +89,7 @@ The second, C TN, was measured only by ALEPH, to 0.14. We reach 0.05 again. Noth
 
 One objection: is the entanglement measured, or put in by a model trained on Standard Model simulation? We tested this. A second model, trained with the spin correlations switched off, gives the same expected result. The numbers are in the backup.
 
-[click] So what is new here? To our knowledge, four things. The first full spin density matrix of a lepton pair. The first observation of entanglement in leptons, and from the weak neutral current. Quantum steering at more than eight sigma, the first time above five at a collider. And the first Bell-nonlocal state established from a measured spin density matrix at a collider.
+[click] So what is new here? To our knowledge, four things. The first full spin density matrix of a lepton pair. The first observation of entanglement in leptons, and from the weak neutral current. Quantum steering at more than eight sigma, the first time above five at a collider. And the first Bell-nonlocal state derived from an unconstrained spin density matrix, with all fifteen coefficients free in the fit. The earlier Bell-type results at colliders, from BESIII in hyperon pairs, use a matrix fixed by two production parameters.
 
-So a model pretrained for another collider made a thirty-year-old dataset more than twice as precise, and gave access to its quantum state. Tomorrow at TDLI I will go through this analysis properly.
+So modern analysis methods, and a model pretrained for another collider, made a thirty-year-old dataset more than twice as precise. The model is what takes the Bell test from three to five sigma. Tomorrow at TDLI I will go through this analysis properly.
 -->

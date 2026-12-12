@@ -3,7 +3,7 @@ layout: listed
 variant: paper flip
 ---
 
-# HHML: nine channels combined
+# HHML: combined result
 
 <MyPaper j="JHEP 08 (2024) 164" r="co-author · primary analyst, note editor" href="https://doi.org/10.1007/JHEP08(2024)164" />
 
@@ -22,8 +22,8 @@ ATLAS · full Run 2 · 95% CL upper limits on the Higgs pair rate, in units of t
   - uncertainty dominated by data statistics: more data helps directly
 - **Combination of the nine channels**
   - shared background normalisations, correlated uncertainties
-- <strong class="mywork">I presented the analysis at every step of the ATLAS review</strong>
-  - <span class="mywork">third editorial board meeting · unblinding request · unblinding approval · paper approval meeting</span>
+- <strong class="mywork">I presented the analysis at all four approval stages</strong>
+  - <span class="mywork">(third editorial board meeting, unblinding request, unblinding approval, paper approval meeting)</span>
 - **Room to improve**
   - one classifier per channel, each trained from scratch
   - few simulated signal events in the hadronic tau channels

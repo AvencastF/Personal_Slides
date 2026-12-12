@@ -16,7 +16,7 @@ Quantum states of <LaTeX formula="\tau" /> pairs: my feasibility study, now carr
 <div>
 
 - **Proposed**: quantum states of <LaTeX formula="\tau" /> pairs
-  - my feasibility study, <a href="https://doi.org/10.1007/JHEP04(2026)190">JHEP 04 (2026) 190</a>
+  - <span class="mywork">my feasibility study</span>, <a href="https://doi.org/10.1007/JHEP04(2026)190">JHEP 04 (2026) 190</a>
 - **Where to measure it**: LEP, at the <LaTeX formula="Z" /> pole
   - DELPHI open data, 1992–1995
   - three energies: 89.4, 91.2 and 93.0 GeV

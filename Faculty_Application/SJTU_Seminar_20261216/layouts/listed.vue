@@ -87,19 +87,22 @@ header :deep(h1) { font-size:31px; line-height:1.12; font-weight:620; letter-spa
 .paper :deep(a.ref) { font-size:12px; white-space:nowrap; }
 .paper :deep(.figs) { display:grid; grid-template-columns:1fr 1fr; gap:16px; align-items:end; }
 .paper.trio :deep(figure img) { max-height:270px; }
-.paper.duo :deep(.lim) { display:grid; grid-template-columns:225px 1fr; gap:10px; align-items:center; margin-top:4px; }
+.paper.duo :deep(.lim) { display:grid; grid-template-columns:285px 1fr; gap:10px; align-items:center; margin-top:4px; }
 .paper.duo :deep(.lim figcaption) { text-align:left; }
-.paper.duo :deep(.run3 img) { max-height:160px; }
+.paper.duo :deep(.run3 img) { max-height:205px; }
 .paper.duo .right { padding-right:26px; }
 .paper :deep(.gain.lead) { border-color:var(--burgundy); background:color-mix(in srgb, var(--burgundy) 6%, var(--paper)); padding:6px 12px; }
 .paper :deep(.gain.lead b), .paper :deep(.gain.lead strong) { color:var(--burgundy); }
 .paper :deep(.gain.lead b) { font-size:32px; }
 .paper :deep(.gain.lead) { margin-top:6px; }
 .paper :deep(.gain.lead p) { font-size:14.5px; line-height:1.25; }
-.paper.comb .body { grid-template-columns:372px 1fr; gap:22px; }
+.paper.comb .body { grid-template-columns:350px 1fr; gap:20px; }
+.paper.comb :deep(.figs) { grid-template-columns:1.3fr 1fr; gap:12px; }
+.paper.comb :deep(.take + .take) { margin-top:4px; }
+.paper.comb :deep(.take) { font-size:15px; }
 .paper.comb :deep(ul > li) { font-size:15.5px; margin-bottom:6px; }
 .paper.comb :deep(ul ul > li) { font-size:13.5px; }
-.paper.comb :deep(figure img) { max-height:236px; }
+.paper.comb :deep(figure img) { max-height:250px; }
 .paper.duo :deep(.sig) { margin:8px 0 0; padding-top:7px; border-top:1px solid var(--hairline); font-size:15px; }
 .paper.duo :deep(ul > li) { font-size:15.5px; margin-bottom:6px; }
 .paper :deep(.keys) { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:8px; padding-top:7px; border-top:1px solid var(--hairline); }
@@ -118,7 +121,7 @@ header :deep(h1) { font-size:31px; line-height:1.12; font-weight:620; letter-spa
 .paper :deep(.keys.one) { grid-template-columns:1fr; text-align:center; }
 .paper:not(.flip):not(.trio):not(.duo):not(.intro5) .body { padding-bottom:0; }
 .paper.intro5 :deep(.map) { width:86%; margin:10px auto 0; }
-.paper.intro5 :deep(.flow img) { max-height:158px !important; margin-bottom:4px; }
+.paper.intro5 :deep(.flow img) { max-height:178px !important; margin-bottom:2px; }
 .paper.intro5 :deep(ul > li) { margin-bottom:6px; }
 .paper.intro5 :deep(.katex) { font-size:1em; }
 .paper.intro5 .body { grid-template-columns:1fr 1fr; }
@@ -178,7 +181,7 @@ header :deep(h1) { font-size:31px; line-height:1.12; font-weight:620; letter-spa
 /* Spin: role and question above, the three systems below. */
 .spin .body { flex:none; grid-template-columns:1fr 270px; gap:36px; padding-top:13px; align-items:center; }
 .spin .body { padding-top:20px; }
-.spin .left :deep(ul > li) { margin-bottom:17px; }
+.spin .left :deep(ul > li) { margin-bottom:11px; }
 .spin .left :deep(ul ul) { margin-top:5px; }
 .spin .left :deep(ul ul > li) { margin-bottom:5px; }
 .spin :deep(figure) { margin:0; }

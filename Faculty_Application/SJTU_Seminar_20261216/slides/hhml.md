@@ -3,17 +3,17 @@ layout: listed
 variant: paper intro5
 ---
 
-# Higgs pairs in multilepton final states
+# HHML: multilepton search
 
 <MyPaper j="JHEP 08 (2024) 164" r="co-author · primary analyst, note editor" href="https://doi.org/10.1007/JHEP08(2024)164" />
 
 ::subtitle::
 
-ATLAS · full Run 2 · 13 TeV · <LaTeX formula="140\ \mathrm{fb}^{-1}" />
+Higgs pairs in multilepton final states · ATLAS · full Run 2 · 13 TeV · <LaTeX formula="140\ \mathrm{fb}^{-1}" />
 
 ::left::
 
-- **The first ATLAS search in these Higgs pair decays**
+- **The first ATLAS search to combine these Higgs pair decays**
   - <LaTeX formula="HH\to WW^*WW^*,\ WW^*ZZ^*,\ WW^*\tau\tau,\ ZZ^*\tau\tau,\ 4\tau,\ b\bar bZZ^*" />
   - with a photon pair: <LaTeX formula="HH\to \gamma\gamma WW^*,\ \gamma\gamma ZZ^*,\ \gamma\gamma\tau\tau" />
 - **Nine channels**, by the leptons, hadronic taus and photons reconstructed
@@ -23,7 +23,7 @@ ATLAS · full Run 2 · 13 TeV · <LaTeX formula="140\ \mathrm{fb}^{-1}" />
 
 ::right::
 
-<figure class="flow"><img src="../assets/hh/ml-fig04.png" alt="ATLAS simulation: Higgs pair decay modes on the left flow into the six multilepton analysis channels on the right." /><img src="../assets/hh/ml-fig05.png" alt="ATLAS simulation: Higgs pair decay modes with a photon pair flow into the three diphoton plus multilepton channels." /><figcaption><strong>Which decay ends in which channel</strong><br>top: lepton and tau channels · bottom: channels with a photon pair<br><a class="ref" href="https://doi.org/10.1007/JHEP08(2024)164">ATLAS, Figs. 4 and 5</a></figcaption></figure>
+<figure class="flow"><img src="../assets/hh/ml-fig04.png" alt="ATLAS simulation: Higgs pair decay modes on the left flow into the six multilepton analysis channels on the right." /><img src="../assets/hh/ml-fig05.png" alt="ATLAS simulation: Higgs pair decay modes with a photon pair flow into the three diphoton plus multilepton channels." /><figcaption><strong>Which decay ends in which channel</strong> · <a class="ref" href="https://doi.org/10.1007/JHEP08(2024)164">ATLAS, Figs. 4 and 5</a></figcaption></figure>
 
 ::ask::
 

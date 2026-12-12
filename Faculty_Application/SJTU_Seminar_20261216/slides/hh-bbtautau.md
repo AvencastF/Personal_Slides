@@ -17,7 +17,6 @@ Two <LaTeX formula="b" /> quarks and two tau leptons · among the three most sen
 
 - **Fully hadronic tau channel** (<LaTeX formula="\tau_{\rm had}\tau_{\rm had}" />)
   - events split by production mode and Higgs pair mass, one classifier for each category
-  - inputs and settings optimised with cross-validation
 - **It carries the result**: 3.8 expected alone, 3.3 for all channels combined
 - **Against the earlier analysis of the same data**
   - expected limit **15%** stronger · <LaTeX formula="\kappa_\lambda" /> interval 11% narrower · <LaTeX formula="\kappa_{2V}" /> interval 19% narrower
@@ -28,8 +27,8 @@ Two <LaTeX formula="b" /> quarks and two tau leptons · among the three most sen
 
 ## Run 2 + partial Run 3 · <span class="mywork">ML coordinator</span>
 
-- <strong class="mywork">Coordinated the graph neural network studies</strong> of the analysis
-- <strong class="mywork">Built the common training toolkit</strong> used by the channels
+- <strong class="mywork">Coordinated the graph neural network studies</strong>
+- <strong class="mywork">Built the common training toolkit</strong>
 
 <figure class="run3"><img src="../assets/bbtt-classifier-run3.svg" alt="ATLAS Run 3 post-fit classifier output for the fully hadronic tau channel at high reconstructed HH mass. Higher score bins have a larger signal fraction." /><figcaption>Run 3 classifier score, fully hadronic channel · <a class="ref" href="https://arxiv.org/abs/2607.26879">ATLAS, Fig. 8(c)</a></figcaption></figure>
 

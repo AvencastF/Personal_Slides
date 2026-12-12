@@ -4,7 +4,7 @@ defineProps({ step: { type: Number, default: 0 } })
 const rows = [
   { k: 'done', where: 'Colliders', sub: 'where it has transferred', see: 'particles in a detector', hid: 'neutrinos; which particle came from which', test: 'done', chain: ['fast simulation', 'LHC real data', 'LEP real data'] },
   { where: 'A neutrino experiment', sub: 'for example TRIDENT, JUNO', see: 'light on an array of sensors, in space and time', hid: 'the energy and direction of the neutrino', test: 'energy reconstruction' },
-  { where: 'A rare-event search', sub: 'a large, quiet detector', see: 'a handful of small signals', hid: 'what kind of interaction made them', test: 'rare-signal identification with few examples' },
+  { where: 'A rare-event search', sub: 'for example PandaX', see: 'a handful of small signals', hid: 'what kind of interaction made them', test: 'rare-signal identification with few examples' },
   { where: 'A sky survey', sub: 'cosmology', see: 'shapes and positions of galaxies', hid: 'the matter in between; the parameters of the Universe', test: 'parameter inference with uncertainties' },
 ]
 </script>

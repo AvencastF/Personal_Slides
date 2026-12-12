@@ -9,19 +9,18 @@ variant: paper comb
 
 ::subtitle::
 
-ATLAS · full Run 2 · from the Higgs pair rate <LaTeX formula="\mu_{HH}" /> to the self-coupling <LaTeX formula="\kappa_\lambda=\lambda_{HHH}/\lambda_{HHH}^{\rm SM}" />
+ATLAS · full Run 2 · from the Higgs pair rate <LaTeX formula="\mu_{HH}" /> to the self-coupling <LaTeX formula="\kappa_\lambda=\lambda_3/\lambda_3^{\rm SM}" />
 
 ::left::
 
-- **Higgs pairs: direct**
-  - <LaTeX formula="\kappa_\lambda" /> changes the rate and the kinematics of Higgs pair production
-- **Single Higgs: indirect**
-  - <LaTeX formula="\kappa_\lambda" /> enters single-Higgs rates through electroweak loops
+- **Two ways to reach** <LaTeX formula="\kappa_\lambda" />
+  - Higgs pairs, direct: rate and kinematics
+  - single Higgs, indirect: electroweak loops
 - <strong class="mywork">My contribution: the di-Higgs workspace</strong>
-  - <span class="mywork">the joint statistical model of the Higgs pair channels: shared signal parameters, correlated uncertainties</span>
+  - <span class="mywork">the joint statistical model of the Higgs pair channels</span>
 - **2023 · single Higgs + Higgs pairs**
-  - <LaTeX formula="-0.4<\kappa_\lambda<6.3" /> · the Higgs pair searches dominate
-  - with the other Higgs couplings free: <LaTeX formula="-1.4<\kappa_\lambda<6.1" />
+  - <LaTeX formula="-0.4<\kappa_\lambda<6.3" /> · Higgs pairs dominate
+  - other couplings free: <LaTeX formula="-1.4<\kappa_\lambda<6.1" />
 - **2024 · five Higgs pair channels**
   - <LaTeX formula="\mu_{HH}<2.9" /> (2.4 expected) · <LaTeX formula="-1.2<\kappa_\lambda<7.2" />
   - <span class="mywork">two inputs are my analyses: multilepton and <LaTeX formula="b\bar b\tau^+\tau^-" /></span>
@@ -35,6 +34,7 @@ ATLAS · full Run 2 · from the Higgs pair rate <LaTeX formula="\mu_{HH}" /> to 
 
 ::ask::
 
+<p class="take"><span>Where we are</span><i>The cubic term is known only to within a factor of about 7. <strong>Observing Higgs pairs is a goal of the HL-LHC</strong>; a precise <LaTeX formula="\kappa_\lambda" /> needs its full dataset, or a future lepton collider.</i></p>
 <p class="take"><span>What next</span><i>Rates test the <strong>strength</strong> of the Higgs interactions. What else do the decay products carry?</i></p>
 
 <!--
@@ -47,6 +47,8 @@ My contribution was the di-Higgs combination workspace. A workspace is the joint
 The left plot is the 2023 result, single Higgs and Higgs pairs together: kappa lambda is between minus 0.4 and 6.3. Look at the red curve, Higgs pairs alone. It almost coincides with the black one, so the constraint comes from the Higgs pair searches. And it holds when the other Higgs couplings are left free.
 
 The right plot is where Run 2 ends: five Higgs pair channels, with a limit of 2.9 times the Standard Model. Two of the five are analyses I worked on.
+
+So, back to the question I started with. The cubic term of the potential is known only to within a factor of about seven. That is not yet a measurement of the shape of the potential. Observing Higgs pairs at all is a goal of the high-luminosity LHC. A precise value of the self-coupling needs its full dataset, or a future lepton collider. Until then, every gain in the analysis counts.
 
 All of this measures rates, and rates test the strength of the Higgs interactions. I became interested in what else the decay products carry. In Higgs to WW, for instance: in what quantum state are the two W bosons produced?
 -->
