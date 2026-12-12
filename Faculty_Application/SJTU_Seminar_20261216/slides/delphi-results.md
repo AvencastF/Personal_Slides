@@ -11,6 +11,8 @@ clicks: 5
 
 ::stage::
 
+<div class="res">
+
 <TauSpinResults :step="$clicks" />
 
 <div class="band">
@@ -19,12 +21,16 @@ clicks: 5
 <p class="num"><small><LaTeX formula="C_{TT}" /> uncertainty</small><span>0.071</span><i>→</i><b>0.047</b></p>
 <p class="num"><small>expected CHSH significance</small><span>3.1σ</span><i>→</i><b>4.9σ</b></p>
 </div>
+</div>
 <div class="firsts" :class="{ on: $clicks >= 5 }">
-<p class="lead">What is <span>new</span><small>firsts, to our knowledge</small></p>
-<p><b>Full spin density matrix</b><span><i>first</i> for a lepton pair</span></p>
-<p><b>Entanglement</b><span><i>first</i> in leptons, and from the weak neutral current</span></p>
-<p><b>Steering · 8.3σ</b><span><i>first</i> above 5σ at a collider</span></p>
-<p><b>Bell-nonlocal state</b><span><i>first</i> from a measured spin density matrix at a collider</span></p>
+<p class="head">What is <span>new</span><small>to our knowledge</small></p>
+<div class="grid">
+<div><b>1st</b><p><strong>Full spin density matrix of a lepton pair</strong><span>all 15 coefficients, in one fit</span></p></div>
+<div><b>1st</b><p><strong>Entanglement in leptons, and from the weak neutral current</strong><span>far above 5σ · seen before in top-quark pairs</span></p></div>
+<div><b>1st</b><p><strong>Quantum steering above 5σ at a collider</strong><span>8.3σ</span></p></div>
+<div><b>1st</b><p><strong>Bell-nonlocal state from a measured spin density matrix at a collider</strong><span>optimal CHSH value 2.64 ± 0.11 · 5.2σ above 2</span></p></div>
+</div>
+<p class="also">and the spin correlations of the pair, <strong>2.4×</strong> more precise than the PDG average, from the same data</p>
 </div>
 </div>
 
@@ -47,15 +53,20 @@ clicks: 5
 .band { position:relative; }
 .band { margin-top:4px; }
 .band .adds { margin-top:0; }
-.firsts { position:absolute; inset:0; display:grid; grid-template-columns:150px repeat(4, minmax(0,1fr)); gap:18px; align-items:center; padding:7px 16px; border:1.5px solid var(--model-accent); border-radius:8px; background:color-mix(in srgb, var(--model-accent) 7%, var(--model-bg)); opacity:0; pointer-events:none; transition:opacity .5s; }
+.res { position:relative; }
+.firsts { position:absolute; inset:-4px -10px 0 -10px; display:flex; flex-direction:column; justify-content:center; gap:14px; padding:14px 30px; border:2px solid var(--model-accent); border-radius:10px; background:color-mix(in srgb, var(--model-accent) 5%, var(--model-bg)); opacity:0; pointer-events:none; transition:opacity .6s; z-index:5; }
 .firsts.on { opacity:1; }
-.firsts p { margin:0; font-size:12.5px; line-height:1.3; color:var(--model-fg); }
-.firsts p b { display:block; font-size:14px; font-weight:700; }
-.firsts p span { display:block; color:var(--model-muted); }
-.firsts p i { font-style:normal; font-weight:700; color:var(--model-accent); }
-.firsts .lead { font-size:19px; font-weight:700; line-height:1.2; }
-.firsts .lead span { display:inline; color:var(--model-accent); }
-.firsts .lead small { display:block; margin-top:3px; font-size:11.5px; font-weight:400; color:var(--model-muted); }
+.firsts p { margin:0; }
+.firsts .head { font-size:26px; font-weight:700; color:var(--model-fg); }
+.firsts .head span { color:var(--model-accent); }
+.firsts .head small { margin-left:12px; font-size:13px; font-weight:400; color:var(--model-muted); }
+.firsts .grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px 34px; }
+.firsts .grid > div { display:grid; grid-template-columns:auto minmax(0,1fr); gap:16px; align-items:center; padding-top:14px; border-top:1px solid color-mix(in srgb, var(--model-accent) 35%, transparent); }
+.firsts .grid b { font-size:58px; line-height:1; font-weight:800; letter-spacing:-.04em; color:var(--model-accent); }
+.firsts .grid strong { display:block; font-size:19px; line-height:1.25; font-weight:650; color:var(--model-fg) !important; }
+.firsts .grid span { display:block; margin-top:4px; font-size:14px; color:var(--model-muted); }
+.firsts .also { padding-top:12px; border-top:1px solid color-mix(in srgb, var(--model-accent) 35%, transparent); font-size:15px; color:var(--model-muted); text-align:center; }
+.firsts .also strong { color:var(--task-cls) !important; }
 .bias { margin:7px 0 0; font-size:13.5px; text-align:center; color:var(--model-fg); }
 .tdli { margin:3px 0 0; font-size:13.5px; color:var(--model-muted); text-align:center; }
 .tdli strong { color:var(--model-fg) !important; }
