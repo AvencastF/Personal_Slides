@@ -31,15 +31,15 @@ Built on <EveNetMark />: the agent plans, runs and checks an analysis, and the p
 </div>
 
 <!--
-A model is not yet a tool. To use EveNet for a new analysis you still need someone who knows how to prepare the data, fine-tune, and turn the output into a physics result. That expertise is the real barrier.
+A model is not yet a tool. To use EveNet you still need someone who knows how to prepare the data, fine-tune, and turn the output into a physics result.
 
-So with my collaborators we built EveAgent; the preprint is from this month. The physicist says what they want, in plain language, and does not have to say how.
+So with my collaborators we built EveAgent; the preprint is from this month. The physicist says what they want in plain language.
 
-It stands on two things, drawn at the bottom. The first is the foundation model. The agent does not invent a new network for each analysis: there is one pretrained representation of a collision, and the agent only decides how to use it. That is why the foundation model had to come first. The second is the physics wiki: papers, tools and procedures, so that what is learned in one analysis is kept for the next.
+It stands on two things. The foundation model: the agent does not invent a network for each analysis, it decides how to use one pretrained representation. And a physics wiki of papers, tools and procedures, so that what one analysis learns is kept.
 
-And the physicist stays in control. The agent first writes an analysis plan, and nothing runs until the physicist has approved it. At the end an independent reviewer agent recomputes the result blind.
+The physicist stays in control: nothing runs until the analysis plan is approved, and an independent reviewer agent recomputes the result blind.
 
-Two demonstrations. We asked it to reproduce the top-quark entanglement measurement I showed you: it reached 3.29 percent, against our 3.33 by hand. And it carried out a search that did not exist, for a charged Higgs boson, from generating the signal to the expected limits.
+Two demonstrations. It reproduced the top-quark entanglement measurement: 3.29 percent, against our 3.33 by hand. And it carried out a new search, for a charged Higgs boson, from signal generation to expected limits.
 
-Why show this here? With open data, a pretrained model and an agent on top, a theorist can ask how sensitive the data are to their model, and get a real analysis.
+With open data, a pretrained model and an agent, a theorist can ask how sensitive the data are to their model.
 -->

@@ -35,11 +35,11 @@ Tree-level SM, with $h$ measured from the vacuum.
 Trilinear coupling modifier $\displaystyle \kappa_\lambda \equiv \lambda_3/\lambda_3^{\mathrm{SM}}$ · SM prediction: $\kappa_\lambda=1$
 
 <!--
-As the early Universe cooled, the Higgs field settled into the vacuum we live in today. Is that vacuum stable? The dot marks today’s vacuum. Follow the gold curve to larger field values: beyond the barrier there can be a deeper minimum.
+We know the mass of the Higgs boson very well. What we do not know is the shape of its potential. The dot marks today's vacuum; follow the gold curve to larger field values, and beyond the barrier there can be a deeper minimum.
 
-What part of the potential can we measure? Near the minimum, the electroweak scale fixes its position and the Higgs mass fixes its curvature. The next term is cubic, and in the Standard Model its coefficient is then fixed. A virtual Higgs can split into two Higgs bosons through this interaction, so Higgs pairs test that prediction directly. Kappa lambda is the trilinear coupling in units of its Standard Model value.
+What can we measure? Near the minimum, the electroweak scale fixes the position and the Higgs mass fixes the curvature. The next term is cubic, and the Standard Model predicts its coefficient. A virtual Higgs can split into two Higgs bosons through this interaction, so Higgs pairs test that prediction directly. Kappa lambda is this coupling in units of its Standard Model value.
 
-There is also a link to the early Universe: in some extensions of the Standard Model, the physics that makes the electroweak transition first-order also shifts this coupling substantially. To measure it, we first need to find Higgs pairs.
+In some extensions of the Standard Model, a first-order electroweak transition in the early Universe shifts this coupling substantially.
 
 References for the speaker:
 - K. Leney, Seeing double (Higgs bosons), pp. 8–10 and 15–17 (2024).

@@ -30,13 +30,11 @@ Higgs pairs in multilepton final states · ATLAS · full Run 2 · 13 TeV · <LaT
 <p class="take"><span>My part</span><i class="mywork"><strong>Primary analyst of the 3-lepton channel</strong> and <strong>editor of the internal note</strong> for all nine channels.</i></p>
 
 <!--
-This is that search: the first in ATLAS to look for Higgs pairs in these decays.
+This is that search, the first in ATLAS to combine these decays. Leptons are clean: few other processes give three or four of them.
 
-Why leptons? A Higgs boson often decays to W bosons, Z bosons or tau leptons, and their decays give electrons and muons, which are clean: few other processes produce three or four of them.
+We sort collisions by what we reconstruct: electrons and muons, hadronic taus, photon pairs. That gives the nine boxes on the left. The pictures on the right show that one decay feeds several channels, and one channel collects several decays.
 
-We sort collisions by what we reconstruct: how many electrons and muons, how many hadronic taus, whether there is a photon pair. That gives the nine boxes on the left. The pictures on the right show why there are so many: one decay of the Higgs pair feeds several channels, and one channel collects several decays.
+Each box is a complete analysis: selection, backgrounds from data, a classifier, and a fit.
 
-Each box is a complete analysis: a selection, backgrounds estimated from data, a classifier, and a fit.
-
-My part was two things. I was the primary analyst of the three-lepton channel, the dark box, and I was the editor of the internal note for all nine. Let me show you the three-lepton channel.
+I was the primary analyst of the three-lepton channel, the dark box, and the editor of the internal note for all nine.
 -->

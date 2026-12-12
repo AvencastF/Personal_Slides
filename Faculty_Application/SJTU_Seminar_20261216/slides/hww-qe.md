@@ -37,15 +37,11 @@ From *how often* to *in which state* · the spins of a particle pair
 </table>
 
 <!--
-In a search, the question is how often something happens. A different question is: when a heavy particle decays to a pair, in which quantum state is that pair produced? The complete answer is the spin density matrix. It tells us whether the two spins are entangled, and whether the state is of the kind called Bell-nonlocal, at energies far above any table-top experiment.
+In a search we ask how often something happens. A different question: when a heavy particle decays to a pair, in which quantum state is the pair produced? The complete answer is the spin density matrix. It tells us whether the two spins are entangled, and whether the state is Bell-nonlocal.
 
-I could take up this question because, after the Run 2 analysis, I became convener of the ATLAS Non-resonant Multileptons subgroup: seven to eight analyses and over a hundred physicists, and the Higgs to WW study runs there.
+I could take this up as convener of the ATLAS Non-resonant Multileptons subgroup: seven to eight analyses and over a hundred physicists. The Higgs to WW study runs there; it uses the same lepton angle I had as a classifier input, now as the observable. Top-quark pairs and Z to tau pairs both come back later.
 
-The table shows three systems. Higgs to WW is under way in ATLAS, and I am not showing a result today. Top-quark pairs and Z to tau pairs will both come back in this talk.
+All three share one structure. The spin is read from the decay products in the rest frame of the particle, and to reach that frame we need the neutrinos, which escape.
 
-The three share one structure. The spin of each particle is read from the directions of its decay products in its rest frame. To reach that frame we need the neutrinos, and they escape.
-
-Look at the sketch. We measure one vector, the missing transverse momentum. The dashed paths are two ways to split it between two neutrinos, and both agree with what we observe. No detector precision closes that gap: one observation is compatible with many answers. So a single best guess is the wrong object. What we can learn is the distribution of answers consistent with what we saw.
-
-Let me put this next to what I saw in the Higgs pair search.
+Look at the sketch. We measure one vector, the missing transverse momentum. The dashed paths are two ways to split it between two neutrinos, and both agree with the data. So one best guess is the wrong object. What we can learn is the distribution of answers consistent with what we saw.
 -->

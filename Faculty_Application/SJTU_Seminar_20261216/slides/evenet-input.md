@@ -15,13 +15,11 @@ The input to EveNet
 <EventInput :step="$clicks" />
 
 <!--
-First the input. What is one event?
+What is one event? On the left is one collision, seen along the beam. After reconstruction it is a short list of particles: an electron, a muon and four jets. The dashed arrow is the missing transverse momentum.
 
-On the left is one collision, seen along the beam. After reconstruction it is a short list of particles: here an electron, a muon and four jets. The dashed arrow is the missing transverse momentum, the imbalance left by whatever escaped.
+[click] Each particle becomes one token: its momentum, its type, its charge.
 
-[click] Each particle becomes one token: its momentum, its type, its charge and two tags.
-
-[click] The list has no natural order, and its length changes from event to event. So an event is a point cloud, plus a few global quantities such as the missing momentum. Every process and every final state has this same format. That is what makes one shared model possible.
+[click] The list has no order and its length changes. So an event is a point cloud, plus a few global quantities. Every process and every final state has this format, and that makes one shared model possible.
 
 [click] This is what we hand to the model.
 -->

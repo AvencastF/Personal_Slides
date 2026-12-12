@@ -35,9 +35,9 @@ Two <LaTeX formula="b" /> quarks and two tau leptons · among the three most sen
 <div class="gain lead"><b>2.6σ</b><p><strong>The highest observed significance for Higgs pair production to date</strong><br><span>196 fb⁻¹ · 1.2σ expected · the world-leading Higgs pair result</span></p></div>
 
 <!--
-The second channel I worked on has two b quarks and two tau leptons. It is one of the three most sensitive Higgs pair channels at the LHC.
+The second channel I worked on has two b quarks and two tau leptons, one of the three most sensitive Higgs pair channels at the LHC.
 
-In the Run 2 analysis I led the optimisation of the classifiers in the fully hadronic channel, where both taus decay to hadrons. We split the events by production mode and by the mass of the Higgs pair, and trained one classifier for each category. That channel carries most of the sensitivity: alone it expects a limit of 3.8, and all channels together reach 3.3. Compared with the earlier analysis of the same data, the expected limit improved by 15 percent, and the intervals on the two couplings became narrower by 11 and 19 percent.
+In the Run 2 analysis I led the optimisation of the classifiers in the fully hadronic channel, which carries most of the sensitivity. Compared with the earlier analysis of the same data, the expected limit improved by 15 percent, and the intervals on the two couplings became narrower by 11 and 19 percent.
 
-When the first Run 3 data were added, I coordinated the machine learning of the analysis: the graph neural network studies, and a common training toolkit for the channels. With both runs the observed significance is 2.6 standard deviations, for 1.2 expected. This is the highest significance for Higgs pair production observed so far, and today the leading result in the world.
+With the first Run 3 data I coordinated the machine learning of the analysis: the graph neural network studies and a common training toolkit. With both runs the observed significance is 2.6 standard deviations, for 1.2 expected: the highest significance for Higgs pair production observed so far.
 -->

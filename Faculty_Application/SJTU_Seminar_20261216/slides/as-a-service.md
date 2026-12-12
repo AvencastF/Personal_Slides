@@ -37,15 +37,11 @@ How a foundation model can reach everyone who wants to run it
 </style>
 
 <!--
-One more piece, the least visible one: how does a model reach the people who want to use it?
+One more piece: how does a model reach the people who want to run it?
 
-A foundation model needs GPUs, but most physics software runs on ordinary CPU nodes. If every user needs their own GPU, the model stays in the hands of a few specialists.
+A foundation model needs GPUs, but most physics software runs on CPU nodes. With inference as a service the software stays where it is, and sends its heavy computations to a few shared GPU servers.
 
-The answer is inference as a service. The software stays where it is. When it needs a heavy computation, it sends a request over the network to a few GPU servers, which share the GPUs among many clients and send the results back.
+This is being tested in ATLAS now. To be precise, the first application is not a foundation model: it is track finding for the High-Luminosity LHC. Sharing one GPU gave two to four times the throughput, at a cost of about 40 milliseconds per event.
 
-This is being tested in ATLAS now, and I should be precise: the first application is not a foundation model. It is track finding on GPUs, for the High-Luminosity LHC. In the tests shown this year, sharing one GPU among many clients gave two to four times the throughput, and the service itself costs about 40 milliseconds per event.
-
-I have recently joined this effort, and I coordinate the University of Washington team.
-
-My reason is the last line. The same route can carry a foundation model. That is not done yet: it is the goal. Deployed once, on a server, and run by any analysis and any agent.
+I coordinate the University of Washington team in this effort. My reason is the last line: the same route can carry a foundation model, deployed once and run by any analysis and any agent. That is the goal, not yet done.
 -->

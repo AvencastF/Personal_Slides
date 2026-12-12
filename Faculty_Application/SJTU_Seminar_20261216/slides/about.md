@@ -20,15 +20,11 @@ Yulei Zhang · postdoctoral scholar, University of Washington · ATLAS Collabora
 </style>
 
 <!--
-One minute on who I am, because for me this is a return.
+For me this is a return. I entered Shanghai Jiao Tong University in 2012, the summer the Higgs boson was discovered, and a year later I joined the particle physics group here, with Professor Liang Li and Professor Haijun Yang.
 
-I entered Shanghai Jiao Tong University as a physics student in 2012, the summer the Higgs boson was discovered. A year later, still an undergraduate, I joined the particle physics group here, with Professor Liang Li and Professor Haijun Yang.
+Then a detour: a master's in financial engineering at Columbia, which convinced me that physics is more interesting. At the end of 2018 I came back, and did my Ph.D. jointly here and at APC in Paris, in ATLAS, on Higgs boson pairs. Since 2024 I have been a postdoctoral scholar at the University of Washington.
 
-Then I took a detour: a master's in financial engineering at Columbia. Two years of finance were enough to convince me that physics is more interesting. At the end of 2018 I came back to research with Professor Li, and did my Ph.D., jointly supervised here and at APC in Paris, in ATLAS, on Higgs boson pairs. Since 2024 I have been a postdoctoral scholar at the University of Washington.
+[click] These are my papers, in four groups. I lead the EveNet project, which is most of this talk, and each paper appears again on the slide where its result is shown.
 
-I will not read the lists. In ATLAS I lead the Higgs pair search in multilepton final states.
-
-[click] And these are my papers, in four groups: foundation models, quantum information, Higgs boson pairs, and new experiments. I lead the EveNet project, which is most of this talk, and you will see each of these papers again on the slide where its result appears.
-
-But it started with the Higgs boson, so let me start there. We know its mass very well. What we do not know is the shape of its potential.
+It started with the Higgs boson, so let me start there.
 -->

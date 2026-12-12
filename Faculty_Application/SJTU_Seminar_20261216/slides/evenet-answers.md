@@ -18,15 +18,15 @@ The two questions we started from
 <!--
 Back to the two questions.
 
-The first came from the Higgs pair search: what can we learn once and reuse across analyses?
+What can we learn once and reuse?
 
-[click] One pretrained model was reused across very different analyses, and the gain was largest where data are scarce. Fifty percent more sensitivity across the 121 mass points, and 7.6 sigma in real collision data.
+[click] One pretrained model, reused across very different analyses, with the largest gain where data are scarce: 50 percent more sensitivity across 121 searches, and 7.6 sigma in real data.
 
-The second came from the neutrinos: what can we infer from incomplete observations?
+What can we infer from incomplete observations?
 
-[click] The model does not guess the invisible particles once; it samples them. That is precise enough to measure entanglement in top-quark pairs, even with very little training data.
+[click] The model samples the invisible particles, precisely enough to measure entanglement.
 
-To close the loop with where I started: the same approach is now being used in the ATLAS Higgs pair analysis I coordinate. Those results are not yet public.
+And to close the loop: the same approach is now in use in the ATLAS Higgs pair analysis I coordinate. Those results are not yet public.
 
-Everything so far was a benchmark, with the answer known. The real test of a tool is a measurement that had not been done.
+So far these were benchmarks, with the answer known. The real test is a measurement that had not been done.
 -->

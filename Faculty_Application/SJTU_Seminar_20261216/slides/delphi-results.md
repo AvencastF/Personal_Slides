@@ -75,21 +75,17 @@ clicks: 5
 </style>
 
 <!--
-Here is what comes out. These are observed results on the DELPHI data. They are preliminary, and the paper is in preparation.
+These are observed results on the DELPHI data. They are preliminary; the paper is in preparation.
 
-[click] Start with a quantity that LEP itself measured: the transverse spin correlation of the two taus, C TT. The grey line is the Standard Model prediction. DELPHI published it in 1997 with an uncertainty of about 0.23, ALEPH with 0.14, and the average is 0.12. From the DELPHI data alone, we now obtain 0.05: more than twice as precise as the PDG average, and more than four times as precise as DELPHI's own result on the same data.
+[click] Start with a quantity LEP itself measured: the transverse spin correlation of the two taus, C TT. DELPHI published it with an uncertainty of 0.23, and the world average is 0.12. From the DELPHI data alone we obtain 0.05: more than twice as precise as the average, and four times DELPHI's own result. The second correlation, C TN, improves in the same way. Nothing was added to the data.
 
-The second, C TN, was measured only by ALEPH, to 0.14. We reach 0.05 again. Nothing was added to the data.
+[click] With that precision we reconstruct the complete spin state, all fifteen coefficients in one fit. First, entanglement: the witness is zero or negative for a separable state, and we measure 1.48, far beyond five sigma.
 
-[click] With that precision we can reconstruct the complete spin state of the pair, all fifteen coefficients in one fit, and ask quantum-information questions of it. First, entanglement. The witness is zero or negative for any separable state. We measure 1.48 with an uncertainty of 0.10, far beyond five sigma. The two taus are entangled.
+[click] Second, the CHSH value of the measured state: 2.64, which is 5.2 sigma above 2. To be careful: this says the quantum state is of the kind called Bell-nonlocal. It is not a test of local realism.
 
-[click] Second, the CHSH value of the measured state, maximised over the choice of measurement axes. It is 2.64, which is 5.2 sigma above 2. Because we maximise, the significance comes from fifty million pseudo-experiments, each analysed exactly like the data; five of them reach the observed value. I want to be careful: this is a statement about the quantum state, that it is of the kind called Bell-nonlocal. It is not a test of local realism, and I do not claim one.
+[click] How much of this is the model? On the same events, without inferring the neutrinos, the expected uncertainty on C TT is 0.071; with EveNet it is 0.047, and the expected CHSH significance goes from about 3 sigma to about 5. And the entanglement is not put in by the model: trained with the spin correlations switched off, it gives the same result.
 
-[click] How much of this is the model? On the same events, if we reconstruct the tau directions in the classical way, without inferring the neutrinos, the expected uncertainty on C TT is 0.071. With the neutrinos sampled by EveNet it is 0.047, and the expected CHSH significance goes from about 3 sigma to about 5. These are expected values, statistical only.
+[click] What is new, to our knowledge: the first full spin density matrix of a lepton pair; the first entanglement in leptons; quantum steering above five sigma; and the first Bell-nonlocal state from an unconstrained spin density matrix, all fifteen coefficients free.
 
-One objection: is the entanglement measured, or put in by a model trained on Standard Model simulation? We tested this. A second model, trained with the spin correlations switched off, gives the same expected result. The numbers are in the backup.
-
-[click] So what is new here? To our knowledge, four things. The first full spin density matrix of a lepton pair. The first observation of entanglement in leptons, and from the weak neutral current. Quantum steering at more than eight sigma, the first time above five at a collider. And the first Bell-nonlocal state derived from an unconstrained spin density matrix, with all fifteen coefficients free in the fit. The earlier Bell-type results at colliders, from BESIII in hyperon pairs, use a matrix fixed by two production parameters.
-
-So modern analysis methods, and a model pretrained for another collider, made a thirty-year-old dataset more than twice as precise. The model is what takes the Bell test from three to five sigma. Tomorrow at TDLI I will go through this analysis properly.
+So modern analysis methods and a model pretrained for another collider made a thirty-year-old dataset more than twice as precise, and the model takes the Bell test from three to five sigma. The full analysis is tomorrow at TDLI.
 -->

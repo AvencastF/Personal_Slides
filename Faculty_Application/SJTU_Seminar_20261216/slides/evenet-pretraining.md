@@ -15,13 +15,11 @@ layout: model
 <PretrainStrategy />
 
 <!--
-How is the model pretrained? Once, on one sample.
+Pretraining is done once: 500 million simulated collisions from ten Standard Model processes, with a generic fast detector simulation, not ATLAS or CMS.
 
-The sample is simulation: 500 million collisions from ten Standard Model processes. The detector is a generic fast simulation, not ATLAS or CMS.
+There are two stages. The first is self-supervised: hide parts of each event and recover them. The second adds physics supervision: name the process, and generate the invisible particles. That is the full model.
 
-Training has two stages. Stage one is self-supervised: hide parts of each event and recover them. It needs no labels, and it gives the model I will call SSL. Stage two adds physics supervision: the model also learns to name the process and to generate the invisible particles. That is the full model.
+Scratch is the same architecture with no pretraining. The difference between Full and Scratch is what pretraining buys.
 
-Scratch is the same architecture with no pretraining at all. In everything that follows, the difference between Full and Scratch is what pretraining buys.
-
-Now the three tests. In each I use a public dataset and a published benchmark, and I show two comparisons: against the same network without pretraining, and against the published result.
+Now three tests, each on a public dataset with a published benchmark.
 -->

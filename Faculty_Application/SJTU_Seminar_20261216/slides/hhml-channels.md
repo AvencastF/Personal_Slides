@@ -33,11 +33,11 @@ ATLAS · full Run 2 · 95% CL upper limits on the Higgs pair rate, in units of t
 <div class="role mywork"><span>Current role</span><p><strong>Analysis Contact</strong> of the ATLAS <LaTeX formula="HH\to" /> multilepton search · Run 2 + partial Run 3</p><p class="sub">I lead the full nine-channel analysis, a team of <strong>about 40 physicists</strong></p></div>
 
 <!--
-And this is the result. Each row is one channel; the two outlined rows are my three-lepton channel, which is the most sensitive of the six multilepton channels, and the combination of all nine. Together we exclude a Higgs pair rate above 17 times the Standard Model prediction.
+Here is the full result. Each row is one channel; the outlined rows are my three-lepton channel and the combination of all nine. Together we exclude a Higgs pair rate above 17 times the Standard Model. The uncertainty is dominated by the size of the dataset.
 
-All nine channels go into one fit. Backgrounds that appear in several channels are measured once in data and shared, and the uncertainties are correlated. And I presented the analysis at each step of the ATLAS review: the editorial board meeting, the request to unblind, the unblinding approval, and the paper approval meeting.
+I presented the analysis to the collaboration at all four approval stages, up to the paper approval.
 
-After my PhD I became the Analysis Contact for the next round, with the first Run 3 data. So today I lead the whole analysis, a team of about 40 physicists.
+Today I am the Analysis Contact for the next round, with the first Run 3 data: I lead the whole analysis, a team of about 40 physicists.
 
-Leading nine channels showed me the limit of this way of working. We train nine classifiers, each from scratch, and in the channels with hadronic taus few simulated signal events survive the selection, so those classifiers have little to learn from. Hold that thought; I will come back to it.
+Leading nine channels showed me a limit. We train nine classifiers, each from scratch, and in the hadronic tau channels few simulated signal events survive, so those classifiers have little to learn from. I will come back to this.
 -->

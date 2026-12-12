@@ -38,13 +38,11 @@ Proton–proton collisions at the LHC, recorded by the ATLAS detector
 <div v-click class="br-note"><span class="swatch"></span><span><strong>Multilepton search (HHML)</strong> · <LaTeX formula="{\sim}12\%" /> of HH before selection</span></div>
 
 <!--
-To reach the cubic term we need two Higgs bosons from the same collision.
+To reach the cubic term we need two Higgs bosons from one collision. The place is the Large Hadron Collider at CERN, where I work on ATLAS.
 
-The place to look is the Large Hadron Collider at CERN, where I work on ATLAS, one of its two general-purpose detectors.
-
-Higgs pairs come mostly from gluon fusion, through these two diagrams. The triangle contains the cubic interaction, and it interferes destructively with the box. That is why the rate is small, and also why it is sensitive to the coupling. In all of Run 2 we expect about 4,600 Higgs pairs, against nearly eight million single Higgs bosons.
+Higgs pairs come mostly from gluon fusion, through these two diagrams. The triangle contains the cubic interaction and interferes destructively with the box. That makes the rate small, and sensitive to the coupling: in all of Run 2 we expect about 4,600 Higgs pairs, against nearly eight million single Higgs bosons.
 
 Each Higgs then decays independently. The best-known searches use the largest cells of this table, with b quarks.
 
-[click] The shaded cells are different. They contain W, Z or tau decays, which can give electrons and muons. Each cell is small; together they are about 12 percent of all pairs. Collecting these signatures in one search was a core project of my PhD.
+[click] The shaded cells contain W, Z or tau decays, which give electrons and muons. Together they are about 12 percent of all pairs. Collecting them in one search was a core project of my PhD.
 -->

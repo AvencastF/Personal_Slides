@@ -52,19 +52,19 @@ Rediscovering <LaTeX formula="\Upsilon\to\mu^+\mu^-" /> in CMS open data · same
 </style>
 
 <!--
-The second test is on real data. A model pretrained only on simulation: is it of any use on real collisions?
+The second test: is a model pretrained only on simulation of any use on real collisions?
 
-We use CMS open data: real muon pairs. The target is the Upsilon, a well-known particle that decays to two muons, here produced inside jets. There the background is enormous: in the plain mass spectrum the Upsilon is only a 1.6 sigma hint. And there is no reliable simulation of it, so the analysis uses data alone. It is a published analysis, in Physical Review Letters last year. We use the same data and the same strategy, and replace their model with ours.
+We use CMS open data, real muon pairs, and look for the Upsilon, a known particle, produced inside jets. The background is enormous: in the plain mass spectrum the Upsilon is a 1.6 sigma hint, and there is no reliable simulation. This is a published analysis; we keep its data and strategy and replace the model.
 
-The method: we choose a mass window where a particle might be, and call the regions on either side the sidebands.
+We choose a mass window, and call the regions on either side the sidebands.
 
-[click] Step one. The generative head is trained on the real events in the sidebands. It learns what background events look like.
+[click] The generative head is trained on real events in the sidebands, and learns what background looks like.
 
-[click] Step two. We ask it to generate events inside the window: what the window should contain if there is nothing there.
+[click] It then generates events inside the window: what the window should contain if nothing is there.
 
-[click] Step three. A classifier is trained to tell the real events in the window from the generated ones. Its output becomes a weight for each event. In the weighted spectrum the background is suppressed, and the peak appears.
+[click] A classifier separates the real events in the window from the generated ones, and its output weights each event. The background is suppressed and the peak appears.
 
-The pretrained model reaches 7.6 sigma, against 6.4 for the published analysis, which uses a small dedicated model on a few high-level quantities. The 1.5 is something else: our own large network trained from scratch on these few events. It is a control: a model of this size is usable here only because it was pretrained.
+The pretrained model reaches 7.6 sigma, against 6.4 for the published analysis. From scratch, the same network gives 1.5: a model of this size is usable here only because it was pretrained.
 
 This is a rediscovery of a known particle, not a discovery.
 -->

@@ -48,15 +48,11 @@ Pretraining pays where examples are scarce · 121 mass hypotheses · <LaTeX form
 </style>
 
 <!--
-The first test goes back to the Higgs pair search: many related tasks, and little data for each.
+The first test goes back to the Higgs pair search: many related tasks, little data for each.
 
-Imagine a search for a new heavy particle whose mass is unknown. We repeat it for 121 combinations of two masses, each with only one to ten thousand simulated signal examples.
+A search for a new heavy particle of unknown mass, repeated for 121 mass combinations, each with only a few thousand simulated signal events. We fine-tune the one pretrained model 121 times. The signal is not in the pretraining sample, and the detector simulation is the full CMS one.
 
-So we take the one pretrained model and fine-tune it 121 times. Two things make it harder: this signal does not appear in the pretraining sample, and the detector simulation is the full CMS one, more realistic than what the model was pretrained on.
+In the figure, each point is one mass hypothesis and the height is the sensitivity. Dark blue is the pretrained model; yellow is the same network from scratch; green and pink are boosted decision trees and TabPFN, a foundation model for tables. The strip underneath shows which method is best: almost entirely blue.
 
-In the figure, each point along the horizontal axis is one mass hypothesis, and the height is the sensitivity: the factor by which the classifier improves the significance of a search. Dark blue is the pretrained model. Yellow is exactly the same network trained from scratch. Green and pink are the standard tools: boosted decision trees, and TabPFN, a foundation model for tabular data. The strip underneath shows which method is best, and it is almost entirely blue.
-
-The pretrained model is about 50 percent more sensitive than the same network without pretraining, about 20 percent above boosted trees and 10 percent above TabPFN. Without pretraining, this network is below both. With pretraining it wins, in a third of the training steps.
-
-So the gain appears exactly where each task has little data.
+The pretrained model is about 50 percent more sensitive than the same network without pretraining, and above both standard tools, in a third of the training steps. The gain appears exactly where data are scarce.
 -->

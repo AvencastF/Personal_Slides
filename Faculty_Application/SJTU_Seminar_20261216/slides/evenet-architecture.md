@@ -17,9 +17,9 @@ One shared representation, five task heads
 <EveNetArchitecture scene="core" :step="$clicks" />
 
 <!--
-Here is the model as a box. A particle cloud and the global quantities go in, and five kinds of answers come out.
+The model as a box: a particle cloud goes in, five kinds of answers come out.
 
-[click] Inside, two shared stages learn the relations between particles and put each particle in the context of the whole event. Three heads read that context: classification, assignment and segmentation. Two more heads are generative: they are diffusion decoders.
+[click] Inside, shared stages put each particle in the context of the whole event. Three heads read that context: classification, assignment and segmentation. Two more are generative, diffusion decoders.
 
-The point is the sharing. All five tasks train and use the same representation. The drawing is a schematic.
+The point is the sharing: all five tasks use the same representation.
 -->

@@ -32,11 +32,11 @@ Dominant signal: <LaTeX formula="HH\to WW^*WW^*\to 3\ell+3\nu+jj" />
 <div class="keys one"><div><b>&lt; 19 × SM</b><span>Higgs pair rate at 95% CL, this channel alone · 29 expected<br>the most sensitive of the six multilepton channels</span></div></div>
 
 <!--
-This is my channel. The dominant signal is two Higgs bosons decaying to four W bosons, which gives three leptons, neutrinos and jets.
+The dominant signal here is two Higgs bosons decaying to four W bosons: three leptons, neutrinos and jets.
 
-After the selection we expect about one signal event in about 2,700 background events. So everything depends on knowing the background. Events with three real leptons, mostly WZ production, come from simulation, corrected in a control region. Events where one lepton is fake come from a template fit: three control regions, one normalisation factor for each source.
+After the selection we expect about one signal event in 2,700 background events, so everything depends on the background. Events with three real leptons, mostly WZ, come from simulation corrected in a control region. Events with a fake lepton come from a template fit to data.
 
-Then the classifier. I introduced a gradient boosted decision tree, the first use of machine learning in this channel. The strongest of its 22 inputs is the angle between two of the leptons. That is physics: the Higgs boson has spin zero, so the spins of the two W bosons are correlated and the leptons tend to fly close together. Remember this; it comes back later as a measurement of its own.
+Then the classifier. I introduced a boosted decision tree, the first use of machine learning in this channel. Its strongest input is the angle between two leptons. That is physics: the Higgs has spin zero, so the two W spins are correlated and the leptons fly close together.
 
-The classifier alone improved the expected sensitivity by a factor of 2.8. With more data and better lepton identification, the channel gained a factor of ten over the previous ATLAS search. On the right is the result: the red line is the signal multiplied by one hundred, and the channel alone excludes 19 times the Standard Model rate.
+The classifier alone improved the expected sensitivity by a factor of 2.8, and the channel gained a factor of ten over the previous ATLAS search. On the right, the red line is the signal times one hundred.
 -->

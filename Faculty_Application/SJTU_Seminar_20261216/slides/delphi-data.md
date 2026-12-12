@@ -30,13 +30,11 @@ Quantum states of <LaTeX formula="\tau" /> pairs: my feasibility study, now carr
 </div>
 
 <!--
-So here is a real measurement.
+Here is one. It starts from my own earlier work: a study, published this year in JHEP, showing that the quantum state of tau pairs can be measured at a collider, provided the neutrinos are inferred well enough.
 
-It starts from my own earlier work. I had studied whether the quantum state of tau pairs can be measured at a collider. The answer, published this year in JHEP, was yes, provided the neutrinos can be inferred well enough. With EveNet, we can take that from a possibility to a measurement.
+Where? At LEP, the electron-positron collider that stood in the LHC tunnel. DELPHI was one of its four detectors, and its data are now open. We use 1992 to 1995, taken at the Z boson.
 
-Where? At LEP, the electron-positron collider that stood in the tunnel that now holds the LHC. DELPHI was one of its four detectors. The collaboration ended long ago, but the data are now open. We use the data from 1992 to 1995, taken at the Z boson.
+An electron and a positron make a Z, which decays to two taus. It is a clean quantum system: the spins are entangled and the initial state is known. But every tau decay hides at least one neutrino.
 
-The process is on the right. An electron and a positron make a Z, which decays to a pair of tau leptons. It is a very clean quantum system: the spins are entangled, and the initial state is known exactly. But every tau decay contains at least one neutrino, so to read the spins we have to infer what escaped.
-
-How? With the model I have just described: pretrained for the LHC, and fine-tuned here to a different collider, a different detector and a different energy. The question is what a model of today can still find in data from the 1990s.
+So we take the model pretrained for the LHC and fine-tune it to a different collider, a different detector and a different energy.
 -->

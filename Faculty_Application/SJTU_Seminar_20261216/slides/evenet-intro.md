@@ -21,13 +21,9 @@ Two limits I kept meeting, in the Higgs pair search and in quantum-state measure
 </style>
 
 <!--
-Two experiences, pointing to the same need.
+Two experiences, one need. From the Higgs pair search: every channel trains its own model, and some have too few simulated events. From the quantum-state measurements: part of every event is invisible, and recovering it is under-constrained.
 
-The first, from the Higgs pair search: every channel trains its own model, and some channels have too few simulated events to train one well.
+[click] So two questions. What can we learn once and reuse across analyses? What can we infer from incomplete observations?
 
-The second, from the quantum-state measurements: part of every event is invisible, and recovering it is an under-constrained problem.
-
-[click] So each leaves a question. What can we learn once and reuse across analyses? And what can we infer from incomplete observations?
-
-[click] That model is EveNet: an event-level foundation model for collider physics, pretrained once on 500 million simulated collisions and then adapted to each task. I initiated and led the project, and it was published this year in Nature Machine Intelligence. I will first show briefly how it works, and then put it to three tests: a search for new particles, real collision data, and a measurement of entanglement.
+[click] The answer is EveNet: an event-level foundation model for collider physics, pretrained once on 500 million simulated collisions and adapted to each task. I initiated and led the project; it was published this year in Nature Machine Intelligence. First how it works, then three tests.
 -->
