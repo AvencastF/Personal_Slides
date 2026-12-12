@@ -46,15 +46,15 @@ Pretraining pays where examples are scarce · 121 mass hypotheses · <LaTeX form
 </style>
 
 <!--
-The first test goes back to what I described in the Higgs pair search: many related tasks, and little data for each. Can a model that was trained once help?
+The first test goes back to the Higgs pair search: many related tasks, and little data for each.
 
-Imagine a search for a new heavy particle whose mass is unknown. We have to repeat the search for every mass we consider: here, 121 combinations of two masses. Each one is its own classification problem, signal against background, and for each we have only one to ten thousand simulated signal examples. That is the situation of the hadronic tau channels I showed earlier: many related tasks, little data for each.
+Imagine a search for a new heavy particle whose mass is unknown. We repeat the search for every mass we consider: here, 121 combinations of two masses. Each is its own classification problem, with only one to ten thousand simulated signal examples.
 
-So the experiment is the one in the strip at the top. We take the one pretrained model and fine-tune it 121 times, once for each mass. Then we compare the search sensitivity with other methods. Two things make it harder: this signal does not appear anywhere in the pretraining sample, and the detector simulation is the full CMS one, more realistic than what the model was pretrained on.
+So we take the one pretrained model and fine-tune it 121 times. Two things make it harder: this signal does not appear in the pretraining sample, and the detector simulation is the full CMS one, more realistic than what the model was pretrained on.
 
-In the figure, each point along the horizontal axis is one of the 121 mass hypotheses, and the height is the sensitivity. The measure is a standard one: the fraction of signal the classifier keeps, divided by the square root of the fraction of background it keeps, at its best working point. It is the factor by which the classifier improves the significance of a search. Dark blue is the pretrained model. Yellow is exactly the same network trained from scratch. Green and pink are the standard tools: boosted decision trees, and TabPFN, a foundation model for tabular data published in Nature last year. The coloured strip underneath shows which method is best at each point, and it is almost entirely blue. The lighter blue is a control pretrained with classification only.
+In the figure, each point along the horizontal axis is one mass hypothesis, and the height is the sensitivity: the factor by which the classifier improves the significance of a search. Dark blue is the pretrained model. Yellow is exactly the same network trained from scratch. Green and pink are the standard tools: boosted decision trees, and TabPFN, a foundation model for tabular data published in Nature last year. The strip underneath shows which method is best at each point, and it is almost entirely blue.
 
-The three numbers at the bottom are the result. The pretrained model is about 50 percent more sensitive than the same network without pretraining, about 20 percent above boosted trees, and about 10 percent above TabPFN. Without pretraining, this network is below both: on so few examples a large model cannot compete. With pretraining it wins, and it gets there in a third of the training steps.
+The pretrained model is about 50 percent more sensitive than the same network without pretraining, about 20 percent above boosted trees and 10 percent above TabPFN. Without pretraining, this network is below both: on so few examples a large model cannot compete. With pretraining it wins, in a third of the training steps.
 
-So the gain from the foundation model appears exactly where each task has little data.
+So the gain appears exactly where each task has little data.
 -->

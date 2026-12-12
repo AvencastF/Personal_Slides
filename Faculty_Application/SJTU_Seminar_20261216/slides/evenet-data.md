@@ -52,19 +52,19 @@ Rediscovering <LaTeX formula="\Upsilon\to\mu^+\mu^-" /> in CMS open data · same
 <!--
 The second test is on real data. A model pretrained only on simulation: is it of any use on real collisions?
 
-We use CMS open data from 2016: real muon pairs. The target is the Upsilon, a well-known particle that decays to two muons. Usually it is found with isolated muons. Here we look for Upsilons produced inside jets, where the muons are surrounded by other particles. That is interesting physics: it tests how quarks turn into hadrons. But standard searches require isolated muons, so they do not look there, and once you drop that requirement the background is enormous: in the plain mass spectrum the Upsilon is only a 1.6 sigma hint. There is also no reliable simulation of this background. So the analysis is done with data alone. This is a published analysis, in Physical Review Letters last year. We use the same data and the same strategy, and replace their model with ours.
+We use CMS open data: real muon pairs. The target is the Upsilon, a well-known particle that decays to two muons, here produced inside jets. Standard searches require isolated muons, so they do not look there, and without that requirement the background is enormous: in the plain mass spectrum the Upsilon is only a 1.6 sigma hint. There is also no reliable simulation of this background, so the analysis uses data alone. It is a published analysis, in Physical Review Letters last year. We use the same data and the same strategy, and replace their model with ours.
 
-The picture is an illustration of the method. Each bar counts events at a given mass of the muon pair. We choose a window where a new particle might be, and call the regions on either side the sidebands.
+The picture illustrates the method. We choose a mass window where a particle might be, and call the regions on either side the sidebands.
 
-[click] Step one. The generative head of EveNet is trained on the real events in the sidebands. It learns what ordinary background events look like, and how that changes with mass.
+[click] Step one. The generative head is trained on the real events in the sidebands. It learns what background events look like.
 
-[click] Step two. We ask it to generate events inside the window. Because it has only seen the sidebands, what it produces is what the window should contain if there is nothing new there.
+[click] Step two. We ask it to generate events inside the window: what the window should contain if there is nothing there.
 
-[click] Step three. We train a classifier to tell the real events in the window from the generated ones. If they were identical, it could not. Its output tells us, for each real event, how much more signal-like than background-like it is. We use that number as a weight for the event. In the weighted spectrum the background is suppressed, and the peak appears.
+[click] Step three. A classifier is trained to tell the real events in the window from the generated ones. Its output becomes a weight for each event. In the weighted spectrum the background is suppressed, and the peak appears.
 
-On the right is the result in real data. The top panel shows the simple version: as we cut harder on the classifier, from orange to green, the Upsilon peaks rise above the dashed background prediction. The bottom panel is the weighted spectrum, with the background subtracted. The significance I quote comes from the weighted spectrum.
+On the right is the result in real data: as the selection tightens, the Upsilon peaks rise above the background prediction.
 
-The bars give the median local significance over many pseudo-experiments. The pretrained model reaches 7.6 sigma, above the 6.4 of the published analysis of the same data, obtained in the same way. I want to be careful about the two comparisons. Against the published analysis, the gain is from 6.4 to 7.6. That analysis uses a small dedicated model on a few high-level quantities; ours reads the full list of particles. The 1.5 is something else: it is our own large network trained from scratch on these few events. It is not a competitor, it is a control. It shows that a model of this size is usable here only because it was pretrained. Self-supervised pretraining alone gives almost the full gain, which makes sense, because it is the generative head that does the work here.
+The pretrained model reaches 7.6 sigma, against 6.4 for the published analysis, which uses a small dedicated model on a few high-level quantities. The 1.5 is something else: our own large network trained from scratch on these few events. It is a control, not a competitor. It shows that a model of this size is usable here only because it was pretrained.
 
-Two cautions. This is a rediscovery of a known particle, not a discovery. And as a control, on muon pairs of the same charge, where no resonance exists, the method finds nothing.
+Two cautions. This is a rediscovery of a known particle, not a discovery. And on muon pairs of the same charge, where no resonance exists, the method finds nothing.
 -->

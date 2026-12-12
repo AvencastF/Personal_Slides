@@ -19,13 +19,13 @@ Yulei Zhang · postdoctoral scholar, University of Washington · ATLAS Collabora
 </style>
 
 <!--
-Before the physics, one minute on who I am, because for me this is a return.
+One minute on who I am, because for me this is a return.
 
-I entered Shanghai Jiao Tong University as a physics student in 2012. That was the summer the Higgs boson was discovered. A year later, still an undergraduate, I joined the particle physics group here, working with Professor Liang Li and Professor Haijun Yang. So I belong to the first generation of students for whom the Higgs was never a hypothesis: it was a particle to be measured.
+I entered Shanghai Jiao Tong University as a physics student in 2012, the summer the Higgs boson was discovered. A year later, still an undergraduate, I joined the particle physics group here, with Professor Liang Li and Professor Haijun Yang.
 
-Then I took a detour. After my bachelor's degree I went to Columbia for a master's in financial engineering. Two years of finance were enough to convince me that physics is more interesting. So at the end of 2018 I came back and started research again with Professor Li, and then did my Ph.D., jointly supervised here and at APC in Paris, in ATLAS, on Higgs boson pairs. Since 2024 I have been a postdoctoral scholar at the University of Washington.
+Then I took a detour: a master's in financial engineering at Columbia. Two years of finance were enough to convince me that physics is more interesting. At the end of 2018 I came back to research with Professor Li, and did my Ph.D., jointly supervised here and at APC in Paris, in ATLAS, on Higgs boson pairs. Since 2024 I have been a postdoctoral scholar at the University of Washington.
 
-A few things from those years, and I will not read them all. In ATLAS I am the analysis contact of the Higgs pair search in multilepton final states, I convened the corresponding subgroup, and I coordinated the machine learning in the search with b quarks and tau leptons. I lead the EveNet project, which was published this year in Nature Machine Intelligence, and I will spend most of this talk on it. And I help organise the community around AI in physics, through the FAIR Universe challenges at NeurIPS.
+I will not read the lists. In ATLAS I am the analysis contact of the Higgs pair search in multilepton final states, and I convened the corresponding subgroup. I lead the EveNet project, published this year in Nature Machine Intelligence, which is most of this talk.
 
-But it started with the Higgs boson, so let me start there too. Fourteen years after the discovery we know its mass very well. What we still do not know is the shape of its potential, and that question reaches all the way to the fate of the Universe.
+But it started with the Higgs boson, so let me start there. Fourteen years after the discovery we know its mass very well. What we do not know is the shape of its potential.
 -->

@@ -35,11 +35,11 @@ Tree-level SM, with $h$ measured from the vacuum.
 Trilinear coupling modifier $\displaystyle \kappa_\lambda \equiv \lambda_3/\lambda_3^{\mathrm{SM}}$ · SM prediction: $\kappa_\lambda=1$
 
 <!--
-As the early Universe cooled, the Higgs field settled into the vacuum we live in today. Could that vacuum last forever? The dot marks today’s vacuum. Follow the gold curve to larger Higgs field values. Beyond the barrier there is a deeper minimum. Extending the Standard Model to very high scales can give this picture. The extrapolation is particularly sensitive to the top-quark mass.
+As the early Universe cooled, the Higgs field settled into the vacuum we live in today. Is that vacuum stable? The dot marks today’s vacuum. Follow the gold curve to larger field values: beyond the barrier there can be a deeper minimum. Extending the Standard Model to very high scales can give this picture.
 
-What part of that potential can we probe here? Look at the gold section below. The electroweak scale fixes the position of the minimum, and the Higgs mass fixes its curvature. The next term is cubic. In the Standard Model its coefficient is fixed once we know the mass and the vacuum expectation value. A virtual Higgs can split into two Higgs bosons through this interaction, giving us a direct test of that prediction. Kappa lambda expresses the trilinear coupling in units of its Standard Model value.
+What part of the potential can we measure? Near the minimum, the electroweak scale fixes its position and the Higgs mass fixes its curvature. The next term is cubic, and in the Standard Model its coefficient is then fixed. A virtual Higgs can split into two Higgs bosons through this interaction, so Higgs pairs test that prediction directly. Kappa lambda is the trilinear coupling in units of its Standard Model value.
 
-There is also an early-Universe connection. The Standard Model predicts a smooth electroweak crossover. In some extensions, the interactions that drive a first-order transition can also shift the trilinear coupling substantially. To measure it, we first need to find Higgs pairs. On the next slide, this cubic interaction is the vertex where a virtual Higgs splits into two. How many pairs would we expect in the LHC data?
+There is also a link to the early Universe: in some extensions of the Standard Model, the physics that makes the electroweak transition first-order also shifts this coupling substantially. To measure it, we first need to find Higgs pairs.
 
 References for the speaker:
 - K. Leney, Seeing double (Higgs bosons), pp. 8–10 and 15–17 (2024).

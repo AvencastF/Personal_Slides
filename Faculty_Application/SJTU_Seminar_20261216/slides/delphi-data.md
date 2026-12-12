@@ -28,15 +28,13 @@ Quantum states of <LaTeX formula="\tau" /> pairs: my feasibility study, now carr
 </div>
 
 <!--
-Everything I have shown so far was a benchmark. I now want to show a real measurement.
+So here is a real measurement.
 
-The starting point is my own earlier work. I had studied how to measure quantum entanglement and the full spin state of particle pairs at colliders, as a phenomenological question: is it possible at all? For tau pairs the answer, published this year in JHEP, was yes, provided the neutrinos can be inferred well enough. That study used the predecessor of EveNet. With EveNet, we can now take the idea from a possibility to a measurement.
+It starts from my own earlier work. I had studied whether the quantum state of tau pairs can be measured at a collider. The answer, published this year in JHEP, was yes, provided the neutrinos can be inferred well enough. With EveNet, we can take that from a possibility to a measurement.
 
-Where? Not at the LHC, but at LEP. LEP was the electron-positron collider at CERN, in the tunnel that now holds the LHC. DELPHI was one of its four detectors. The collaboration ended long ago, but the data were preserved and are now open. We use the data from 1992 to 1995, when the collision energy sat on the Z boson: three energies, on the peak and on either side.
+Where? At LEP, the electron-positron collider that stood in the tunnel that now holds the LHC. DELPHI was one of its four detectors. The collaboration ended long ago, but the data were preserved and are now open. We use the data from 1992 to 1995, taken at the Z boson: three energies, on the peak and on either side.
 
-The process is the one on the right. An electron and a positron make a Z, and the Z decays to a pair of tau leptons. It is a very clean quantum system: the two spins are entangled, and the initial state is known exactly. But every tau decay contains at least one neutrino. So it is the under-constrained problem again: to read the spins, we have to infer what escaped.
+The process is on the right. An electron and a positron make a Z, which decays to a pair of tau leptons. It is a very clean quantum system: the spins are entangled, and the initial state is known exactly. But every tau decay contains at least one neutrino, so to read the spins we have to infer what escaped.
 
-And how? With the model I have just described. It was pretrained for the LHC, and here it is fine-tuned to a different collider, a different detector and a different energy. These data were analysed in the 1990s with the tools of the 1990s; the question is what a model of today can still find in them.
-
-The detector drawing is an illustration, not to scale.
+How? With the model I have just described: pretrained for the LHC, and fine-tuned here to a different collider, a different detector and a different energy. These data were analysed in the 1990s with the tools of the 1990s. The question is what a model of today can still find in them.
 -->

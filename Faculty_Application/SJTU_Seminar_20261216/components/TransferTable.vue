@@ -1,5 +1,5 @@
 <script setup>
-// Outlook: the same question asked of other kinds of experiment. Generic experiment types on purpose (no named collaborations).
+// Outlook: the same question asked of other kinds of experiment. Experiment types, with TRIDENT and JUNO named as examples for neutrinos.
 defineProps({ step: { type: Number, default: 0 } })
 const rows = [
   { k: 'done', where: 'Colliders', sub: 'where it has transferred', see: 'particles in a detector', hid: 'neutrinos; which particle came from which', test: 'done', chain: ['fast simulation', 'LHC real data', 'LEP real data'] },

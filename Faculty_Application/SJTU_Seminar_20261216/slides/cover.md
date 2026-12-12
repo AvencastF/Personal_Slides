@@ -17,7 +17,7 @@ date: 16 December 2026
 <HiggsToModel />
 
 <!--
-What can particle collisions tell us about the fundamental interactions that shaped the early universe? My work focuses on Higgs and electroweak physics. I study how these interactions show up in the particles we observe, from Higgs pair production to the spin correlations of tau pairs in Z decays.
+What can particle collisions tell us about the fundamental interactions that shaped the early Universe? That is the question behind my work, from Higgs boson pairs to the spins of tau pairs in Z decays. Today I will show how it led me to foundation models.
 
-Before I start, let me say briefly who I am and how I came to these questions.
+Before I start, let me say briefly who I am.
 -->

@@ -37,15 +37,15 @@ How a foundation model can reach everyone who wants to run it
 </style>
 
 <!--
-There is one more piece, and it is the least visible one: how does a model actually reach the people who want to use it?
+One more piece, the least visible one: how does a model reach the people who want to use it?
 
-A foundation model is large, and it needs GPUs. But the software of an experiment, and the analysis jobs of most physicists, run on ordinary CPU nodes. If every user needs their own GPU and their own copy of the model, the model will stay in the hands of a few specialists.
+A foundation model needs GPUs. But the software of an experiment, and the analysis jobs of most physicists, run on ordinary CPU nodes. If every user needs their own GPU and their own copy of the model, it stays in the hands of a few specialists.
 
-The answer is called inference as a service. The software stays where it is. When it needs a heavy computation, it sends a request over the network to a small number of GPU servers, which queue the requests, share the GPUs among them, and send the results back. The user needs no GPU and no copy of the model.
+The answer is inference as a service. The software stays where it is. When it needs a heavy computation, it sends a request over the network to a few GPU servers, which share the GPUs among many clients and send the results back.
 
-This is being tested in ATLAS now, and I should be precise about what is tested. The first application is not a foundation model. It is track finding on GPUs, for the trigger of the High-Luminosity LHC, where each event will contain about 200 overlapping collisions. In the tests shown this year, sharing one GPU among many clients gave between two and four times the throughput, and the service itself costs about 40 milliseconds per event, which is small compared with the computation.
+This is being tested in ATLAS now, and I should be precise: the first application is not a foundation model. It is track finding on GPUs, for the High-Luminosity LHC. In the tests shown this year, sharing one GPU among many clients gave two to four times the throughput, and the service itself costs about 40 milliseconds per event.
 
-I have recently joined this effort, and I coordinate the University of Washington team working on it.
+I have recently joined this effort, and I coordinate the University of Washington team.
 
-My reason for being there is the last line. The same route can carry a foundation model. That is not done yet: it is the goal. But it is how I see a model like EveNet being deployed: once, on a server, and run by any analysis and any agent in a collaboration. So I want to work at both ends: the physics, and the infrastructure that brings the model to the physicist.
+My reason is the last line. The same route can carry a foundation model. That is not done yet: it is the goal. It is how I see a model like EveNet deployed: once, on a server, and run by any analysis and any agent.
 -->

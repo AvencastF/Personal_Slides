@@ -38,13 +38,13 @@ Proton–proton collisions at the LHC, recorded by the ATLAS detector
 <div v-click class="br-note"><span class="swatch"></span><span><strong>Multilepton search (HHML)</strong> · <LaTeX formula="{\sim}12\%" /> of HH before selection</span></div>
 
 <!--
-On the last slide the cubic term of the potential was the quantity we want. To reach it, we need two Higgs bosons from the same collision.
+To reach the cubic term we need two Higgs bosons from the same collision.
 
-The place to look is the Large Hadron Collider at CERN, a 27-kilometre ring that collides protons. I work on ATLAS, one of its two general-purpose detectors. I will start with the full Run 2 multilepton search at 13 TeV, then show a search that also uses early Run 3 data at 13.6 TeV.
+The place to look is the Large Hadron Collider at CERN, a 27-kilometre ring that collides protons. I work on ATLAS, one of its two general-purpose detectors.
 
-At the LHC, Higgs pairs come mostly from gluon fusion, through these two diagrams. The red vertex in the triangle is the cubic interaction from the previous slide. In the Standard Model it interferes destructively with the box. That is why the rate is small, and also why the rate is sensitive to the coupling. In all of Run 2 we expect about 4,600 Higgs pairs, against nearly eight million single Higgs bosons. Run 3 adds roughly eleven thousand more.
+Higgs pairs come mostly from gluon fusion, through these two diagrams. The triangle contains the cubic interaction, and it interferes destructively with the box. That is why the rate is small, and also why it is sensitive to the coupling. In all of Run 2 we expect about 4,600 Higgs pairs, against nearly eight million single Higgs bosons.
 
-Each Higgs then decays independently. The table gives the share of pairs in each combination. The largest cells involve b quarks, and the best-known searches use them: four b quarks, bb tau tau, bb gamma gamma.
+Each Higgs then decays independently, and the table gives the share of pairs in each combination. The best-known searches use the largest cells, with b quarks.
 
-[click] The shaded cells are different. They contain W, Z or tau decays, which can give electrons and muons. Each cell is small. Together they are about 12 percent of all pairs, and the largest is the four-W mode. Follow that four-W cell onto the next slide. Which particles would actually reach the detector? Collecting these signatures in one search was a core project of my PhD.
+[click] The shaded cells are different. They contain W, Z or tau decays, which can give electrons and muons. Each cell is small; together they are about 12 percent of all pairs. Collecting these signatures in one search was a core project of my PhD.
 -->

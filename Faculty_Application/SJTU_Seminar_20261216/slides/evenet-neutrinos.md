@@ -33,23 +33,21 @@ Two neutrinos in top-quark pairs · <LaTeX formula="t\bar t\to b\ell^+\nu\;\bar 
 </style>
 
 <!--
-The third test is about the invisible particles: the under-constrained problem.
+The third test is about the invisible particles.
 
-In top-quark pair events where both tops decay to a lepton, two neutrinos escape. On the left is one such event, seen along the beam: two leptons, two jets from b quarks, and the missing momentum, which is all we know about the two neutrinos together. The spin of each top is read from the direction of its lepton in the top rest frame, and to reach that frame we need the neutrinos. This is the under-constrained problem from before.
+In top-quark pair events where both tops decay to a lepton, two neutrinos escape. On the left is one such event: two leptons, two jets from b quarks, and the missing momentum, which is all we know about the two neutrinos together. The spin of each top is read from the direction of its lepton in the top rest frame, and to reach that frame we need the neutrinos.
 
 The spin correlations are combined into one number, Delta. If Delta is greater than zero, the pair is entangled. ATLAS and CMS have both observed this.
 
-Here two heads work together.
-
 [click] First the assignment head decides which jet and which lepton belong to the same top quark.
 
-[click] Then the supervised generative head samples the momenta of the two neutrinos, given everything that was observed. It gives many consistent answers, not one.
+[click] Then the generative head samples the momenta of the two neutrinos, given everything observed: many consistent answers, not one.
 
-[click] With the event completed, we rebuild both top quarks, go to their rest frames, and read the spin correlations from the lepton directions. This follows a published benchmark; the dataset and the evaluation are theirs, and we replace the reconstruction. So the question I asked earlier, whether the spin correlations survive the inference, is tested directly: the quantity we evaluate is the precision on Delta itself.
+[click] With the event completed, we rebuild both top quarks and read the spin correlations. The dataset and the evaluation are those of a published benchmark; we replace the reconstruction. So the question I raised earlier, whether the spin correlations survive the inference, is tested directly: we evaluate the precision on Delta itself.
 
-The fully pretrained model reaches a relative precision of 3.3 percent, against 5.3 percent for the published reference method. I should be precise about what that comparison contains: the reference uses a different reconstruction, so the 37 percent is the gain of the whole approach, not of pretraining alone.
+The pretrained model reaches a relative precision of 3.3 percent, against 5.3 for the published method. That comparison contains the whole change of approach, not pretraining alone.
 
-The effect of pretraining is what the curves show. With plenty of training data, on the right, all three versions converge: pretraining then gives 3.44 to 3.33, a small gain. With 1.5 percent of the data, on the left, the fully pretrained model is already at 3.9 percent, while training from scratch gives 5.6. Note the orange curve: self-supervised pretraining alone does not help here with little data. For the Upsilon it was enough; here the gain comes from the supervised stage, where the model was taught assignment and neutrino inference. So what pretraining teaches depends on the task. The pretrained model is also about five times more stable when we vary the jet energy scale and the missing momentum.
+The effect of pretraining is in the curves. With plenty of training data all three versions converge: 3.44 without pretraining, 3.33 with. With 1.5 percent of the data, the pretrained model is already at 3.9 percent, while training from scratch gives 5.6. Note the grey curve, the model with self-supervised pretraining only: here it does not help. The gain comes from the supervised stage, where the model was taught neutrino inference. So what pretraining gives depends on the task. The pretrained model is also about five times more stable under shifts of the detector calibration.
 
-This is simulation with a fast detector model, so it is a benchmark, not a measurement.
+This is simulation with a fast detector model: a benchmark, not a measurement.
 -->
