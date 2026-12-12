@@ -18,6 +18,9 @@
   --ink: #273b50;
   --blue: #496d91;
   --burgundy: #894456;
+  /* Contrast colour, outside the palette: marks the speaker's own papers and contributions. */
+  --mine: #6741d9;
+  --mine-text: #47308f;
   --cover-muted: #536374;
   --muted: #536273;
   --brass: #b3925f;
@@ -96,3 +99,6 @@
   --model-accent: color-mix(in srgb, var(--paper) 35%, var(--brass));
   --task-lift: 42%;
 }
+
+/* The speaker's own contribution, wherever it appears. */
+.slidev-layout .mywork, .slidev-layout .mywork strong { color:var(--mine-text) !important; }

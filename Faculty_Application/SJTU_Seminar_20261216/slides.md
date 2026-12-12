@@ -22,6 +22,18 @@ src: ./slides/hhml.md
 ---
 
 ---
+src: ./slides/hhml-3l.md
+---
+
+---
+src: ./slides/hhml-channels.md
+---
+
+---
+src: ./slides/hh-bbtautau.md
+---
+
+---
 src: ./slides/hh-combinations.md
 ---
 

@@ -1,0 +1,6 @@
+Figures in assets/hh are from ATLAS Collaboration papers, (c) CERN for the benefit of the ATLAS Collaboration, CC-BY-4.0.
+Rendered from the arXiv source packages:
+  ml-*    arXiv:2405.20040  JHEP 08 (2024) 164
+  bbtt-*  arXiv:2404.12660  Phys. Rev. D 110 (2024) 032012
+  prl-*   arXiv:2406.09971  Phys. Rev. Lett. 133 (2024) 101801
+  plb-*   arXiv:2211.01216  Phys. Lett. B 843 (2023) 137745

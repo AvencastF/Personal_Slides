@@ -1,11 +1,11 @@
 ---
 layout: listed
-variant: study
+variant: paper intro5
 ---
 
 # Higgs pairs in multilepton final states
 
-<MyPaper j="JHEP 08 (2024) 164" r="co-author · primary analyst" href="https://doi.org/10.1007/JHEP08(2024)164" />
+<MyPaper j="JHEP 08 (2024) 164" r="co-author · primary analyst, note editor" href="https://doi.org/10.1007/JHEP08(2024)164" />
 
 ::subtitle::
 
@@ -13,36 +13,30 @@ ATLAS · full Run 2 · 13 TeV · <LaTeX formula="140\ \mathrm{fb}^{-1}" />
 
 ::left::
 
-<figure class="map"><ChannelGrid /></figure>
+- **The first ATLAS search in these Higgs pair decays**
+  - <LaTeX formula="HH\to WW^*WW^*,\ WW^*ZZ^*,\ WW^*\tau\tau,\ ZZ^*\tau\tau,\ 4\tau,\ b\bar bZZ^*" />
+  - with a photon pair: <LaTeX formula="HH\to \gamma\gamma WW^*,\ \gamma\gamma ZZ^*,\ \gamma\gamma\tau\tau" />
+- **Nine channels**, by the leptons, hadronic taus and photons reconstructed
+- **Each channel is a complete analysis**: selection, backgrounds from data, classifier, fit
 
-- **Nine exclusive channels**
-  - Six multilepton channels, three with a photon pair
-- **3-lepton channel** · *primary analyst*
-  - Dominant signal: <LaTeX formula="HH\to WW^*WW^*" />, e.g. <LaTeX formula="3\ell+3\nu+q\bar{q}^{\prime}" />
-  - Most sensitive of the six multilepton channels
-  - **<LaTeX formula="2.8\times" />** gain in expected sensitivity with a boosted decision tree over cuts
-  - <LaTeX formula="\sim\!10\times" /> overall gain over the <a class="ref" href="https://doi.org/10.1007/JHEP05(2019)124">2019 ATLAS search</a>
+<figure class="map"><ChannelGrid /></figure>
 
 ::right::
 
-<div class="limits-heading"><h2>Full Run 2 limits</h2><a class="ref" href="https://doi.org/10.1007/JHEP08(2024)164">ATLAS, JHEP 08 (2024) 164</a></div>
-
-<figure class="limits"><div class="plot"><img src="../assets/hhml/fig_08.svg" alt="ATLAS observed and expected upper limits by channel. The three-lepton channel and the nine-channel combination are outlined."><i class="row-3l"></i><i class="row-all"></i></div></figure>
-
-<div class="combined"><span>Nine channels combined · 95% CL</span><div><LaTeX formula="\mu_{HH} < 17" /> <small>(11 expected)</small><LaTeX formula="-6.2 < \kappa_\lambda < 11.6" /></div></div>
+<figure class="flow"><img src="../assets/hh/ml-fig04.png" alt="ATLAS simulation: Higgs pair decay modes on the left flow into the six multilepton analysis channels on the right." /><img src="../assets/hh/ml-fig05.png" alt="ATLAS simulation: Higgs pair decay modes with a photon pair flow into the three diphoton plus multilepton channels." /><figcaption><strong>Which decay ends in which channel</strong><br>top: lepton and tau channels · bottom: channels with a photon pair<br><a class="ref" href="https://doi.org/10.1007/JHEP08(2024)164">ATLAS, Figs. 4 and 5</a></figcaption></figure>
 
 ::ask::
 
-<div class="role"><span>Current role</span><p><strong>Analysis Contact</strong> of the ATLAS <LaTeX formula="HH\to" /> multilepton search · Run 2 + partial Run 3</p><p class="sub">leading the full nine-channel analysis, a team of <strong>about 40 physicists</strong></p></div>
+<p class="take"><span>My part</span><i class="mywork"><strong>Primary analyst of the 3-lepton channel</strong> and <strong>editor of the internal note</strong> for all nine channels.</i></p>
 
 <!--
-This is that search: the first in ATLAS to bring these Higgs pair decays together.
+This is that search: the first in ATLAS to look for Higgs pairs in these decays.
 
-We sort collisions by the leptons, taus and photons we reconstruct. That gives nine channels, and each is a separate analysis with its own classifier.
+Why leptons? A Higgs boson often decays to W bosons, Z bosons or tau leptons, and their decays give electrons and muons, which are clean: few other processes produce three or four of them.
 
-I was the primary analyst for the three-lepton channel, the dark box in the map. It is the most sensitive of the six multilepton channels. I introduced a boosted decision tree there, which improved the expected sensitivity by a factor of 2.8 over a cut-based selection. Overall the channel gained about a factor of ten over the previous ATLAS search.
+We sort collisions by what we reconstruct: how many electrons and muons, how many hadronic taus, whether there is a photon pair. That gives the nine boxes on the left. The pictures on the right show why there are so many: one decay of the Higgs pair feeds several channels, and one channel collects several decays.
 
-The bottom row of the plot is the combination of all nine channels: we exclude a Higgs pair rate above 17 times the Standard Model prediction.
+Each box is a complete analysis: a selection, backgrounds estimated from data, a classifier, and a fit.
 
-After my PhD I became Analysis Contact for the follow-up search, so I now lead the whole analysis, a team of about 40 physicists. Seeing all nine channels side by side showed me two things. Each channel develops its own classifier, so similar features are learned again and again. And in the channels with hadronic taus, few simulated signal events survive the selection, so those classifiers have little to learn from. I will come back to both.
+My part was two things. I was the primary analyst of the three-lepton channel, the dark box, and I was the editor of the internal note for all nine. Let me show you the three-lepton channel.
 -->

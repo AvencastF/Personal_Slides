@@ -83,7 +83,7 @@ const here = computed(() => at([0, .5, .7, .86, 1][Math.min(props.step, 4)]))
       <g class="pp" :transform="`translate(${s1[0] + 36},${s1[1] + 82})`"><rect :x="0" y="-13" :width="pw(`arXiv:2612.XXXXX`)" height="18" rx="5" /><text :x="8">arXiv:2612.XXXXX</text></g>
       <g class="also">
         <rect x="20" y="86" width="238" height="102" rx="7" />
-        <text class="over" x="32" y="103">Also on the way</text>
+        <text class="over ao" x="32" y="103">Also on the way</text>
         <text class="d" x="32" y="120">uncertainty-aware AI, FAIR Universe</text>
         <text class="ap" x="32" y="135">NeurIPS 2025 · arXiv:2604.14451</text>
         <text class="d" x="32" y="152">new experiments, dark sector</text>
@@ -129,10 +129,11 @@ path, ellipse, line { fill:none; }
 .tick { stroke:var(--model-muted); stroke-width:.9; }
 .t { font-size:17px; font-weight:700; fill:var(--model-accent); }
 .d { font-size:12.5px; fill:var(--model-muted); }
-.pp rect { fill:color-mix(in srgb, var(--model-accent) 9%, var(--model-bg)); stroke:var(--model-accent); stroke-width:1.3; }
-.also rect { fill:color-mix(in srgb, var(--model-accent) 5%, var(--model-bg)); stroke:var(--model-accent); stroke-width:1.2; }
-.ap { font-size:11.5px; font-weight:750; fill:var(--model-accent); }
-.pp text { font-size:12px; font-weight:750; fill:var(--model-accent); }
+.pp rect { fill:color-mix(in srgb, var(--mine) 9%, var(--model-bg)); stroke:var(--mine); stroke-width:1.3; }
+.also rect { fill:color-mix(in srgb, var(--mine) 5%, var(--model-bg)); stroke:var(--mine); stroke-width:1.2; }
+.ao { fill:var(--mine) !important; }
+.ap { font-size:11.5px; font-weight:750; fill:var(--mine); }
+.pp text { font-size:12px; font-weight:750; fill:var(--mine); }
 .st { font-size:14.5px; font-weight:700; fill:var(--task-cls); }
 .sl { font-size:15px; font-weight:700; fill:var(--model-fg); }
 .over { font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; fill:var(--model-accent); }
