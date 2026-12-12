@@ -31,17 +31,17 @@ Every experiment sees part of an event and must infer the rest. Is what the mode
 </style>
 
 <!--
-This is what I mean by AI for physics, and not only AI for colliders. Look at what has already transferred. The model was pretrained on fast simulation. It then worked on real LHC data, and then on real LEP data: another collider, another detector, another energy. How far does this go?
+This is what I mean by AI for physics, and not only AI for colliders. Look at what has already transferred. The model was pretrained on fast simulation, then worked on real LHC data, and then on real LEP data. How far does this go?
 
 At a collider we observe particles in a detector, and what is hidden is the neutrinos and the history of the event.
 
 [click] Take a neutrino experiment, for example TRIDENT, the neutrino telescope planned from here, or JUNO. Both record light on large arrays of sensors, in space and time. What is hidden is the energy and the direction of the neutrino: again something to infer that was never seen.
 
-[click] A rare-event search has a large, quiet detector and a handful of small signals. There are, by construction, very few examples to train on, which is exactly where pretraining helped most at the collider.
+[click] A rare-event search has a large, quiet detector and a handful of small signals. Very few examples to train on: exactly where pretraining helped most.
 
 [click] A sky survey is the largest step. The observations are shapes and positions of galaxies; what is hidden is the matter in between, and the parameters of the Universe. This is a field I already work with: I co-organised the weak-lensing uncertainty challenge at NeurIPS 2025.
 
 [click] Is this reasonable? There is first evidence. A foundation model trained on collider jets, built by close collaborators of ours, has been fine-tuned to cosmological simulations, to neutrino interactions, and even to molecular dynamics.
 
-What I want to add is a model of whole events, which can infer what is hidden, not only classify what is seen. And I want to test it in a controlled way: the same architecture, pretrained against from scratch, as the training sample in the new domain shrinks. I do not know the answer in any of these cases, and an honest negative result would also be worth having. It tells us what part of what the model learned is about colliders, and what part is about physics measurements in general.
+What I want to add is a model of whole events, which can infer what is hidden, not only classify what is seen. And I want to test it in a controlled way: the same architecture, pretrained against from scratch, as the training sample in the new domain shrinks. I do not know the answer, and an honest negative result would also be worth having.
 -->

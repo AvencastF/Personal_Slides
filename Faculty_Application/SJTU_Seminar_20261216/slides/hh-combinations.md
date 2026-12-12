@@ -38,9 +38,9 @@ ATLAS · From the HH production rate to the cubic term in the Higgs potential
 <p class="fit-reference">Other couplings fixed to the SM · <a class="ref" href="https://doi.org/10.1016/j.physletb.2023.137745">Phys. Lett. B 843 (2023) 137745</a></p>
 
 <!--
-The multilepton search was one part of my work on Higgs pairs. In the channel with two b quarks and two taus, I led the multivariate optimisation in Run 2, and coordinated the machine-learning effort when the first Run 3 data were added. The plot is the published classifier output in one signal region: the signal fraction rises towards the right. With both runs, the observed significance is 2.6 standard deviations, with 1.2 expected for a Standard Model signal.
+The multilepton search was one part of my work on Higgs pairs. In the channel with two b quarks and two taus, I led the multivariate optimisation in Run 2, and coordinated the machine-learning effort when the first Run 3 data were added. With both runs, the observed significance is 2.6 standard deviations.
 
 I also worked on combining channels. The Run 2 combination limits the pair production rate to less than 2.9 times the Standard Model prediction, and together with single-Higgs measurements it constrains the cubic term I started with.
 
-Rates test the strength of the Higgs interactions. As convener of the multilepton subgroup, I became interested in what else the decay products could tell us. In Higgs to WW, for instance: in what quantum state are the two W bosons produced?
+Rates test the strength of the Higgs interactions. I became interested in what else the decay products could tell us. In Higgs to WW, for instance: in what quantum state are the two W bosons produced?
 -->

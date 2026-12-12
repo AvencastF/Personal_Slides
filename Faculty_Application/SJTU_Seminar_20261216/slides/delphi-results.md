@@ -66,19 +66,17 @@ Here is what comes out. These are observed results on the DELPHI data. They are 
 
 [click] Start with a quantity that LEP itself measured: the transverse spin correlation of the two taus, C TT. The grey line is the Standard Model prediction. DELPHI published it in 1997 with an uncertainty of about 0.23, ALEPH with 0.14, and the average is 0.12. From the DELPHI data alone, we now obtain 0.05: more than twice as precise as the PDG average, and more than four times as precise as DELPHI's own result on the same data.
 
-The second, C TN, was measured only by ALEPH, to 0.14. We reach 0.05 again.
-
-Nothing was added to the data. The gain comes from using every decay mode, and from inferring the neutrinos event by event.
+The second, C TN, was measured only by ALEPH, to 0.14. We reach 0.05 again. Nothing was added to the data.
 
 [click] With that precision we can reconstruct the complete spin state of the pair, all fifteen coefficients in one fit, and ask quantum-information questions of it. First, entanglement. The witness is zero or negative for any separable state. We measure 1.48 with an uncertainty of 0.10, far beyond five sigma. The two taus are entangled.
 
-[click] Second, the CHSH value of the measured state, maximised over the choice of measurement axes. It is 2.64, which is 5.2 sigma above 2. Because we maximise, the significance comes from fifty million pseudo-experiments, each analysed exactly like the data; five of them reach the observed value. I want to be careful about what this means. We do not measure the spins directly: we infer them from the decay products, using quantum mechanics. So this is a statement about the quantum state, that it is of the kind called Bell-nonlocal. It is not a test of local realism, and I do not claim one.
+[click] Second, the CHSH value of the measured state, maximised over the choice of measurement axes. It is 2.64, which is 5.2 sigma above 2. Because we maximise, the significance comes from fifty million pseudo-experiments, each analysed exactly like the data; five of them reach the observed value. I want to be careful: this is a statement about the quantum state, that it is of the kind called Bell-nonlocal. It is not a test of local realism, and I do not claim one.
 
 [click] How much of this is the model? On the same events, if we reconstruct the tau directions in the classical way, without inferring the neutrinos, the expected uncertainty on C TT is 0.071. With the neutrinos sampled by EveNet it is 0.047, and the expected CHSH significance goes from about 3 sigma to about 5. These are expected values, statistical only.
 
-One objection I should answer before you raise it. The neutrino model was trained on simulation that contains the Standard Model spin correlations. So is the entanglement measured, or put in by the model? We tested this. We trained a second model on a simulation with the spin correlations switched off, and repeated the analysis: the expected result is the same. The reason is that the coefficients come from a fit in which the simulated templates pass through the same inference as the data. The numbers are in the backup.
+One objection: is the entanglement measured, or put in by a model trained on Standard Model simulation? We tested this. A second model, trained with the spin correlations switched off, gives the same expected result. The numbers are in the backup.
 
-[click] So what is new here? To our knowledge, four things. This is the first full spin density matrix of a lepton pair. It is the first observation of entanglement in leptons, and in a pair produced by the weak neutral current: until now it had been seen in top-quark pairs. We also see quantum steering at more than eight sigma, the first time above five sigma at a collider. And it is the first time a Bell-nonlocal state is established from a measured spin density matrix at a collider.
+[click] So what is new here? To our knowledge, four things. The first full spin density matrix of a lepton pair. The first observation of entanglement in leptons, and from the weak neutral current. Quantum steering at more than eight sigma, the first time above five at a collider. And the first Bell-nonlocal state established from a measured spin density matrix at a collider.
 
 So a model pretrained for another collider made a thirty-year-old dataset more than twice as precise, and gave access to its quantum state. Tomorrow at TDLI I will go through this analysis properly.
 -->

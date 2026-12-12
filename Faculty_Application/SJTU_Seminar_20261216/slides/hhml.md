@@ -36,11 +36,11 @@ ATLAS · full Run 2 · 13 TeV · <LaTeX formula="140\ \mathrm{fb}^{-1}" />
 <!--
 This is that search: the first in ATLAS to bring these Higgs pair decays together.
 
-We sort collisions by what we reconstruct: the number of electrons and muons, the number of hadronically decaying taus, and whether there is a photon pair. That gives nine channels. Each has its own topology and backgrounds, so each is a separate analysis with its own classifier.
+We sort collisions by the leptons, taus and photons we reconstruct. That gives nine channels, and each is a separate analysis with its own classifier.
 
-I was the primary analyst for the three-lepton channel, the dark box in the map. Its main signal is the decay to four W bosons, and it is the most sensitive of the six multilepton channels. I introduced a boosted decision tree there, which improved the expected sensitivity by a factor of 2.8 over a cut-based selection. Compared with the previous ATLAS search of 2019, the expected limit in this channel improved by about a factor of ten, with more data and better lepton identification supplying the rest.
+I was the primary analyst for the three-lepton channel, the dark box in the map. It is the most sensitive of the six multilepton channels. I introduced a boosted decision tree there, which improved the expected sensitivity by a factor of 2.8 over a cut-based selection. Overall the channel gained about a factor of ten over the previous ATLAS search.
 
-The bottom row of the plot is the combination of all nine channels. We exclude a Higgs pair rate above 17 times the Standard Model prediction, and constrain the self-coupling between minus 6.2 and 11.6 times its Standard Model value.
+The bottom row of the plot is the combination of all nine channels: we exclude a Higgs pair rate above 17 times the Standard Model prediction.
 
 After my PhD I became Analysis Contact for the follow-up search, so I now lead the whole analysis, a team of about 40 physicists. Seeing all nine channels side by side showed me two things. Each channel develops its own classifier, so similar features are learned again and again. And in the channels with hadronic taus, few simulated signal events survive the selection, so those classifiers have little to learn from. I will come back to both.
 -->

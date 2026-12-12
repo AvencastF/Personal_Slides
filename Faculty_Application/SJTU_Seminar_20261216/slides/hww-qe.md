@@ -39,11 +39,11 @@ After the Run 2 analysis I became convener of the ATLAS Non-resonant Multilepton
 
 That role broadened my questions. In a search, the question is how often something happens. A different question is: when a heavy particle decays to a pair, in which quantum state is that pair produced? The complete answer is the spin density matrix. It tells us whether the two spins are entangled, and whether the state is of the kind called Bell-nonlocal, at energies far above any table-top experiment.
 
-The table shows three systems I will come back to. Higgs to WW is under way in ATLAS, and I am not showing a result today. Top-quark pairs are a benchmark in the EveNet paper. For Z to tau pairs I published the expected sensitivity at the LHC, and I now lead a measurement with archived DELPHI data.
+The table shows three systems. Higgs to WW is under way in ATLAS, and I am not showing a result today. Top-quark pairs and Z to tau pairs will both come back in this talk.
 
 The three share one structure. The spin of each particle is read from the directions of its decay products in its rest frame. To reach that frame we need the neutrinos, and they escape.
 
-Look at the sketch. We measure one vector, the missing transverse momentum. The dashed paths are two ways to split it between two neutrinos, and both agree with what we observe. In Higgs to WW there are six unknown momentum components and four constraints. No detector precision closes that gap: one observation is compatible with many answers. So a single best guess is the wrong object. What we can learn is the distribution of answers consistent with what we saw.
+Look at the sketch. We measure one vector, the missing transverse momentum. The dashed paths are two ways to split it between two neutrinos, and both agree with what we observe. No detector precision closes that gap: one observation is compatible with many answers. So a single best guess is the wrong object. What we can learn is the distribution of answers consistent with what we saw.
 
 Let me put this next to what I saw in the Higgs pair search.
 -->

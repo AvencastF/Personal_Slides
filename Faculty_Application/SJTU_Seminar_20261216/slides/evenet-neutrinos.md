@@ -35,7 +35,7 @@ Two neutrinos in top-quark pairs · <LaTeX formula="t\bar t\to b\ell^+\nu\;\bar 
 <!--
 The third test is about the invisible particles.
 
-In top-quark pair events where both tops decay to a lepton, two neutrinos escape. On the left is one such event: two leptons, two jets from b quarks, and the missing momentum, which is all we know about the two neutrinos together. The spin of each top is read from the direction of its lepton in the top rest frame, and to reach that frame we need the neutrinos.
+In top-quark pair events where both tops decay to a lepton, two neutrinos escape. To read the spin of each top we need its rest frame, and for that we need the neutrinos.
 
 The spin correlations are combined into one number, Delta. If Delta is greater than zero, the pair is entangled. ATLAS and CMS have both observed this.
 
@@ -43,11 +43,11 @@ The spin correlations are combined into one number, Delta. If Delta is greater t
 
 [click] Then the generative head samples the momenta of the two neutrinos, given everything observed: many consistent answers, not one.
 
-[click] With the event completed, we rebuild both top quarks and read the spin correlations. The dataset and the evaluation are those of a published benchmark; we replace the reconstruction. So the question I raised earlier, whether the spin correlations survive the inference, is tested directly: we evaluate the precision on Delta itself.
+[click] With the event completed, we rebuild both top quarks and read the spin correlations. The dataset and the evaluation are those of a published benchmark; we replace the reconstruction. So we test directly whether the spin correlations survive the inference.
 
-The pretrained model reaches a relative precision of 3.3 percent, against 5.3 for the published method. That comparison contains the whole change of approach, not pretraining alone.
+The pretrained model reaches a relative precision of 3.3 percent, against 5.3 for the published method.
 
-The effect of pretraining is in the curves. With plenty of training data all three versions converge: 3.44 without pretraining, 3.33 with. With 1.5 percent of the data, the pretrained model is already at 3.9 percent, while training from scratch gives 5.6. Note the grey curve, the model with self-supervised pretraining only: here it does not help. The gain comes from the supervised stage, where the model was taught neutrino inference. So what pretraining gives depends on the task. The pretrained model is also about five times more stable under shifts of the detector calibration.
+The effect of pretraining is in the curves. With plenty of training data all three versions converge: 3.44 without pretraining, 3.33 with. With 1.5 percent of the data, the pretrained model is already at 3.9 percent, while training from scratch gives 5.6. Note the grey curve, the model with self-supervised pretraining only: here it does not help. The gain comes from the supervised stage, where the model was taught neutrino inference. So what pretraining gives depends on the task.
 
 This is simulation with a fast detector model: a benchmark, not a measurement.
 -->

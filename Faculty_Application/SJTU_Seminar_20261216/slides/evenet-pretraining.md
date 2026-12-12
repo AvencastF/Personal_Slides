@@ -15,9 +15,9 @@ layout: model
 <!--
 How is the model pretrained? Once, on one sample.
 
-The sample is simulation: 500 million collisions from ten Standard Model processes. The detector is a generic fast simulation, not ATLAS or CMS. That matters later, when we move to full detector simulation and to real data.
+The sample is simulation: 500 million collisions from ten Standard Model processes. The detector is a generic fast simulation, not ATLAS or CMS.
 
-Training has two stages. Stage one is self-supervised: hide parts of each event and recover them. It needs no labels, and it gives the model I will call SSL. Stage two adds physics supervision: the model also learns to name the process and to generate the invisible particles. That is the full model. The third box is a control, pretrained with classification only.
+Training has two stages. Stage one is self-supervised: hide parts of each event and recover them. It needs no labels, and it gives the model I will call SSL. Stage two adds physics supervision: the model also learns to name the process and to generate the invisible particles. That is the full model.
 
 Scratch is the same architecture with no pretraining at all. In everything that follows, the difference between Full and Scratch is what pretraining buys.
 

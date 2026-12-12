@@ -39,7 +39,7 @@ How a foundation model can reach everyone who wants to run it
 <!--
 One more piece, the least visible one: how does a model reach the people who want to use it?
 
-A foundation model needs GPUs. But the software of an experiment, and the analysis jobs of most physicists, run on ordinary CPU nodes. If every user needs their own GPU and their own copy of the model, it stays in the hands of a few specialists.
+A foundation model needs GPUs, but most physics software runs on ordinary CPU nodes. If every user needs their own GPU, the model stays in the hands of a few specialists.
 
 The answer is inference as a service. The software stays where it is. When it needs a heavy computation, it sends a request over the network to a few GPU servers, which share the GPUs among many clients and send the results back.
 
@@ -47,5 +47,5 @@ This is being tested in ATLAS now, and I should be precise: the first applicatio
 
 I have recently joined this effort, and I coordinate the University of Washington team.
 
-My reason is the last line. The same route can carry a foundation model. That is not done yet: it is the goal. It is how I see a model like EveNet deployed: once, on a server, and run by any analysis and any agent.
+My reason is the last line. The same route can carry a foundation model. That is not done yet: it is the goal. Deployed once, on a server, and run by any analysis and any agent.
 -->

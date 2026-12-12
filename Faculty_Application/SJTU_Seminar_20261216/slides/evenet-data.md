@@ -52,9 +52,9 @@ Rediscovering <LaTeX formula="\Upsilon\to\mu^+\mu^-" /> in CMS open data · same
 <!--
 The second test is on real data. A model pretrained only on simulation: is it of any use on real collisions?
 
-We use CMS open data: real muon pairs. The target is the Upsilon, a well-known particle that decays to two muons, here produced inside jets. Standard searches require isolated muons, so they do not look there, and without that requirement the background is enormous: in the plain mass spectrum the Upsilon is only a 1.6 sigma hint. There is also no reliable simulation of this background, so the analysis uses data alone. It is a published analysis, in Physical Review Letters last year. We use the same data and the same strategy, and replace their model with ours.
+We use CMS open data: real muon pairs. The target is the Upsilon, a well-known particle that decays to two muons, here produced inside jets. There the background is enormous: in the plain mass spectrum the Upsilon is only a 1.6 sigma hint. And there is no reliable simulation of it, so the analysis uses data alone. It is a published analysis, in Physical Review Letters last year. We use the same data and the same strategy, and replace their model with ours.
 
-The picture illustrates the method. We choose a mass window where a particle might be, and call the regions on either side the sidebands.
+The method: we choose a mass window where a particle might be, and call the regions on either side the sidebands.
 
 [click] Step one. The generative head is trained on the real events in the sidebands. It learns what background events look like.
 
@@ -62,9 +62,7 @@ The picture illustrates the method. We choose a mass window where a particle mig
 
 [click] Step three. A classifier is trained to tell the real events in the window from the generated ones. Its output becomes a weight for each event. In the weighted spectrum the background is suppressed, and the peak appears.
 
-On the right is the result in real data: as the selection tightens, the Upsilon peaks rise above the background prediction.
+The pretrained model reaches 7.6 sigma, against 6.4 for the published analysis, which uses a small dedicated model on a few high-level quantities. The 1.5 is something else: our own large network trained from scratch on these few events. It is a control: a model of this size is usable here only because it was pretrained.
 
-The pretrained model reaches 7.6 sigma, against 6.4 for the published analysis, which uses a small dedicated model on a few high-level quantities. The 1.5 is something else: our own large network trained from scratch on these few events. It is a control, not a competitor. It shows that a model of this size is usable here only because it was pretrained.
-
-Two cautions. This is a rediscovery of a known particle, not a discovery. And on muon pairs of the same charge, where no resonance exists, the method finds nothing.
+This is a rediscovery of a known particle, not a discovery.
 -->

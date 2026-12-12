@@ -40,11 +40,11 @@ Proton–proton collisions at the LHC, recorded by the ATLAS detector
 <!--
 To reach the cubic term we need two Higgs bosons from the same collision.
 
-The place to look is the Large Hadron Collider at CERN, a 27-kilometre ring that collides protons. I work on ATLAS, one of its two general-purpose detectors.
+The place to look is the Large Hadron Collider at CERN, where I work on ATLAS, one of its two general-purpose detectors.
 
 Higgs pairs come mostly from gluon fusion, through these two diagrams. The triangle contains the cubic interaction, and it interferes destructively with the box. That is why the rate is small, and also why it is sensitive to the coupling. In all of Run 2 we expect about 4,600 Higgs pairs, against nearly eight million single Higgs bosons.
 
-Each Higgs then decays independently, and the table gives the share of pairs in each combination. The best-known searches use the largest cells, with b quarks.
+Each Higgs then decays independently. The best-known searches use the largest cells of this table, with b quarks.
 
 [click] The shaded cells are different. They contain W, Z or tau decays, which can give electrons and muons. Each cell is small; together they are about 12 percent of all pairs. Collecting these signatures in one search was a core project of my PhD.
 -->
