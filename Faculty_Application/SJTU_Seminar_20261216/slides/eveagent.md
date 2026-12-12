@@ -2,11 +2,13 @@
 layout: model
 ---
 
-# EveAgent: a physicist's interface to the foundation model
+# EveAgent: an interface to the foundation model
+
+<MyPaper label="My preprint" j="arXiv:2612.XXXXX" r="December 2026" />
 
 ::subtitle::
 
-Built on <EveNetMark />: the agent plans, runs and checks an analysis, and the physicist decides · preprint, December 2026
+Built on <EveNetMark />: the agent plans, runs and checks an analysis, and the physicist decides
 
 ::stage::
 

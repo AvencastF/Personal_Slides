@@ -37,6 +37,7 @@ const stars = [
   { p: gp(2.1 * Math.PI, 0), t: 'the cosmos', l: [880, 50], anchor: 'middle' },
 ]
 const dust = Array.from({ length: 26 }, (_, i) => ({ x: 570 + (i * 97) % 360, y: 10 + (i * 53) % 190, r: .7 + (i % 3) * .35 }))
+const pw = t => t.length * 6.25 + 16
 const lep = at(.7), s1 = at(.83), s2 = at(.9)
 const here = computed(() => at([0, .5, .7, .86, 1][Math.min(props.step, 4)]))
 </script>
@@ -51,7 +52,8 @@ const here = computed(() => at([0, .5, .7, .86, 1][Math.min(props.step, 4)]))
       <circle class="node big" :cx="A[0][0]" :cy="A[0][1]" r="5" />
       <text class="t" x="244" y="338" text-anchor="end">Where I started: the Higgs</text>
       <text class="d" x="244" y="356" text-anchor="end">Higgs pair searches in ATLAS, end to end</text>
-      <text class="d" x="244" y="372" text-anchor="end">what a real measurement demands of a model</text>
+      <g class="pp" :transform="`translate(${244},${373})`"><rect :x="-pw(`JHEP · PRD · PRL (2024) · PLB (2023)`)" y="-13" :width="pw(`JHEP · PRD · PRL (2024) · PLB (2023)`)" height="18" rx="5" /><text :x="-8" text-anchor="end">JHEP · PRD · PRL (2024) · PLB (2023)</text></g>
+      <g class="pp" :transform="`translate(${244},${395})`"><rect :x="-pw(`arXiv:2607.26879`)" y="-13" :width="pw(`arXiv:2607.26879`)" height="18" rx="5" /><text :x="-8" text-anchor="end">arXiv:2607.26879</text></g>
     </g>
 
     <g class="grp" :class="{ on: step >= 1 }">
@@ -59,7 +61,7 @@ const here = computed(() => at([0, .5, .7, .86, 1][Math.min(props.step, 4)]))
       <circle v-for="([dx, dy], i) in nodes" :key="'n' + i" class="node" :cx="S.x + dx" :cy="S.y + dy" r="2.6" />
       <text class="t" x="392" y="226" text-anchor="end">What I built: EveNet</text>
       <text class="d" x="392" y="244" text-anchor="end">one pretrained model, reused across analyses</text>
-      <text class="d" x="392" y="260" text-anchor="end">Nature Machine Intelligence, 2026</text>
+      <g class="pp" :transform="`translate(${392},${261})`"><rect :x="-pw(`Nature Machine Intelligence (2026)`)" y="-13" :width="pw(`Nature Machine Intelligence (2026)`)" height="18" rx="5" /><text :x="-8" text-anchor="end">Nature Machine Intelligence (2026)</text></g>
       <text class="over" x="20" y="26">Why start at colliders</text>
       <text class="why" x="20" y="47">Real data in abundance, and simulation we control:</text>
       <text class="why" x="20" y="66">every process chosen, the true answer always known.</text>
@@ -71,12 +73,23 @@ const here = computed(() => at([0, .5, .7, .86, 1][Math.min(props.step, 4)]))
       <text class="t" :x="lep[0] - 8" :y="lep[1] - 84" text-anchor="end">What it has done: a measurement</text>
       <text class="d" :x="lep[0] - 8" :y="lep[1] - 66" text-anchor="end">entangled τ pairs in archived LEP data</text>
       <text class="d" :x="lep[0] - 8" :y="lep[1] - 50" text-anchor="end">2.4× the precision of the PDG average</text>
+      <g class="pp" :transform="`translate(${lep[0] - 8},${lep[1] - 33})`"><rect :x="-pw(`JHEP 04 (2026) 190 · EPJ Plus (2025)`)" y="-13" :width="pw(`JHEP 04 (2026) 190 · EPJ Plus (2025)`)" height="18" rx="5" /><text :x="-8" text-anchor="end">JHEP 04 (2026) 190 · EPJ Plus (2025)</text></g>
     </g>
 
     <g class="grp sign" :class="{ on: step >= 3 }">
       <line class="tick" :x1="s1[0] + 6" :y1="s1[1] + 8" :x2="s1[0] + 30" :y2="s1[1] + 40" />
       <text class="st" :x="s1[0] + 36" :y="s1[1] + 50">EveAgent</text>
       <text class="d" :x="s1[0] + 36" :y="s1[1] + 66">anyone can ask</text>
+      <g class="pp" :transform="`translate(${s1[0] + 36},${s1[1] + 82})`"><rect :x="0" y="-13" :width="pw(`arXiv:2612.XXXXX`)" height="18" rx="5" /><text :x="8">arXiv:2612.XXXXX</text></g>
+      <g class="also">
+        <rect x="20" y="86" width="238" height="102" rx="7" />
+        <text class="over" x="32" y="103">Also on the way</text>
+        <text class="d" x="32" y="120">uncertainty-aware AI, FAIR Universe</text>
+        <text class="ap" x="32" y="135">NeurIPS 2025 · arXiv:2604.14451</text>
+        <text class="d" x="32" y="152">new experiments, dark sector</text>
+        <text class="ap" x="32" y="167">Front. Phys. (2026) · arXiv:2604.10257</text>
+        <text class="ap" x="32" y="181">Sci. China PMA (2023)</text>
+      </g>
       <line class="tick" :x1="s2[0] + 8" :y1="s2[1] + 6" :x2="s2[0] + 92" :y2="s2[1] + 30" />
       <text class="st" :x="s2[0] + 98" :y="s2[1] + 38">Inference as a service</text>
       <text class="d" :x="s2[0] + 98" :y="s2[1] + 54">anyone can run</text>
@@ -116,6 +129,10 @@ path, ellipse, line { fill:none; }
 .tick { stroke:var(--model-muted); stroke-width:.9; }
 .t { font-size:17px; font-weight:700; fill:var(--model-accent); }
 .d { font-size:12.5px; fill:var(--model-muted); }
+.pp rect { fill:color-mix(in srgb, var(--model-accent) 9%, var(--model-bg)); stroke:var(--model-accent); stroke-width:1.3; }
+.also rect { fill:color-mix(in srgb, var(--model-accent) 5%, var(--model-bg)); stroke:var(--model-accent); stroke-width:1.2; }
+.ap { font-size:11.5px; font-weight:750; fill:var(--model-accent); }
+.pp text { font-size:12px; font-weight:750; fill:var(--model-accent); }
 .st { font-size:14.5px; font-weight:700; fill:var(--task-cls); }
 .sl { font-size:15px; font-weight:700; fill:var(--model-fg); }
 .over { font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; fill:var(--model-accent); }

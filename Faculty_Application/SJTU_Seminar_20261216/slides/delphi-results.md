@@ -5,6 +5,8 @@ clicks: 5
 
 # DELPHI data, thirty years later
 
+<MyPaper label="My analysis" j="Paper in preparation" r="analysis lead" />
+
 ::subtitle::
 
 <LaTeX formula="Z\to\tau^+\tau^-" /> · DELPHI 1992–1995 · observed results · <strong>preliminary</strong>, paper in preparation

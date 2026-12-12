@@ -5,6 +5,8 @@ clicks: 3
 
 # Test 2 · Real data
 
+<MyPaper j="Nat. Mach. Intell. 8 (2026) 1682" r="project lead" href="https://doi.org/10.1038/s42256-026-01322-9" />
+
 ::subtitle::
 
 Rediscovering <LaTeX formula="\Upsilon\to\mu^+\mu^-" /> in CMS open data · same data and strategy as the published analysis, with our model in place of theirs

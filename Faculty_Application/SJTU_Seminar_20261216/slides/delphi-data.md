@@ -4,6 +4,8 @@ layout: model
 
 # From a proposal to a measurement
 
+<MyPaper j="JHEP 04 (2026) 190" r="co-first author" href="https://doi.org/10.1007/JHEP04(2026)190" />
+
 ::subtitle::
 
 Quantum states of <LaTeX formula="\tau" /> pairs: my feasibility study, now carried to real data with <EveNetMark />

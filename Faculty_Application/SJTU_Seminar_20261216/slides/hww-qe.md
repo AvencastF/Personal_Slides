@@ -5,6 +5,8 @@ variant: spin
 
 # From production rates to quantum states
 
+<MyPaper j="JHEP 04 (2026) 190" r="co-first author" href="https://doi.org/10.1007/JHEP04(2026)190" />
+
 ::subtitle::
 
 ATLAS Non-resonant Multileptons subgroup (NRML) · convener, 2024–2026

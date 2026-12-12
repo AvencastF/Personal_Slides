@@ -3,7 +3,9 @@ layout: listed
 variant: study
 ---
 
-# The Higgs pair search in multilepton final states
+# Higgs pairs in multilepton final states
+
+<MyPaper j="JHEP 08 (2024) 164" r="co-author · primary analyst" href="https://doi.org/10.1007/JHEP08(2024)164" />
 
 ::subtitle::
 

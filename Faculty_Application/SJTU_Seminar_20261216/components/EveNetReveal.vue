@@ -61,7 +61,7 @@ const logo = `${import.meta.env.BASE_URL}evenet-logo-color.svg`
       </div>
       <b>EveNet</b>
       <span>an event-level foundation model for collider physics</span>
-      <small>pretrained on 500 million simulated collisions · <a href="https://doi.org/10.1038/s42256-026-01322-9" target="_blank">Nat. Mach. Intell. 8 (2026) 1682</a></small>
+      <small><a href="https://doi.org/10.1038/s42256-026-01322-9" target="_blank">Nat. Mach. Intell. 8 (2026) 1682</a> · presented at ICHEP 2026, EPS-HEP 2025, AI@LHC 2026, ML4Jets 2025, IML 2026</small>
     </div>
   </div>
 </template>

@@ -13,7 +13,7 @@ ATLAS · From the HH production rate to the cubic term in the Higgs potential
 
 ## The <LaTeX formula="b\bar b\tau^+\tau^-" /> channel
 
-- **Run 2** · Led the MVA optimisation in <LaTeX formula="\tau_{\rm had}\tau_{\rm had}" />. <a class="ref" href="https://doi.org/10.1103/PhysRevD.110.032012">Phys. Rev. D 110 (2024) 032012</a>
+- **Run 2** · Led the MVA optimisation in <LaTeX formula="\tau_{\rm had}\tau_{\rm had}" />. <MyPaper inline j="Phys. Rev. D 110 (2024) 032012" href="https://doi.org/10.1103/PhysRevD.110.032012" />
 - **Run 2 + partial Run 3** · MVA coordinator
   - Coordinated graph neural network studies.
 
@@ -22,20 +22,20 @@ ATLAS · From the HH production rate to the cubic term in the Higgs potential
   <figcaption><strong>Run 3 MVA score</strong><p>High-score bins have a larger HH signal fraction.</p><a class="ref" href="https://arxiv.org/abs/2607.26879">ATLAS, Fig. 8(c)</a></figcaption>
 </figure>
 
-<p class="bbtt-significance">Combined <LaTeX formula="b\bar b\tau^+\tau^-" /> significance · <strong>2.6σ observed</strong> (1.2σ expected)</p>
+<p class="bbtt-significance">Combined <LaTeX formula="b\bar b\tau^+\tau^-" /> significance · <strong>2.6σ observed</strong> (1.2σ expected) <MyPaper inline j="arXiv:2607.26879" href="https://arxiv.org/abs/2607.26879" /></p>
 
 ::right::
 
 ## Combining Higgs measurements
 
 - **HH combination** · across decay channels
-  - Combined Run 2 limit on the HH rate: **2.9 × SM** observed at 95% CL. <a class="ref" href="https://doi.org/10.1103/PhysRevLett.133.101801">Phys. Rev. Lett. 133 (2024) 101801</a>
+  - Combined Run 2 limit on the HH rate: **2.9 × SM** observed at 95% CL. <MyPaper inline j="Phys. Rev. Lett. 133 (2024) 101801" href="https://doi.org/10.1103/PhysRevLett.133.101801" />
 - **Single-Higgs + HH combination**
   - Contributed to the combined HH likelihood used in the self-coupling fit.
 
 <HhCouplingComparison />
 
-<p class="fit-reference">Other couplings fixed to the SM · <a class="ref" href="https://doi.org/10.1016/j.physletb.2023.137745">Phys. Lett. B 843 (2023) 137745</a></p>
+<p class="fit-reference">Other couplings fixed to the SM · <MyPaper inline j="Phys. Lett. B 843 (2023) 137745" href="https://doi.org/10.1016/j.physletb.2023.137745" /></p>
 
 <!--
 The multilepton search was one part of my work on Higgs pairs. In the channel with two b quarks and two taus, I led the multivariate optimisation in Run 2, and coordinated the machine-learning effort when the first Run 3 data were added. With both runs, the observed significance is 2.6 standard deviations.

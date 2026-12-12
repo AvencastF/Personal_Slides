@@ -16,6 +16,7 @@ Every experiment sees part of an event and must infer the rest. Is what the mode
 <div class="proto" :style="{ opacity: $clicks >= 4 ? 1 : .1 }">
 <p class="lead">First evidence that it can work</p>
 <p class="ev"><em>Collider → cosmology</em> <a href="https://doi.org/10.1103/85gr-9vw6">PRX Intelligence (2026)</a> <span>·</span> <em>collider → neutrino interactions</em> <a href="https://arxiv.org/abs/2604.12364">arXiv:2604.12364</a> <span>·</span> <em>collider → molecules</em> <a href="https://arxiv.org/abs/2601.10791">arXiv:2601.10791</a></p>
+<p class="mine"><strong>My work on uncertainty-aware AI</strong> · FAIR Universe: Higgs <MyPaper inline j="NeurIPS 2025" /> weak lensing <MyPaper inline j="arXiv:2604.14451" href="https://arxiv.org/abs/2604.14451" /></p>
 <p class="ours"><strong>What I want to add</strong>: an event-level model that <em>infers what is hidden</em>, tested against the same model trained from scratch, as the new training sample shrinks</p>
 </div>
 
@@ -27,6 +28,7 @@ Every experiment sees part of an event and must infer the rest. Is what the mode
 .proto .ev em { font-style:normal; font-weight:600; color:var(--model-fg); }
 .proto .ev a { font-size:13px; }
 .proto .ev span { margin:0 6px; color:var(--model-muted); }
+.proto .mine { margin:8px 0 0; font-size:15px; color:var(--model-fg); }
 .proto .ours { margin-top:10px; padding-top:10px; border-top:1px solid var(--model-line); font-size:15.5px; line-height:1.4; color:var(--model-fg); }
 </style>
 

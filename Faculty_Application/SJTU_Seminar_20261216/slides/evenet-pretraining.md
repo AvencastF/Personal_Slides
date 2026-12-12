@@ -4,6 +4,8 @@ layout: model
 
 # <EveNetMark /> pretraining strategy
 
+<MyPaper j="Nat. Mach. Intell. 8 (2026) 1682" r="project lead" href="https://doi.org/10.1038/s42256-026-01322-9" />
+
 ::subtitle::
 
 500 million simulated collisions · ten Standard Model processes

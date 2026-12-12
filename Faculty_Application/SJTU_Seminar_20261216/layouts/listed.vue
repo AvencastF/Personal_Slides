@@ -24,6 +24,7 @@ defineProps(['variant'])
 .slidev-layout.listed { padding:23px 40px 20px; display:flex; flex-direction:column; }
 
 /* Headline: title in the main colour on the page ground, a rule, then the subtitle. */
+header { position:relative; }
 header :deep(h1) { font-size:31px; line-height:1.12; font-weight:620; letter-spacing:-.032em; color:var(--ink); margin:0; }
 .rule { position:relative; height:1px; margin:11px 0 7px; background:var(--hairline); }
 .rule::before { content:''; position:absolute; left:0; top:-1px; width:58px; height:3px; background:var(--burgundy); }
