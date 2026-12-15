@@ -14,7 +14,7 @@ defineProps({ full: Boolean })
 const themes = [
   [{ h: 'AI and foundation models', rows: [
     ['Nat. Mach. Intell. 8 (2026) 1682', 'Foundation model for particle collision data analysis', 'project lead · corresponding author'],
-    ['arXiv:2612.XXXXX', 'EveAgent: agentic AI for foundation-model analysis', 'co-author'],
+    ['arXiv:2612.19233', 'EveAgent: agentic AI for automated foundation-model analysis', 'co-author'],
     ['NeurIPS 2025 (Datasets and Benchmarks)', 'FAIR Universe HiggsML Uncertainty Dataset and Competition', 'co-organiser'],
     ['arXiv:2604.14451', 'FAIR Universe Weak Lensing ML Uncertainty Challenge', 'co-organiser'] ] },
    { h: 'New experiments', rows: [

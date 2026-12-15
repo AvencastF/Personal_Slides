@@ -80,7 +80,7 @@ const here = computed(() => at([0, .5, .7, .86, 1][Math.min(props.step, 4)]))
       <line class="tick" :x1="s1[0] + 6" :y1="s1[1] + 8" :x2="s1[0] + 30" :y2="s1[1] + 40" />
       <text class="st" :x="s1[0] + 36" :y="s1[1] + 50">EveAgent</text>
       <text class="d" :x="s1[0] + 36" :y="s1[1] + 66">anyone can ask</text>
-      <g class="pp" :transform="`translate(${s1[0] + 36},${s1[1] + 82})`"><rect :x="0" y="-13" :width="pw(`arXiv:2612.XXXXX`)" height="18" rx="5" /><text :x="8">arXiv:2612.XXXXX</text></g>
+      <g class="pp" :transform="`translate(${s1[0] + 36},${s1[1] + 82})`"><rect :x="0" y="-13" :width="pw(`arXiv:2612.19233`)" height="18" rx="5" /><text :x="8">arXiv:2612.19233</text></g>
       <g class="also">
         <rect x="20" y="86" width="238" height="117" rx="7" />
         <text class="over ao" x="32" y="103">Also on the way</text>

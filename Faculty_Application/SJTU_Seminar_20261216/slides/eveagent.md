@@ -4,7 +4,7 @@ layout: model
 
 # EveAgent: an interface to the foundation model
 
-<MyPaper label="My preprint" j="arXiv:2612.XXXXX" r="December 2026" />
+<MyPaper label="My preprint" j="arXiv:2612.19233" r="co-author · December 2026" href="https://arxiv.org/abs/2612.19233" />
 
 ::subtitle::
 
