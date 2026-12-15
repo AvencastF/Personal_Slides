@@ -22,9 +22,10 @@ Built on <EveNetMark />: the agent plans, runs and checks an analysis, and the p
 - **The physicist decides**
   - approves a written plan; a blind review follows
 - **It works**: 3.29%, against 3.33% by hand
-  - top-quark entanglement; and a new Higgs search
-- **For theory**: test your model on open data
-  - without building the analysis yourself
+  - top-quark entanglement, reproduced; stable over repeated runs
+- **A new analysis**: a charged Higgs search
+  - from signal generation to expected limits
+- **For theory**: from a model to expected limits
 
 </div>
 <AgentLoop />
@@ -39,7 +40,7 @@ It stands on two things. The foundation model: the agent does not invent a netwo
 
 The physicist stays in control: nothing runs until the analysis plan is approved, and an independent reviewer agent recomputes the result blind.
 
-Two demonstrations. It reproduced the top-quark entanglement measurement: 3.29 percent, against our 3.33 by hand. And it carried out a new search, for a charged Higgs boson, from signal generation to expected limits.
+Two demonstrations. It reproduced the top-quark entanglement measurement: 3.29 percent, against our 3.33 by hand, and repeated runs agree. And it carried out a new analysis, a search for a charged Higgs boson modelled on an ATLAS search, from signal generation to expected limits.
 
-With open data, a pretrained model and an agent, a theorist can ask how sensitive the data are to their model.
+That second one is the point for theory: starting from a model, the agent generates the signal and returns expected limits. With open data, the same route leads to a real analysis.
 -->
