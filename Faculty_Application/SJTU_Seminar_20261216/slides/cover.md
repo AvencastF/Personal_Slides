@@ -1,6 +1,6 @@
 ---
 layout: faculty-cover
-series: Shanghai Jiao Tong University · Physics seminar
+series: Shanghai Jiao Tong University · INPAC Special Particle Physics Seminar
 speaker: Yulei Zhang
 affiliation: University of Washington
 date: 16 December 2026
