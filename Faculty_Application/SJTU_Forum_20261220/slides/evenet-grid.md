@@ -1,0 +1,58 @@
+---
+layout: model
+---
+
+# Test 1, Mass grid search
+
+<MyPaper j="Nat. Mach. Intell. 8 (2026) 1682" r="project lead" href="https://doi.org/10.1038/s42256-026-01322-9" />
+
+::subtitle::
+
+Pretraining pays where examples are scarce, 121 mass hypotheses, <LaTeX formula="X\to YH\to b\bar b\,WW^*" />, CMS full detector simulation
+
+::stage::
+
+<HowSteps :steps="['<strong>One</strong> pretrained model', 'Fine-tune it <strong>121 times</strong>, once per assumed mass', 'Only <strong>1,000 to 10,000</strong> signal examples each', 'Compare the search sensitivity']" />
+
+<div class="gridfig">
+<figure><div class="clip"><img src="/evenet/grid_sic_individual.svg" alt="Search sensitivity of EveNet and baselines at each of 121 mass hypotheses; a colour strip marks the best model at each point"></div><figcaption>Sensitivity (max SIC, <a href="https://doi.org/10.1007/JHEP04(2011)069">JHEP 04 (2011) 069</a>) at each of the 121 mass hypotheses. Strip: the best model.</figcaption></figure>
+<div class="key">
+<p class="k full"><i></i><b>Pretrained EveNet</b></p>
+<p class="k scratch"><i></i>Same network, no pretraining</p>
+<p class="k tools"><i></i><i></i><span>Boosted trees (XGBoost) and TabPFN, a tabular foundation model<br><a href="https://doi.org/10.1038/s41586-024-08328-6">Nature 637 (2025) 319</a></span></p>
+<p class="note">A new signal, and a more realistic detector than the model was pretrained on.</p>
+</div>
+</div>
+
+<div class="stats">
+<div><b>+50%</b><span>average SIC over the <em>same network without pretraining</em></span></div>
+<div><b>+20%</b><span>over boosted trees and <em>+10%</em> over TabPFN: without pretraining the network <em>loses</em> to both</span></div>
+<div><b>3×</b><span>fewer training steps to reach its best</span></div>
+</div>
+
+<style>
+.gridfig { display:grid; grid-template-columns:1fr 232px; gap:22px; align-items:center; }
+.gridfig .clip { aspect-ratio:1500/518; overflow:hidden; }
+.gridfig .key p { margin:0 0 9px; font-size:14px; line-height:1.25; color:var(--model-fg); display:flex; align-items:center; gap:7px; }
+.gridfig .key i { flex:none; width:16px; height:4px; border-radius:2px; }
+.gridfig .k.full i { background:#0072b2; height:5px; } .gridfig .k.full b { color:#0072b2; }
+.gridfig .k.scratch i { background:#e69f00; }
+.gridfig .k.tools i { background:#009e73; } .gridfig .k.tools i + i { background:#cc79a7; margin-left:-4px; }
+.gridfig .key a { font-size:12.5px; }
+.gridfig figcaption a { font-size:inherit; }
+.gridfig .key .note { display:block; margin-top:13px; padding-top:10px; border-top:1px solid var(--model-line); font-size:13px; color:var(--model-muted); }
+.stats { display:grid; grid-template-columns:1fr 1.35fr .9fr; gap:26px; margin-top:13px; padding-top:12px; border-top:1.5px solid var(--model-fg); }
+.stats div { display:flex; align-items:center; gap:12px; }
+.stats b { font-size:38px; line-height:1; font-weight:700; letter-spacing:-.04em; color:var(--task-cls); white-space:nowrap; }
+.stats span { font-size:14.5px; line-height:1.28; color:var(--model-fg); }
+</style>
+
+<!--
+The first test goes back to the Higgs pair search: many related tasks, little data for each.
+
+A search for a new heavy particle of unknown mass, repeated for 121 mass combinations, each with only a few thousand simulated signal events. We fine-tune the one pretrained model 121 times. The signal is not in the pretraining sample, and the detector simulation is the full CMS one.
+
+In the figure, each point is one mass hypothesis and the height is the sensitivity. Dark blue is the pretrained model; yellow is the same network from scratch; green and pink are boosted decision trees and TabPFN, a foundation model for tables. The strip underneath shows which method is best: almost entirely blue.
+
+The pretrained model is about 50 percent more sensitive than the same network without pretraining, and above both standard tools, in a third of the training steps. The gain appears exactly where data are scarce.
+-->

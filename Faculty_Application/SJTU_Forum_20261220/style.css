@@ -1,0 +1,48 @@
+.faculty-result .interpretation p + p { margin-top: 13px; }
+.faculty-result .interpretation p { font-size: 17.5px; line-height: 1.4; }
+.faculty-result .interpretation strong { font-weight: 650; }
+.faculty-result .result-grid { min-height: 302px; }
+.faculty-result h1 { font-size: 36px; }
+.hh-figure { width: 100%; height: auto; display: block; color: var(--ink); font-family: var(--font); }
+.hh-figure text { fill: currentColor; }
+.hh-figure .emphasis { fill: var(--burgundy); }
+.hh-figure .muted { fill: var(--muted); }
+
+/* Slidev keeps the jump menu mounted while its search input is disabled. */
+#slidev-goto-dialog:has(#slidev-goto-input:disabled) { visibility: hidden; }
+
+
+.faculty-cover:has(.inference-scene) .art { inset:0; background:var(--cover-bg); }
+.faculty-cover:has(.inference-scene) h1 {
+  font-family: Baskerville, "Times New Roman", serif;
+  font-weight:400; font-size:75px; letter-spacing:-.04em; line-height:1.02;
+  color:var(--engraving-title); margin:72px 0 13px;
+}
+.faculty-cover:has(.inference-scene) .eyebrow { color:var(--engraving-name); font-size:11.5px; letter-spacing:.115em; }
+.faculty-cover:has(.inference-scene) .seminar-title { color:var(--engraving-title); font-size:26px; font-weight:500; line-height:1.3; letter-spacing:-.025em; }
+.seminar-title .title-accent { color:var(--engraving-name); }
+.faculty-cover:has(.inference-scene) .byline { margin-top:42px; gap:1px; }
+.faculty-cover:has(.inference-scene) .byline strong { color:var(--engraving-name); font-size:23px; font-weight:700; }
+.faculty-cover:has(.inference-scene) .byline span { color:var(--engraving-caption); font-size:15px; }
+.faculty-cover:has(.inference-scene) time { color:var(--engraving-caption); font-size:14px; margin-top:15px; }
+
+/* Forum deck: SJTU blue as the one main colour, red only for the speaker's own work. */
+:root {
+  --paper:#f3f1ec; --cover-bg:#f3f1ec;
+  --ink:#1c2a3f; --muted:#5b6573; --hairline:#d8d4ca;
+  --sjtu:#004098;
+  --burgundy:var(--sjtu); --blue:#2c6cb5; --brass:#8a96a8;
+  --mine:#c8102e; --mine-text:#b10e29;
+  --model-accent:var(--sjtu);
+  --eve-blue:#004098;
+}
+
+/* The message of a page, on the EveNet pages (same look as the forum layout). */
+.fmsg { margin-top:8px; padding:9px 0 0; border-top:1.5px solid var(--sjtu); font-size:16px; line-height:1.3; font-weight:650; color:var(--ink); }
+.fmsg strong { color:var(--sjtu) !important; }
+
+/* Fewer colours on the EveNet pages: blues and greys only. */
+:root { --eve-orange:#16243a; --task-ssl:#2c6cb5; --task-sup:#004098; --task-cls:#004098; --task-asg:#566273; --task-seg:#566273; }
+
+/* checklist mark used at the start of a page message */
+.ck { display:inline-grid; place-items:center; width:1.15em; height:1.15em; margin-right:.35em; border-radius:50%; font-size:.8em; font-weight:800; color:var(--paper); background:var(--sjtu); vertical-align:.08em; }
