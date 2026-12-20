@@ -33,7 +33,7 @@ part: 1
 
 ## 3. AI foundation models for physics
 
-- <span class="j">Nat. Mach. Intell. 8 (2026) 1682</span>: EveNet
+- <span class="j">Nat. Mach. Intell. 8 (2026) 1682</span> (impact factor 29.8): EveNet
   - <span class="mine">Project lead and corresponding author</span>
 - <span class="j">NeurIPS 2025 (D&B)</span>: FAIR Universe HiggsML challenge
   - <span class="mine">Co-organiser</span>

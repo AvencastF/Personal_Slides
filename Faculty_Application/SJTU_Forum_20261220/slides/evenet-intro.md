@@ -28,7 +28,7 @@ part: 3
 <div class="pub">
 <span class="k">Published</span>
 <p class="jr">Nature Machine Intelligence</p>
-<p class="ref">8 (2026) 1682</p>
+<p class="ref">8 (2026) 1682 &nbsp;·&nbsp; impact factor 29.8</p>
 <p class="mine">I initiated and led the project, as corresponding author</p>
 </div>
 <div class="talks">

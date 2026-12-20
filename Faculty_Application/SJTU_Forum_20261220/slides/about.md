@@ -28,7 +28,7 @@ part: 1
 ## Leadership and recognition in AI for science
 
 - **Project lead of EveNet**, a foundation model for collider data
-  - published in *Nature Machine Intelligence* (2026), corresponding author
+  - published in *Nature Machine Intelligence* (2026; impact factor 29.8), corresponding author
 - **Co-organiser of the FAIR Universe challenges**, NeurIPS 2024 and 2025
   - open competitions on machine learning with systematic uncertainties, in particle physics and in cosmology
 - **A3D3 Emerging Scientist award**

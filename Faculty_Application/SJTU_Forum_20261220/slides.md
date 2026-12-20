@@ -94,6 +94,10 @@ src: ./slides/thanks.md
 ---
 
 ---
+src: ./slides/backup-simulation.md
+---
+
+---
 src: ./slides/potential.md
 ---
 
