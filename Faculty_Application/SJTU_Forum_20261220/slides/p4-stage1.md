@@ -11,6 +11,8 @@ clicks: 3
 
 <TransferTable :step="$clicks" />
 
+<p class="evd"><b>First evidence</b> (collaborators): a collider-pretrained model transferred to cosmology <a href="https://doi.org/10.1103/85gr-9vw6">PRX Intell. 2026</a> and neutrinos <a href="https://arxiv.org/abs/2604.12364">arXiv:2604.12364</a></p>
+
 ::wide::
 
 <div class="two">
@@ -35,6 +37,9 @@ A tool makes the model **useful**, but not the language model **understand physi
 .two { display:grid; grid-template-columns:1.15fr 1fr; gap:28px; }
 .two p { margin:0; font-size:13.5px; line-height:1.35; color:var(--ink); }
 .two .h { margin-bottom:3px; font-size:15.5px; font-weight:700; color:var(--sjtu); }
+.evd { margin:8px 0 0; font-size:13.5px; color:var(--ink); }
+.evd b { color:var(--sjtu); }
+.evd a { color:var(--muted); font-size:12.5px; }
 .lim { padding:6px 12px; border-left:3px solid var(--muted); background:color-mix(in srgb, var(--muted) 8%, transparent); }
 .lim .h { color:var(--ink) !important; }
 </style>
@@ -49,6 +54,8 @@ At colliders, it has transferred: from fast simulation to LHC data to LEP data.
 [click] A rare-event search, such as PandaX, has a handful of small signals: very few examples, exactly where pretraining helped most.
 
 [click] A sky survey sees galaxies; the matter in between and the parameters of the Universe are hidden.
+
+There is first evidence that such steps can work: a collider-pretrained model built by close collaborators has been fine-tuned to cosmology and to neutrino interactions. That is their model and their result, not mine.
 
 Each time, the test is the one from Part 3: pretrained against from scratch, as the sample shrinks. A negative answer is also worth having.
 
