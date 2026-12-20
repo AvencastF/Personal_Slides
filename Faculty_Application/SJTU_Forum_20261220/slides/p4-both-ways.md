@@ -42,15 +42,15 @@ Knowing physics: **forward and backward in one model**, with Geant4 as the harde
 </style>
 
 <!--
-So what does it mean for a model to know the physics? I propose a working definition we can test.
+Stage 2 starts from a question: what does it mean for a model to know the physics? I propose a working definition that we can test.
 
-Our field has a chain. From a theory, event generators produce the true particles. Geant4 then follows them through the matter of the detector, and gives the signals we record. That is the forward direction: simulation and generation.
+Our field has a chain. From a theory, event generators produce the true particles. Geant4 then follows them through the detector and gives the signals we record. This is the forward direction: simulation and generation.
 
-[click] And we go backward: reconstruction turns signals into particles, and inference or unfolding turns particles into a statement about the theory. That is the inverse direction.
+[click] We also go backward. Reconstruction turns signals into particles, and inference or unfolding turns particles into a statement about the theory. This is the inverse direction.
 
 [click] A model that knows the physics should do both directions, in one model, consistently.
 
-Today each arrow is a separate tool, built and validated on its own. EveNet already does a little of both: it generated realistic background events in Test 2, and inferred the invisible neutrinos in Test 4 and at LEP.
+Today each arrow is a separate tool, built and validated on its own. EveNet already does both at small scale: it generated realistic background events in Test 2, and it inferred the invisible neutrinos in Test 4 and at LEP.
 
-The concrete milestone is Geant4: learn how particles cross matter, for any detector geometry given as input, and invert it. It can be checked against Geant4 itself and against test-beam data. The pay-off is fast simulation, reconstruction that knows the detector, and a quicker way to design new experiments. Geant4 is the hardest and best-validated part of the chain, so it is the right test.
+The concrete milestone is to learn Geant4 and invert it: how particles cross matter, for any detector geometry given as input. We can check it against Geant4 itself and against test-beam data. The pay-off is fast simulation, reconstruction that knows the detector, and the design of new experiments.
 -->

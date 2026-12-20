@@ -42,11 +42,11 @@ A foundation model is defined by **how it is trained and used**; next, EveNet is
 </style>
 
 <!--
-A fair question at this point: is this not just a transformer, or a deep network? The architecture is not what makes a foundation model. The standard definition, from the Stanford group that coined the term in 2021: any model trained on broad data, generally with self-supervision at scale, that can be adapted to a wide range of downstream tasks.
+A fair question here: is this not just a transformer? The architecture is not the difference. The standard definition comes from the Stanford group that introduced the term in 2021: any model trained on broad data, generally with self-supervision at scale, that can be adapted to a wide range of downstream tasks.
 
-Look at the left. The usual way: for each task, its own data, a network trained from scratch, one model per task, nothing shared. That network can well be a transformer.
+Look at the left. In the usual way, each task has its own data and its own network, trained from scratch. One model per task, and nothing is shared. That network can be a transformer too.
 
-[click] A foundation model may use the same kind of network. The difference is how it is trained and used: broad data, pretrained once, then adapted to many tasks with little data.
+[click] A foundation model can use the same kind of network. The difference is how it is trained and used: broad data, pretrained once, then adapted to many tasks with little data.
 
-So what does a model have to show to deserve the name? For science, a 2025 paper proposed stricter criteria, and I take four of them as a checklist. Broad data. Pretraining done once, mostly without labels. Adaptation to many tasks with little data. And generalisation beyond what it saw in pretraining, including real data. In our Nature Machine Intelligence paper we test each point with a different downstream task. That is what the next slides do, and at the end I will come back to this list.
+So what does EveNet have to show? On the right is a checklist of four points, following scientific criteria proposed in 2025. Broad data. Pretraining done once, mostly self-supervised. Adaptation to many tasks with little data. And generalisation beyond its pretraining, including real data. Our paper tests each point. The next slides go through them, and then I come back to this list.
 -->

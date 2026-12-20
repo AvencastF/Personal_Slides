@@ -76,9 +76,9 @@ A foundation model: **pretrain once** on a large general sample, **adapt** to ma
 </style>
 
 <!--
-Across both lines of work I kept meeting two problems. In the Higgs pair searches, each channel trains its own model from scratch, and some have few simulated signal events. In the spin measurements, part of every event is invisible: the neutrinos escape. So two questions: what can we learn once and reuse across analyses, and what can we infer from incomplete observations?
+Part 3 is my representative work, EveNet. My physics research left me with two problems. In the Higgs pair searches, each channel trains its own model, with few signal events. In the spin measurements, part of every event is invisible. So I asked two questions. What can we learn once and reuse across analyses? And what can we infer from incomplete observations?
 
-My answer is EveNet, an event-level foundation model for collider physics. Foundation model means: pretrained once on a large, general sample, here 500 million simulated events, and then fine-tuned to each analysis with little data. Colliders are a good place to do this: in simulation the truth is known for every event, and real data are abundant.
+My answer is EveNet, a foundation model for collider events. It is pretrained once on 500 million simulated collision events, and then fine-tuned to each analysis with little data. Colliders are a good place for this: simulation gives the truth for every event, and real data are abundant.
 
-I initiated and led this project as corresponding author. It was published this year in Nature Machine Intelligence, and I have given talks on it at ICHEP and EPS-HEP, the two main conferences of particle physics, and at the main machine-learning meetings of the field.
+I initiated and led this project, as corresponding author. It was published this year in Nature Machine Intelligence. I presented it at ICHEP and EPS-HEP, the two main international conferences of particle physics, and at the main machine-learning meetings of the field.
 -->

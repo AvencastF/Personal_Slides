@@ -62,7 +62,7 @@ part: 1
 </style>
 
 <!--
-My publications, in four lines of work, with my role in red. Higgs boson pairs at the LHC; quantum information at colliders; AI foundation models, where I lead the EveNet project; and studies for new experiments.
+Here are my publications, in four lines of work, with my role under each paper. Higgs boson pairs at the LHC. Quantum information at colliders. AI foundation models, where I lead the EveNet project. And studies for new experiments.
 
-The talk follows the first three in this order. Higgs pair searches and quantum-state measurements each showed me a limitation, and those two limitations are why I built EveNet. I will go through EveNet in depth, and end with my research plan.
+The talk follows the first three, in this order. The Higgs pair searches and the quantum measurements each showed me a problem, and these two problems are why I built EveNet. I will present EveNet in depth, and end with my research plan.
 -->

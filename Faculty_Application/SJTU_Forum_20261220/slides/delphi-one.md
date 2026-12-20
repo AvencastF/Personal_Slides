@@ -62,13 +62,13 @@ cols: 1fr 1.15fr
 </style>
 
 <!--
-Finally, from the model to a measurement. This is preliminary: the paper is in preparation, so I show the method and the expected precision only.
+The last test is a measurement beyond the LHC. It is preliminary and the paper is in preparation, so I show the method and the expected precision only.
 
-The physics is the spin state of tau pairs. At LEP, electrons and positrons make a Z boson that decays to two taus: a clean, entangled two-spin system. Measuring it was my own proposal, published this year; this is the step to real data. The difficulty: every tau decay hides a neutrino.
+The physics is the spin state of tau pairs. At LEP, an electron and a positron make a Z boson, which decays to two taus: a clean, entangled two-spin system. This is the measurement we proposed, now on real data. The difficulty is that every tau decay hides a neutrino.
 
-This is also the hardest transfer test: real data, beyond the LHC. The data are DELPHI open data from 1992 to 1995. We take EveNet, pretrained for the LHC, and fine-tune it to a different detector and a different collision energy. It classifies the events and infers the hidden neutrinos.
+The data are DELPHI open data from 1992 to 1995. We take EveNet, pretrained for the LHC, and fine-tune it to a different detector and a different collision energy. It classifies the events and infers the hidden neutrinos.
 
-How much does that buy? Take the transverse spin correlation, C TT, on the same events, expected and statistical only. DELPHI published 0.23 in 1997. A reconstruction in the style of the 1990s, with EveNet's event classification, gives 0.137; the classification matters here, but it cannot be separated cleanly in this ladder. The optimal spin analyser, known today and not machine learning, gives 0.071: the largest single step. Adding EveNet's neutrinos gives 0.047, a factor 1.5 more. So EveNet enters twice: in the classification and in the neutrinos.
+What does this give? Look at the expected precision on the spin correlation C T T, on the same events, statistical only. DELPHI published 0.23 in 1997. A reconstruction in the style of the 1990s, with EveNet's event classification, gives 0.137. In this step the effect of the classification cannot be separated cleanly. The optimal spin analyser, which is not machine learning, gives 0.071: the largest single step. Adding EveNet's neutrinos gives 0.047, a further factor of 1.5.
 
-So the same model brings a quantum measurement within reach of decades-old data. The analysis is in progress, and I will not show results before the paper.
+So the same model brings a quantum measurement within reach of data taken in the 1990s. The analysis is in progress, and the results will come with the paper.
 -->

@@ -35,11 +35,9 @@ cols: 1.5fr 1fr
 </style>
 
 <!--
-Second test, real collisions. In CMS open data we look for a known particle, the Upsilon, hidden under a huge background: by eye it is only a 1.6 sigma hint. There is no simulation. The background has to be learned from a small number of real events around the peak, and then compared with the data in the peak.
+Test 2 uses real collisions. In real CMS data we look for a known particle, the Upsilon, under a huge background. By eye it is only a 1.6 sigma hint. There is no simulation here. The background is learned from a few real events beside the peak, and then compared with the data in the peak.
 
-Here is why this is a real test of pretraining. With so few events, you face a trade-off. The published analysis used a small model, which can only learn to imitate the background in three variables per event; with that, it reaches 6.4 sigma. Our large model trained from scratch has too few events to learn from at all: 1.5 sigma. Our large model pretrained already knows what collision events look like. So it can imitate the background at the level of every muon: its momentum, energy, direction and impact parameter. The comparison with the data then uses five variables instead of three, sees more detail, and reaches 7.6 sigma.
+With so few events there is a trade-off. The published analysis used a small model, which imitates the background in three summary variables. It reaches 6.4 sigma. Our large model, trained from scratch, has too few events to learn from: 1.5 sigma. The pretrained model already knows what collision events look like. So it can imitate every muon in full: its momentum, energy, direction and impact parameter. The comparison with the data then uses five variables instead of three, and reaches 7.6 sigma. The self-supervised pretraining alone, with no labels, already gives 7.4 sigma.
 
-That is the point: pretraining lets a large model work where the data are few, and here on real data. And the self-supervised pretraining alone, with no labels, already gives 7.4 sigma.
-
-This is a rediscovery of a known particle, not a discovery.
+So pretraining lets a large model learn from few events, and it works on real data. To be clear, this is a rediscovery of a known particle, not a discovery.
 -->

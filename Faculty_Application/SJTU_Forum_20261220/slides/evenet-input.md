@@ -11,9 +11,9 @@ transition: fade
 <EventInput :step="$clicks" />
 
 <!--
-What is one event? On the left is one collision, seen along the beam. After reconstruction it is a short list of particles: an electron, a muon and four jets. The dashed arrow is the missing momentum.
+First, what does the model see? On the left is one collision, seen along the beam. After reconstruction it is a short list of particles: here an electron, a muon and four jets. The dashed arrow is the missing momentum.
 
-[click] Each particle becomes one entry: its momentum, its type, its charge.
+[click] Each particle becomes one entry: its momentum, its type and its charge.
 
-[click] The list has no order and its length changes from event to event. So an event is a point cloud, plus a few global quantities. Every process has this format, and that is what makes one shared model possible.
+[click] The list has no fixed order, and its length changes from event to event. So an event is a point cloud, plus a few global quantities. Every process has this format, and this makes one shared model possible.
 -->

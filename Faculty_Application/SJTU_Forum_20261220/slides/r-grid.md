@@ -53,11 +53,11 @@ cols: 0.78fr 1.5fr
 </style>
 
 <!--
-First test, on the first problem: many related searches, few examples for each.
+Test 1 is about the first problem: many related searches, with few examples for each.
 
-We search for a new heavy particle whose mass we do not know, so this is really 121 separate searches, each with only one to ten thousand simulated examples. The signal and the detector were not seen in pretraining.
+We search for a new particle whose mass is unknown. So this is 121 separate searches, each with only one thousand to ten thousand simulated examples. The signal was not seen in pretraining, and the simulation is the official one, with the full CMS detector.
 
-We take one pretrained model and adapt it 121 times. On the right, the top panel is the sensitivity of each search; dark blue is the pretrained model, yellow the same network from scratch, green and pink two standard tools. The middle strip shows the best method at each point: almost all blue. The bottom panel shows how long training takes.
+We take one pretrained EveNet and adapt it 121 times. In the figure, the top panel shows the sensitivity of each search, and the strip below it shows the best method at each point. It is the pretrained EveNet almost everywhere.
 
-Three numbers. Better performance: 50 percent more sensitive than the same network from scratch, which on its own loses even to the standard tools. It beats the standard tools by 10 to 20 percent. And it trains three times faster.
+Three numbers. The sensitivity is 50 percent higher than for the same network trained from scratch. It is 20 percent higher than boosted trees, and 10 percent higher than TabPFN, a foundation model for tables. And it needs three times fewer training steps.
 -->

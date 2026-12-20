@@ -19,15 +19,15 @@ All four points shown, in simulation and in **real data**: from a collider netwo
 </style>
 
 <!--
-Back to the checklist from the start of this part.
+Now back to the checklist. All four points are shown.
 
-Broad data: 500 million simulated events from ten processes, with a generic detector.
+Broad data: 500 million simulated events from ten processes.
 
-Pretrained once, mostly without labels: the model hides parts of each event and recovers them, and then learns from simulation truth.
+Pretrained once, mostly self-supervised: this stage alone gives 7.4 sigma on real CMS data.
 
-Adapted to many tasks with little data: a search with few signal events, 50 percent better than the same network from scratch; neutrino reconstruction, where with 1.5 percent of the data it is at 3.9 percent, against 5.6 from scratch; 
+Adapted to many tasks with little data: the 121 searches, and the neutrinos with 1.5 percent of the data.
 
-Generalises beyond its pretraining: a signal it never saw, from 1.4 to 4.1; and real data, 7.6 sigma in CMS open data against 1.5 from scratch.
+Generalises beyond its pretraining: a signal it never saw, and real CMS data.
 
-So EveNet is not one more network for one analysis. It meets the definition of a foundation model, in simulation and in real data.
+So EveNet is more than one network for one analysis. It meets the definition of a foundation model, in simulation and in real data. One more test goes beyond the LHC.
 -->

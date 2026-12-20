@@ -20,11 +20,11 @@ Language and proteins went from **many task-specific models** to **one pretraine
 </style>
 
 <!--
-Let me step back to the bigger picture, with a story.
+Part 4 is my research plan. I start with a question.
 
-Five years ago, every language task had its own model: one for translation, one for sentiment, one for reading text from images. Few of us expected that one pretrained large language model would replace them all. Today we use ChatGPT, DeepSeek or Qwen for all of these.
+Five years ago, every language task had its own model: one for translation, one for sentiment, one for reading text from images. Then one pretrained language model replaced them all. Today we use ChatGPT, DeepSeek or Qwen for all of these.
 
-[click] Protein structure had the same moment. Decades of physics-based and template-based methods; then AlphaFold, from 2020, changed the rules of the game, and it was recognised by the Nobel Prize in Chemistry in 2024.
+[click] Protein structure had the same moment. For decades there were physics-based and template-based methods. Then came AlphaFold in 2020, and the Nobel Prize in Chemistry in 2024.
 
-[click] Physics experiments today look like language five years ago. Every experiment has its own data, its own format and its own models. So the question I want to answer is: can physics have the same moment? Is there one model for physics data?
+[click] Physics experiments today look like language five years ago. The LHC, neutrino experiments, dark-matter searches and cosmology each have their own data and their own models. So my question is: can physics have the same moment? Is there one model for physics data?
 -->

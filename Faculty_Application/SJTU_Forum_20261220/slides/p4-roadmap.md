@@ -4,7 +4,7 @@ class: p4r
 part: 4
 ---
 
-# The plan at a glance
+# The plan, and why here
 
 ::left::
 
@@ -12,27 +12,54 @@ part: 4
 
 ::wide::
 
-<div class="three">
-<p><b>Why me</b>Years of heavy ML work on big LHC datasets, and I've already built the starting point: EveNet</p>
-<p><b>Why SJTU</b>A strong physics department, with world-leading experiments across a wide range of physics, and strong AI research</p>
-<p><b>The question</b>I want to find out whether a world model for physics really exists. Either answer is worth knowing</p>
+<div class="why">
+<div class="me">
+<p class="h">Why me</p>
+<p>Years of Higgs and electroweak physics with machine learning</p>
+<p>It gave me a view beyond one collider: AI that pushes <b>new-physics searches</b> and <b>precision measurements</b> in every experiment</p>
+</div>
+<div class="here">
+<p class="h">Why SJTU and TDLI</p>
+<div class="cards">
+<div class="c"><i>My roots</i><p>B.Sc. and Ph.D. at SJTU, in the particle physics group since 2013</p><p class="mine">DarkSHINE: co-first author, Sci. China PMA 66 (2023)</p></div>
+<div class="c"><i>Stage 1: AI for physics, at both</i><p>The AI-for-physics institute of the School of Physics and Astronomy, and the new AI-driven physics laboratory at TDLI</p><p>with Wei Wang, Huilin Qu, and others; first experiments: <b>PandaX</b>, <b>TRIDENT</b></p></div>
+<div class="c"><i>Stage 2: beyond the department</i><p>The School of Artificial Intelligence, built with the Shanghai AI Laboratory: language models at the scale Stage 2 needs</p></div>
+</div>
+</div>
 </div>
 
 ::message::
 
-First a **tool** for every experiment, then a **world model for physics**
+Here, at SJTU and TDLI, I can find out whether a **world model for physics** exists
 
 <style>
-:global(.p4r .body) { padding-top:22px !important; }
-.three { display:grid; grid-template-columns:repeat(3, 1fr); gap:22px; }
-.three p { margin:0; font-size:13.5px; line-height:1.35; color:var(--ink); }
-.three b { display:block; margin-bottom:3px; font-size:15.5px; color:var(--sjtu); }
+:global(.p4r .body) { padding-top:10px !important; flex:none !important; }
+:global(.p4r .pt) { gap:6px !important; padding-top:20px !important; }
+:global(.p4r .pt .lane) { height:40px !important; }
+:global(.p4r .pt .bar) { padding:3px 10px !important; }
+:global(.p4r .pt .bar small) { font-size:11px !important; }
+:global(.p4r .wide) { flex:1; margin-top:8px !important; padding-top:10px !important; }
+.why { display:grid; grid-template-columns:0.72fr 2.6fr; gap:22px; align-items:start; }
+.why p { margin:0; }
+.h { margin-bottom:6px !important; font-size:16px; font-weight:700; color:var(--sjtu); }
+.me p:not(.h) { margin-bottom:6px; font-size:13px; line-height:1.35; color:var(--ink); }
+.me b { color:var(--sjtu); }
+.here { padding:10px 16px 14px; border:1.5px solid var(--sjtu); border-radius:10px; background:color-mix(in srgb, var(--sjtu) 4%, transparent); }
+.cards { display:grid; grid-template-columns:0.9fr 1.3fr 1fr; gap:12px; }
+.c { padding:8px 11px; border-radius:8px; background:var(--paper); border:1px solid var(--hairline); }
+.c i { display:block; margin-bottom:4px; font-style:normal; font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--sjtu); }
+.c p { margin-bottom:6px; font-size:13.5px; line-height:1.33; color:var(--ink); }
+.c p:last-child { margin-bottom:0; }
+.c b { color:var(--sjtu); }
+.c .mine { color:var(--mine-text); font-weight:600; }
 </style>
 
 <!--
-Here is the plan in one picture. Stage one, the next three to five years: the foundation model as a tool, one model for many high-energy physics experiments, used by physicists and by agents. Stage two is the real goal: a world model for physics. A language model that really knows physics, because the physics model is built into it. Geant4 is one example of what that means: simulate the detector, and reconstruct from it, in the same model.
+Here is the plan at a glance. Stage 1, in the next three to five years: the foundation model as a tool, one model for many experiments, used by physicists and by agents. Stage 2 is the long-term goal: a world model for physics, a language model with the physics model built in. Geant4, forward and backward, is one concrete example.
 
-Why me: I've spent years doing heavy machine-learning work on big LHC datasets, and I've already built the starting point, EveNet. Why SJTU: a strong physics department with world-leading experiments across a wide range of physics, and strong AI research next door.
+Why me? I spent years on Higgs and electroweak physics with machine learning. That gave me a view beyond one collider: I want AI that pushes new-physics searches and precision measurements in every experiment, not only at colliders.
 
-And the question: I want to find out whether a world model for physics really exists. Either answer is worth knowing. Thank you.
+Why SJTU and TDLI? First, my roots: I studied here, in the particle physics group, from my bachelor's to my PhD, and I am a co-first author of the DarkSHINE paper. Second, Stage 1 fits what is being built here right now: the AI-for-physics institute in the School of Physics and Astronomy, and the new AI-driven physics laboratory at TDLI. I would like to work closely with colleagues there, such as Wei Wang and Huilin Qu, with PandaX and TRIDENT as first experiments. Third, Stage 2 goes beyond one department: SJTU's School of Artificial Intelligence, built with the Shanghai AI Laboratory, works on language models at the scale Stage 2 needs.
+
+I close with the question. Does a world model for physics really exist? Either answer is worth knowing, and I would like to find it here, at SJTU and TDLI.
 -->

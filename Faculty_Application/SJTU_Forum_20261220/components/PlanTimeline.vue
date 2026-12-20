@@ -1,7 +1,7 @@
 <script setup>
 // The plan at a glance: two stages with an intermediate target, ending at the open question.
 const lanes = [
-  { k: 's1', t: 'Stage 1: the foundation model as a tool', d: 'one model for many HEP experiments, used by physicists and by agents', a: 0, b: 55 },
+  { k: 's1', t: 'Stage 1: the foundation model as a tool', d: 'one model for many experiments, used by physicists and by agents', a: 0, b: 55 },
   { k: 's2', t: 'Stage 2: a world model for physics', d: 'an LLM that really knows physics, with the physics model built in', a: 40, b: 100 },
   { k: 'g4', t: 'For example: Geant4, forward and backward', d: 'simulate the detector, and reconstruct from it', a: 52, b: 92 },
 ]

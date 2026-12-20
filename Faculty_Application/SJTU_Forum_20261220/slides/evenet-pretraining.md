@@ -11,11 +11,11 @@ layout: model
 <PretrainStrategy />
 
 <!--
-Pretraining is done once: 500 million simulated collisions from ten known processes, with a generic detector, not that of a specific experiment.
+Pretraining is done once. The sample is 500 million simulated events from ten Standard Model processes, with a generic detector, not a specific experiment.
 
-There are two stages. The first is self-supervised: hide parts of each event and recover them. No labels are needed. The second adds what only simulation can give: the name of the process, and the particles that were not detected. The model learns to generate them.
+There are two stages. The first is self-supervised: we hide parts of each event and the model recovers them. No labels are needed. The second adds what only simulation can give: the name of the process, and the particles that were not detected. The model learns to generate them.
 
-And the control, which I will use on every result: the same network with no pretraining, trained on each task alone. The difference between the two is what pretraining buys.
+Then the control: the same network with no pretraining, trained on each task alone. Every result that follows is compared with it. The difference between the two is what pretraining gives.
 
-Why not simply simulate more events for each task? Because full simulation of a specific analysis is expensive, and many signals have only a few thousand usable events. The general sample is made once and shared.
+This general sample is made once and shared, while a full simulation for each analysis is expensive.
 -->

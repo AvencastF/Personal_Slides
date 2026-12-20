@@ -45,21 +45,21 @@ A tool makes the model **useful**, but not the language model **understand physi
 </style>
 
 <!--
-Stage one, for the next three to five years: one collider-pretrained model, shared across high-energy physics experiments, and used as a tool.
+Stage 1 is the next three to five years: one collider-pretrained model, shared across high-energy physics experiments and used as a tool.
 
-At colliders, it has transferred: from fast simulation to LHC data to LEP data.
+At colliders it has already transferred: from fast simulation to real LHC data, and to real LEP data.
 
-[click] A neutrino experiment, such as TRIDENT or JUNO, records light on arrays of sensors; the hidden quantity is the neutrino's energy and direction.
+[click] A neutrino experiment, such as TRIDENT or JUNO, records light on an array of sensors. The hidden quantity is the energy and direction of the neutrino.
 
-[click] A rare-event search, such as PandaX, has a handful of small signals: very few examples, exactly where pretraining helped most.
+[click] A rare-event search, such as PandaX, has a handful of small signals. That means very few examples, which is where pretraining helped most.
 
-[click] A sky survey sees galaxies; the matter in between and the parameters of the Universe are hidden.
+[click] A sky survey sees the shapes and positions of galaxies. The matter in between and the parameters of the Universe are hidden.
 
-There is first evidence that such steps can work: a collider-pretrained model built by close collaborators has been fine-tuned to cosmology and to neutrino interactions. That is their model and their result, not mine.
+There is first evidence that such steps can work. Close collaborators built a collider-pretrained model and fine-tuned it to cosmology and to neutrino interactions. That is their model and their result, not mine.
 
-Each time, the test is the one from Part 3: pretrained against from scratch, as the sample shrinks. A negative answer is also worth having.
+For each experiment the test is the same as in Part 3: pretrained against from scratch, with little data. A negative answer is also worth having.
 
-Such a model is called by people, and by AI agents. With collaborators we built EveAgent, my preprint from this month: an agent that adapts EveNet and runs an analysis, with the physicist approving the plan. It reproduced our entanglement result.
+This model is called by people, and by AI agents. With collaborators we built EveAgent, a preprint from this month. The agent adapts EveNet and runs an analysis, and the physicist approves the plan. It reproduced our entanglement result: 3.29 percent, against 3.33 by hand.
 
-But notice the limit. The language model sends a request and reads back a number. It never sees the physics in between, so it cannot check it or reason with it. A tool makes the model useful; it does not make the language model understand physics. That is the step to stage two.
+But a tool has a limit. The language model sends a request and reads back a number. It never sees the physics in between, so it cannot check it or reason with it. That is the reason for Stage 2.
 -->

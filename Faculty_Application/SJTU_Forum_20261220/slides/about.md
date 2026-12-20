@@ -46,9 +46,9 @@ My speciality: **AI foundation models for physics**, built on ten years of **Hig
 </style>
 
 <!--
-For me this is a return. I entered Shanghai Jiao Tong University in 2012, the summer the Higgs boson was discovered, and joined the particle physics group here a year later. After a master's in financial engineering at Columbia I came back to physics, and did my Ph.D. jointly at SJTU and APC in Paris, in ATLAS, on Higgs boson pairs. Since 2024 I am a postdoctoral scholar at the University of Washington.
+For me this is a return. I entered Shanghai Jiao Tong University in 2012, the summer the Higgs boson was discovered, and I joined the particle physics group here a year later. After a master's in financial engineering at Columbia, I came back to physics. I did my Ph.D. jointly at SJTU and APC in Paris, in the ATLAS experiment, on Higgs boson pairs. Since 2024 I have been a postdoctoral scholar at the University of Washington.
 
-My leadership has two sides. ATLAS is a collaboration of about three thousand physicists. There I lead one Higgs pair analysis of about forty people, I convened a subgroup of more than a hundred for two years, and I manage the machine learning of a second Higgs pair analysis of more than a hundred and fifty.
+My leadership has two sides. ATLAS is a collaboration of about three thousand physicists. There I lead a Higgs pair analysis of about forty people. For two years I was convener of a subgroup of more than a hundred physicists. And I coordinate the machine learning of a second Higgs pair analysis, with more than a hundred and fifty.
 
-On the AI side, I lead EveNet, the foundation model I will present, and I co-organise the FAIR Universe challenges at NeurIPS: open competitions on machine learning with systematic uncertainties, in particle physics and in cosmology.
+On the AI side, I lead EveNet, the foundation model I will present today. I also co-organise the FAIR Universe challenges at NeurIPS: open competitions on machine learning with systematic uncertainties, in particle physics and in cosmology.
 -->

@@ -46,9 +46,9 @@ part: 3
 </style>
 
 <!--
-Two more tests, each against a specialised model.
+Tests 3 and 4 are new tasks, each compared with a specialised model.
 
-Test three: a signal the model never saw in pretraining, an exotic Higgs decay into four b quarks. The comparison is SPANet, a transformer built and trained specifically for this task, and the best published model for it. SPANet reaches a sensitivity of 1.4; the same network as ours, trained from scratch, 1.6; pretrained EveNet, 4.1. Almost three times the specialised model. This is the point of the definition earlier: the architecture is similar; the pretraining makes the difference.
+Test 3 is a signal the model never saw: an exotic Higgs decay into four b quarks. The reference is SPANet, a transformer built and trained for this task. SPANet reaches a sensitivity of 1.4. Our network trained from scratch reaches 1.6. The pretrained EveNet reaches 4.1, which is 2.9 times the specialised model. The architectures are similar. The pretraining makes the difference.
 
-Test four is an example of inferring an invisible quantity from a partial observation: the neutrinos. In top-quark pairs two neutrinos escape; the model infers them, and we measure the entanglement observable. What if training examples are scarce? With only 1.5 percent of them, the model trained from scratch gives an uncertainty of 5.6 percent, worse than the published method at 5.3. The pretrained model gives 3.9: with 1.5 percent of the data it is already better than the published method. With all the data it reaches 3.3.
+Test 4 is about the second problem: inferring what is not observed. In top-quark pairs two neutrinos escape. The model infers them, and we measure the entanglement observable Delta. Here we train with only 1.5 percent of the examples. From scratch, the uncertainty is 5.6 percent, worse than the published method at 5.3. The pretrained model gives 3.9 percent. So with 1.5 percent of the data it is already better than the published method. With all the data it reaches 3.3.
 -->
