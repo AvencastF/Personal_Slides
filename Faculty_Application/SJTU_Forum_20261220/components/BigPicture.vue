@@ -60,8 +60,8 @@ function wave(x1, x2, y, n = 6, a = 4) {
     <!-- methods track -->
     <div class="st s1" :class="{ off: step < 2 }"><i>since 2019</i><b>ML for Higgs searches</b><small>one classifier per analysis</small></div>
     <div class="st s2 eve" :class="{ off: step < 2 }"><i>since 2024</i><p><img :src="`${$slidev.configs.base ?? '/'}evenet-logo-color.svg`" alt="" /><b>EveNet</b></p><small>pretrained once, many tasks</small></div>
-    <div class="st s3 plan" :class="{ off: step < 3 }"><i>next 5 years</i><b>Beyond colliders</b><small>neutrinos, dark matter, cosmology</small></div>
-    <div class="st s4 plan" :class="{ off: step < 3 }"><i>10 to 20 years</i><b>A world model for physics</b><small>physics inside a language model</small></div>
+    <div class="st s3 plan" :class="{ off: step < 3 }"><i>next 3 to 5 years</i><b>Beyond colliders</b><small>neutrinos, dark matter, cosmology</small></div>
+    <div class="st s4 plan" :class="{ off: step < 3 }"><i>10 years and beyond</i><b>A world model for physics</b><small>physics inside a language model</small></div>
 
     <!-- the Standard Model -->
     <div class="sm">

@@ -55,7 +55,7 @@ Here, at SJTU and TDLI, I can find out whether a **world model for physics** exi
 </style>
 
 <!--
-Here is the plan at a glance. Stage 1, in the next three to five years: the foundation model as a tool, one model for many experiments, used by physicists and by agents. Stage 2 is the long-term goal: a world model for physics, a language model with the physics model built in. Geant4, forward and backward, is one concrete example.
+Here is the plan at a glance. Stage 1, in the next three to five years: the foundation model as a tool, one model for many experiments, used by physicists and by agents. Stage 2 is the long-term goal, ten years and beyond: a world model for physics, a language model with the physics model built in. Geant4, forward and backward, is one concrete example.
 
 Why me? I spent years on Higgs and electroweak physics with machine learning. That gave me a view beyond one collider: I want AI that pushes new-physics searches and precision measurements in every experiment, not only at colliders.
 
