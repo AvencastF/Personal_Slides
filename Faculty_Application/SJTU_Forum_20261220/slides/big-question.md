@@ -1,44 +1,34 @@
 ---
 layout: forum
+class: bigp
 part: 2
-cols: 1fr 1fr
+clicks: 3
 ---
 
-# Open questions in fundamental physics, and where I start
+# My research at a glance
 
 ::left::
 
-## The Standard Model leaves fundamental questions open
-
-- What is dark matter?
-- Why do neutrinos have mass?
-- Why is there more matter than antimatter?
-- What is the origin of electroweak symmetry breaking?
-
-## Answering them takes many kinds of experiments
-
-- neutrino experiments, dark matter searches, cosmological surveys and colliders are complementary
-
-## My starting point is the Higgs boson at the LHC
-
-- its properties, in particular the Higgs potential, are still largely unmeasured
-
-::right::
-
-<ResearchPath />
+<BigPicture :step="$clicks" />
 
 ::message::
 
-The **Higgs potential** bears on two of these questions: this is where I start
+Two physics problems led me to **EveNet**; next, the same model goes **beyond colliders**
+
+<style>
+:global(.bigp .body) { padding-top:12px !important; }
+</style>
 
 <!--
-The Standard Model describes every laboratory measurement so far, and it leaves fundamental questions open: what dark matter is, why neutrinos have mass, why there is more matter than antimatter, and how the electroweak symmetry is broken.
+Here is my research in one picture.
 
-No single experiment answers these. It takes neutrino experiments, dark matter searches, cosmological surveys and colliders, and they are complementary to each other.
+In the middle is the Standard Model. Every experiment tests it, and it still leaves open questions: why there is more matter than antimatter, what breaks the electroweak symmetry, what dark matter is, why neutrinos have mass.
 
-My own starting point is the Higgs boson at the LHC. The Higgs field gives mass to the elementary particles, and its own properties, in particular its potential, are still largely unmeasured. The same events also let us study quantum entanglement at the highest energies.
+[click] I work on two parts of it. On the left, the Higgs potential, the term V of phi. Its shape is probed by producing two Higgs bosons, through the triple-Higgs vertex. It bears on the matter-antimatter question and on electroweak symmetry breaking. Here the bb-tau-tau analysis, where I coordinate the machine learning, has 2.6 sigma observed with 1.2 expected: the highest for Higgs pairs to date. I also lead the multilepton search.
 
-On the right is my path. I started in electroweak physics at the LHC: Higgs boson pairs, and then quantum entanglement. From there I built a foundation model for collider data.
+On the right, the coupling of the Z boson to leptons, which fixes the spin state of the two taus from a Z decay: their spins are entangled. We proposed measuring this quantum state, and we are now measuring it in LEP data. The difficulty: every tau decay hides a neutrino.
 
-The last two steps are my plan, and I will come back to them at the end: first beyond colliders, and in the long term a world model for physics, a model that infers hidden physical states from partial observations.
+[click] Those two physics problems are what led me to the method on top. In Higgs searches the signal is rare and the background large, so we built machine-learning classifiers: a new model for every analysis. And in the spin measurement, the invisible neutrinos must be inferred. Both pointed to the same answer: a model pretrained once and adapted to many tasks. That is EveNet.
+
+[click] And this is where it leads. The Standard Model does not explain dark matter or neutrino mass, so the next step takes the same pretrained model beyond colliders, to neutrinos, dark matter and cosmology. In the long term, a world model for physics: a language model with the physics built in. I will come back to this plan at the end.
 -->
