@@ -60,11 +60,11 @@ Five papers on **Higgs boson pairs**: from leading one channel to leading the an
 <!--
 The question is the shape of the Higgs potential. So far, only the region near its minimum is measured. The next term, the Higgs self-coupling, is only loosely constrained: that is the grey range in the left plot. The right plot shows why it matters. In the Standard Model the Higgs field switched on smoothly in the early Universe. With a different potential there can be a barrier and a first-order transition. That would allow electroweak baryogenesis, one explanation of the matter excess. The probe is the production of two Higgs bosons at once, which is more than a thousand times rarer than producing one.
 
-The table shows my work in ATLAS. In the multilepton search, I led the most sensitive channel. It was the first ATLAS search of its kind, and my classifier alone gave 2.8 times the expected sensitivity. I now lead the whole analysis, a team of about forty physicists.
+The table shows my work in ATLAS. In the multilepton search, I led the most sensitive channel. It was the first ATLAS search of its kind, and my classifier alone gave 2.8 times the expected sensitivity. I now lead the whole analysis.
 
-In the b b tau tau search, I led the classifier optimisation, and the expected limit became 15 percent stronger from the same data. I am now the machine-learning coordinator of this analysis, with more than a hundred and fifty physicists. With the larger dataset we observe 2.6 sigma, with 1.2 expected.
+In the b b tau tau search, I led the classifier optimisation, and the expected limit became 15 percent stronger from the same data. I now coordinate its machine learning. With the larger dataset we observe 2.6 sigma, with 1.2 expected.
 
-In the combinations, two of the five input channels are my analyses, and I built the joint statistical model of the Higgs pair channels. The pair production rate is below 2.9 times the Standard Model prediction. With single Higgs measurements added, the self-coupling is between minus 0.4 and 6.3 times its predicted value, at 95 percent confidence level.
+In the combinations, two of the five input channels are my analyses, and I built the joint statistical model of the Higgs pair channels. The pair production rate is below 2.9 times the Standard Model prediction. With single Higgs measurements added, the self-coupling is between minus 0.4 and 6.3 times its predicted value, at the 95 percent confidence level.
 
 All of these results measure a rate. My second topic goes beyond rates.
 -->

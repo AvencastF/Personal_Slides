@@ -37,7 +37,9 @@ cols: 1.5fr 1fr
 <!--
 Test 2 uses real collisions. In real CMS data we look for a known particle, the Upsilon, under a huge background. By eye it is only a 1.6 sigma hint. There is no simulation here. The background is learned from a few real events beside the peak, and then compared with the data in the peak.
 
-With so few events there is a trade-off. The published analysis used a small model, which imitates the background in three summary variables. It reaches 6.4 sigma. Our large model, trained from scratch, has too few events to learn from: 1.5 sigma. The pretrained model already knows what collision events look like. So it can imitate every muon in full: its momentum, energy, direction and impact parameter. The comparison with the data then uses five variables instead of three, and reaches 7.6 sigma. The self-supervised pretraining alone, with no labels, already gives 7.4 sigma.
+With so few events there is a trade-off. The published analysis used a small model, which imitates the background in three summary variables. It reaches 6.4 sigma. Our large model, trained from scratch, has too few events to learn from, and reaches only 1.5 sigma. The pretrained model already knows what collision events look like. So it can imitate every muon in full. The comparison with the data then uses five variables instead of three, and reaches 7.6 sigma.
+
+The figure on the right shows this in the real data: in the bottom panel, the Upsilon stands out above the learned background.
 
 So pretraining lets a large model learn from few events, and it works on real data. To be clear, this is a rediscovery of a known particle, not a discovery.
 -->

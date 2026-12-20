@@ -57,7 +57,7 @@ At colliders it has already transferred: from fast simulation to real LHC data, 
 
 There is first evidence that such steps can work. Close collaborators built a collider-pretrained model and fine-tuned it to cosmology and to neutrino interactions. That is their model and their result, not mine.
 
-For each experiment the test is the same as in Part 3: pretrained against from scratch, with little data. A negative answer is also worth having.
+For each experiment the test is the same as in Part 3: the pretrained model against the same model from scratch, with little data. A negative answer is also worth having.
 
 This model is called by people, and by AI agents. With collaborators we built EveAgent, a preprint from this month. The agent adapts EveNet and runs an analysis, and the physicist approves the plan. It reproduced our entanglement result: 3.29 percent, against 3.33 by hand.
 

@@ -42,7 +42,7 @@ A foundation model is defined by **how it is trained and used**; next, EveNet is
 </style>
 
 <!--
-A fair question here: is this not just a transformer? The architecture is not the difference. The standard definition comes from the Stanford group that introduced the term in 2021: any model trained on broad data, generally with self-supervision at scale, that can be adapted to a wide range of downstream tasks.
+A fair question: is this just a transformer? The architecture is not the difference. The standard definition comes from the Stanford group that introduced the term in 2021. A foundation model is any model trained on broad data, generally with self-supervision at scale, that can be adapted to a wide range of downstream tasks.
 
 Look at the left. In the usual way, each task has its own data and its own network, trained from scratch. One model per task, and nothing is shared. That network can be a transformer too.
 

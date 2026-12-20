@@ -57,7 +57,7 @@ Beyond rates, the **spins** give the quantum state; but the neutrinos needed to 
 <!--
 A rate tells us how often something happens. The decay angles carry more: the spins of the particles. In Higgs to W W, the Higgs has spin zero, so the two W spins are correlated and the two leptons fly close together. That angle was my strongest classifier input in the Higgs pair search.
 
-This becomes a question of its own: in which quantum state is the pair produced? The spins of a pair give its spin state, the spin density matrix. It tells us whether the pair is entangled, and whether it violates a Bell inequality. Entanglement has been observed in top-quark pairs at the LHC. In a paper this year, where I am co-first author, we proposed to measure the full spin state of tau pairs, with the neutrinos reconstructed by machine learning. We showed that it is feasible at the LHC. I have since taken it to real data, which I will show in Part 3.
+This becomes a question of its own: in which quantum state is the pair produced? The spins of a pair give its spin state, the spin density matrix. It tells us whether the pair is entangled, and whether it violates a Bell inequality. Entanglement has been observed in top-quark pairs at the LHC. In a paper this year, where I am co-first author, we proposed this measurement for tau pairs, with the neutrinos reconstructed by machine learning. We showed that it is feasible at the LHC. I have since taken it to real data, which I will show in Part 3.
 
 The table shows three such pairs and their common problem: in each, two or more neutrinos escape. To read the spins we need the rest frame of the parent, and for that we need the neutrinos. But one measured missing momentum is compatible with many neutrino pairs.
 -->

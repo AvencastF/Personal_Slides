@@ -70,5 +70,5 @@ The data are DELPHI open data from 1992 to 1995. We take EveNet, pretrained for 
 
 What does this give? Look at the expected precision on the spin correlation C T T, on the same events, statistical only. DELPHI published 0.23 in 1997. A reconstruction in the style of the 1990s, with EveNet's event classification, gives 0.137. In this step the effect of the classification cannot be separated cleanly. The optimal spin analyser, which is not machine learning, gives 0.071: the largest single step. Adding EveNet's neutrinos gives 0.047, a further factor of 1.5.
 
-So the same model brings a quantum measurement within reach of data taken in the 1990s. The analysis is in progress, and the results will come with the paper.
+So the same model makes a quantum measurement possible with data taken in the 1990s. The analysis is in progress, and the results will come with the paper.
 -->

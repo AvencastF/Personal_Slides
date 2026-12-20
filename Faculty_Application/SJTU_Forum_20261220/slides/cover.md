@@ -19,5 +19,5 @@ date: 20 December 2026
 <img src="/logos/sjtu.svg" alt="Shanghai Jiao Tong University"><img src="/logos/uw.svg" alt="University of Washington">
 
 <!--
-Thank you for the invitation. I am an experimental particle physicist. I work on Higgs physics at the Large Hadron Collider, and since 2024 I have built a foundation model for collider physics. Today I will show what it has measured, and why I think it matters beyond colliders. I start with a short introduction of myself.
+Thank you for the invitation. I am an experimental particle physicist. I work on Higgs physics at the Large Hadron Collider, and since 2024 I have built a foundation model for collider physics. Today I will show what it has measured, and why I think it matters beyond colliders. I start with a few words about myself.
 -->

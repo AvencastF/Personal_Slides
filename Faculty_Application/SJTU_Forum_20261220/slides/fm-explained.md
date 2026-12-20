@@ -24,7 +24,7 @@ The term may be new outside AI, so what is a foundation model? It is one large m
 
 [click] The best-known examples are the language models, such as ChatGPT, Claude, DeepSeek and Qwen. Their data are human language, cut into tokens, and their output is text.
 
-[click] A second, growing family is the scientific foundation models. Their data are measurements and simulations of nature, and their outputs are physical quantities. Examples are AlphaFold and ESM for proteins, Aurora for weather and climate, MACE-MP-0 for materials, and AstroCLIP in astronomy.
+[click] A second, growing family is the scientific foundation models. Their data are measurements and simulations of nature, and their outputs are physical quantities. Examples are AlphaFold and ESM for proteins, Aurora for weather and climate, MACE for materials, and AstroCLIP in astronomy.
 
 [click] EveNet belongs here: a scientific foundation model for particle physics. Its input is not text. It is the list of particles in a collision event, as continuous numbers, with no words and no tokens.
 
